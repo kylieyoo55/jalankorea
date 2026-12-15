@@ -1,0 +1,10813 @@
+[
+ {
+  "part": "A",
+  "title": "Day 1 (eps)",
+  "items": [
+   {
+    "text": "아",
+    "voice": "female",
+    "key": "f392f4e1"
+   },
+   {
+    "text": "어",
+    "voice": "female",
+    "key": "8393d791"
+   },
+   {
+    "text": "오",
+    "voice": "female",
+    "key": "1397e041"
+   },
+   {
+    "text": "우",
+    "voice": "female",
+    "key": "879896dd"
+   },
+   {
+    "text": "으",
+    "voice": "female",
+    "key": "fb962779"
+   },
+   {
+    "text": "이",
+    "voice": "female",
+    "key": "c395cf51"
+   },
+   {
+    "text": "아이",
+    "voice": "female",
+    "key": "0427338f"
+   },
+   {
+    "text": "오이",
+    "voice": "female",
+    "key": "0bf2b86f"
+   },
+   {
+    "text": "ㅏ",
+    "voice": "female",
+    "key": "ea12ff90"
+   },
+   {
+    "text": "ㅓ",
+    "voice": "female",
+    "key": "e612f944"
+   },
+   {
+    "text": "ㅗ",
+    "voice": "female",
+    "key": "e212f2f8"
+   },
+   {
+    "text": "ㅜ",
+    "voice": "female",
+    "key": "dd12eb19"
+   }
+  ]
+ },
+ {
+  "part": "A",
+  "title": "Day 2 (eps)",
+  "items": [
+   {
+    "text": "애",
+    "voice": "female",
+    "key": "d792c8cd"
+   },
+   {
+    "text": "에",
+    "voice": "female",
+    "key": "6793ab7d"
+   },
+   {
+    "text": "야",
+    "voice": "female",
+    "key": "bb929cb9"
+   },
+   {
+    "text": "여",
+    "voice": "female",
+    "key": "4b937f69"
+   },
+   {
+    "text": "요",
+    "voice": "female",
+    "key": "a398c2f1"
+   },
+   {
+    "text": "유",
+    "voice": "female",
+    "key": "1796538d"
+   },
+   {
+    "text": "우유",
+    "voice": "female",
+    "key": "71c91147"
+   },
+   {
+    "text": "여우",
+    "voice": "female",
+    "key": "d28d909b"
+   },
+   {
+    "text": "이유",
+    "voice": "female",
+    "key": "549c49e3"
+   },
+   {
+    "text": "ㅑ",
+    "voice": "female",
+    "key": "e812fc6a"
+   },
+   {
+    "text": "ㅕ",
+    "voice": "female",
+    "key": "e412f61e"
+   },
+   {
+    "text": "ㅛ",
+    "voice": "female",
+    "key": "de12ecac"
+   },
+   {
+    "text": "ㅠ",
+    "voice": "female",
+    "key": "d912e4cd"
+   }
+  ]
+ },
+ {
+  "part": "A",
+  "title": "Day 3 (eps)",
+  "items": [
+   {
+    "text": "가",
+    "voice": "female",
+    "key": "381f7aed"
+   },
+   {
+    "text": "나",
+    "voice": "female",
+    "key": "a04c32a5"
+   },
+   {
+    "text": "다",
+    "voice": "female",
+    "key": "544ee101"
+   },
+   {
+    "text": "라",
+    "voice": "female",
+    "key": "bc4612b9"
+   },
+   {
+    "text": "로",
+    "voice": "female",
+    "key": "dc3e6619"
+   },
+   {
+    "text": "누",
+    "voice": "female",
+    "key": "344eaea1"
+   },
+   {
+    "text": "나라",
+    "voice": "female",
+    "key": "3176b49b"
+   },
+   {
+    "text": "다리",
+    "voice": "female",
+    "key": "64559857"
+   },
+   {
+    "text": "고기",
+    "voice": "female",
+    "key": "35d27dc7"
+   },
+   {
+    "text": "구두",
+    "voice": "female",
+    "key": "0b7fce3b"
+   }
+  ]
+ },
+ {
+  "part": "A",
+  "title": "Day 4 (eps)",
+  "items": [
+   {
+    "text": "마",
+    "voice": "female",
+    "key": "703dbc15"
+   },
+   {
+    "text": "바",
+    "voice": "female",
+    "key": "24388b71"
+   },
+   {
+    "text": "사",
+    "voice": "female",
+    "key": "8b9bc329"
+   },
+   {
+    "text": "자",
+    "voice": "female",
+    "key": "a797363d"
+   },
+   {
+    "text": "수",
+    "voice": "female",
+    "key": "1f9e3f25"
+   },
+   {
+    "text": "모자",
+    "voice": "female",
+    "key": "fd7e887f"
+   },
+   {
+    "text": "바지",
+    "voice": "female",
+    "key": "b590fca3"
+   },
+   {
+    "text": "나무",
+    "voice": "female",
+    "key": "e97c8f43"
+   },
+   {
+    "text": "바다",
+    "voice": "female",
+    "key": "9982a58f"
+   },
+   {
+    "text": "머리",
+    "voice": "female",
+    "key": "d0186c4b"
+   },
+   {
+    "text": "버스",
+    "voice": "female",
+    "key": "3bca955f"
+   },
+   {
+    "text": "지도",
+    "voice": "female",
+    "key": "9d37364b"
+   }
+  ]
+ },
+ {
+  "part": "A",
+  "title": "Day 5 (eps)",
+  "items": [
+   {
+    "text": "하",
+    "voice": "female",
+    "key": "dfac0565"
+   },
+   {
+    "text": "카",
+    "voice": "female",
+    "key": "c38aca51"
+   },
+   {
+    "text": "타",
+    "voice": "female",
+    "key": "77b4d3ad"
+   },
+   {
+    "text": "파",
+    "voice": "female",
+    "key": "2bb5ef09"
+   },
+   {
+    "text": "차",
+    "voice": "female",
+    "key": "0f881bf5"
+   },
+   {
+    "text": "토",
+    "voice": "female",
+    "key": "97b3730d"
+   },
+   {
+    "text": "추",
+    "voice": "female",
+    "key": "a38771f1"
+   },
+   {
+    "text": "커피",
+    "voice": "female",
+    "key": "c18e4807"
+   },
+   {
+    "text": "기차",
+    "voice": "female",
+    "key": "4377932f"
+   },
+   {
+    "text": "코",
+    "voice": "female",
+    "key": "e38969b1"
+   },
+   {
+    "text": "치마",
+    "voice": "female",
+    "key": "93bb6d57"
+   },
+   {
+    "text": "포도",
+    "voice": "female",
+    "key": "dd68e657"
+   },
+   {
+    "text": "휴지",
+    "voice": "female",
+    "key": "9e8ea003"
+   }
+  ]
+ },
+ {
+  "part": "A",
+  "title": "Day 6 (eps)",
+  "items": [
+   {
+    "text": "비",
+    "voice": "female",
+    "key": "f43b65e1"
+   },
+   {
+    "text": "초",
+    "voice": "female",
+    "key": "2f86bb55"
+   },
+   {
+    "text": "거",
+    "voice": "female",
+    "key": "c81eca9d"
+   },
+   {
+    "text": "그",
+    "voice": "female",
+    "key": "401df485"
+   },
+   {
+    "text": "기타",
+    "voice": "female",
+    "key": "6b585627"
+   },
+   {
+    "text": "카드",
+    "voice": "female",
+    "key": "600537f7"
+   },
+   {
+    "text": "파티",
+    "voice": "female",
+    "key": "c7508efb"
+   },
+   {
+    "text": "토마토",
+    "voice": "female",
+    "key": "5c01abad"
+   },
+   {
+    "text": "오리",
+    "voice": "female",
+    "key": "c4429017"
+   },
+   {
+    "text": "라디오",
+    "voice": "female",
+    "key": "fd0bfe09"
+   },
+   {
+    "text": "도",
+    "voice": "female",
+    "key": "744d8061"
+   }
+  ]
+ },
+ {
+  "part": "A",
+  "title": "Day 7 (eps)",
+  "items": [
+   {
+    "text": "러",
+    "voice": "female",
+    "key": "4c46f569"
+   },
+   {
+    "text": "효",
+    "voice": "female",
+    "key": "8fb1d375"
+   },
+   {
+    "text": "지",
+    "voice": "female",
+    "key": "778d78ad"
+   }
+  ]
+ },
+ {
+  "part": "A",
+  "title": "Day 8 (eps)",
+  "items": [
+   {
+    "text": "까",
+    "voice": "female",
+    "key": "ec222949"
+   },
+   {
+    "text": "따",
+    "voice": "female",
+    "key": "0843645d"
+   },
+   {
+    "text": "빠",
+    "voice": "female",
+    "key": "d83b39cd"
+   },
+   {
+    "text": "싸",
+    "voice": "female",
+    "key": "3f9e7185"
+   },
+   {
+    "text": "짜",
+    "voice": "female",
+    "key": "5b8d4c99"
+   },
+   {
+    "text": "뻐",
+    "voice": "female",
+    "key": "683c1c7d"
+   },
+   {
+    "text": "아빠",
+    "voice": "female",
+    "key": "f04b4913"
+   },
+   {
+    "text": "오빠",
+    "voice": "female",
+    "key": "f8492df3"
+   },
+   {
+    "text": "토끼",
+    "voice": "female",
+    "key": "40fcaae3"
+   },
+   {
+    "text": "아저씨",
+    "voice": "female",
+    "key": "5e8d1381"
+   },
+   {
+    "text": "찌개",
+    "voice": "female",
+    "key": "9d7f0d0f"
+   }
+  ]
+ },
+ {
+  "part": "A",
+  "title": "Day 9 (eps)",
+  "items": [
+   {
+    "text": "와",
+    "voice": "female",
+    "key": "f797b42d"
+   },
+   {
+    "text": "워",
+    "voice": "female",
+    "key": "6b986ac9"
+   },
+   {
+    "text": "얘",
+    "voice": "female",
+    "key": "9f9403a5"
+   },
+   {
+    "text": "예",
+    "voice": "female",
+    "key": "2f980c55"
+   },
+   {
+    "text": "사과",
+    "voice": "female",
+    "key": "9ab10c4f"
+   },
+   {
+    "text": "과자",
+    "voice": "female",
+    "key": "4e3c3c0b"
+   },
+   {
+    "text": "시계",
+    "voice": "female",
+    "key": "9707b567"
+   },
+   {
+    "text": "뭐",
+    "voice": "female",
+    "key": "e8400bfd"
+   },
+   {
+    "text": "교과서",
+    "voice": "female",
+    "key": "114a141d"
+   }
+  ]
+ },
+ {
+  "part": "A",
+  "title": "Day 10 (eps)",
+  "items": [
+   {
+    "text": "외",
+    "voice": "female",
+    "key": "bf975c05"
+   },
+   {
+    "text": "위",
+    "voice": "female",
+    "key": "33967fa1"
+   },
+   {
+    "text": "의",
+    "voice": "female",
+    "key": "df95fb65"
+   },
+   {
+    "text": "왜",
+    "voice": "female",
+    "key": "db978819"
+   },
+   {
+    "text": "회사",
+    "voice": "female",
+    "key": "6d06673f"
+   },
+   {
+    "text": "돼지",
+    "voice": "female",
+    "key": "e79abafb"
+   },
+   {
+    "text": "귀",
+    "voice": "female",
+    "key": "781e4cad"
+   },
+   {
+    "text": "의사",
+    "voice": "female",
+    "key": "c0ed1d6b"
+   },
+   {
+    "text": "의자",
+    "voice": "female",
+    "key": "eceef5af"
+   },
+   {
+    "text": "쉬다",
+    "voice": "female",
+    "key": "9533ac77"
+   }
+  ]
+ },
+ {
+  "part": "A",
+  "title": "Day 11 (eps)",
+  "items": [
+   {
+    "text": "안",
+    "voice": "female",
+    "key": "ef92ee95"
+   },
+   {
+    "text": "암",
+    "voice": "female",
+    "key": "e392dbb1"
+   },
+   {
+    "text": "앙",
+    "voice": "female",
+    "key": "de92d3d2"
+   },
+   {
+    "text": "알",
+    "voice": "female",
+    "key": "eb92e849"
+   },
+   {
+    "text": "간",
+    "voice": "female",
+    "key": "341f74a1"
+   },
+   {
+    "text": "봄",
+    "voice": "female",
+    "key": "343711a1"
+   },
+   {
+    "text": "살",
+    "voice": "female",
+    "key": "839bb691"
+   },
+   {
+    "text": "산",
+    "voice": "female",
+    "key": "879bbcdd"
+   },
+   {
+    "text": "문",
+    "voice": "female",
+    "key": "004031c5"
+   },
+   {
+    "text": "사람",
+    "voice": "female",
+    "key": "6ab89fbf"
+   },
+   {
+    "text": "가방",
+    "voice": "female",
+    "key": "1e05e68c"
+   },
+   {
+    "text": "공장",
+    "voice": "female",
+    "key": "45440501"
+   },
+   {
+    "text": "물",
+    "voice": "female",
+    "key": "fc402b79"
+   },
+   {
+    "text": "일",
+    "voice": "female",
+    "key": "bb95c2b9"
+   }
+  ]
+ },
+ {
+  "part": "A",
+  "title": "Day 12 (eps)",
+  "items": [
+   {
+    "text": "악",
+    "voice": "female",
+    "key": "f292f34e"
+   },
+   {
+    "text": "앋",
+    "voice": "female",
+    "key": "ec92e9dc"
+   },
+   {
+    "text": "압",
+    "voice": "female",
+    "key": "e292da1e"
+   },
+   {
+    "text": "박",
+    "voice": "female",
+    "key": "233889de"
+   },
+   {
+    "text": "입",
+    "voice": "female",
+    "key": "b297478e"
+   },
+   {
+    "text": "밥",
+    "voice": "female",
+    "key": "133870ae"
+   },
+   {
+    "text": "책",
+    "voice": "female",
+    "key": "f287ee4e"
+   },
+   {
+    "text": "옷",
+    "voice": "female",
+    "key": "0097c258"
+   },
+   {
+    "text": "꽃",
+    "voice": "female",
+    "key": "f520a474"
+   },
+   {
+    "text": "앞",
+    "voice": "female",
+    "key": "d992cbf3"
+   },
+   {
+    "text": "밖",
+    "voice": "female",
+    "key": "2238884b"
+   },
+   {
+    "text": "약",
+    "voice": "female",
+    "key": "ba929b26"
+   }
+  ]
+ },
+ {
+  "part": "A",
+  "title": "Day 13 (eps)",
+  "items": [
+   {
+    "text": "한국어",
+    "voice": "female",
+    "key": "264469f8"
+   },
+   {
+    "text": "음악",
+    "voice": "female",
+    "key": "ea61a3e4"
+   },
+   {
+    "text": "입구",
+    "voice": "female",
+    "key": "0726c1c6"
+   },
+   {
+    "text": "출구",
+    "voice": "female",
+    "key": "0bc02b6f"
+   },
+   {
+    "text": "화장실",
+    "voice": "female",
+    "key": "5da5dd48"
+   },
+   {
+    "text": "금연",
+    "voice": "female",
+    "key": "6b0686bf"
+   },
+   {
+    "text": "위험",
+    "voice": "female",
+    "key": "af2e5c7b"
+   },
+   {
+    "text": "비상구",
+    "voice": "female",
+    "key": "4e7ce6e4"
+   }
+  ]
+ },
+ {
+  "part": "A",
+  "title": "Day 14 (eps)",
+  "items": [
+   {
+    "text": "쉬",
+    "voice": "female",
+    "key": "cb9dbae9"
+   },
+   {
+    "text": "빵",
+    "voice": "female",
+    "key": "c33b18be"
+   }
+  ]
+ },
+ {
+  "part": "A",
+  "title": "Day 15 (eps)",
+  "items": [
+   {
+    "text": "개",
+    "voice": "female",
+    "key": "1c1f4ed9"
+   },
+   {
+    "text": "딸",
+    "voice": "female",
+    "key": "004357c5"
+   },
+   {
+    "text": "학교",
+    "voice": "female",
+    "key": "0bd6b6a6"
+   },
+   {
+    "text": "병원",
+    "voice": "female",
+    "key": "b777114e"
+   },
+   {
+    "text": "은행",
+    "voice": "female",
+    "key": "66a31e2c"
+   },
+   {
+    "text": "식당",
+    "voice": "female",
+    "key": "a603fb6d"
+   },
+   {
+    "text": "약국",
+    "voice": "female",
+    "key": "ff2b7811"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 16 라디오",
+  "items": [
+   {
+    "text": "여기는 공장이에요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "46258a87"
+   },
+   {
+    "text": "저기는 사무실이에요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "23935a8b"
+   },
+   {
+    "text": "그럼 기숙사는요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "667a82be"
+   },
+   {
+    "text": "기숙사는 저기예요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "cbbfba1a"
+   }
+  ],
+  "joinKey": "eb4cc634"
+ },
+ {
+  "part": "C",
+  "title": "Day 16 (eps)",
+  "items": [
+   {
+    "text": "작업장",
+    "voice": "female",
+    "key": "767407c8"
+   },
+   {
+    "text": "여기는 작업장이에요.",
+    "voice": "female",
+    "key": "b493b31a"
+   },
+   {
+    "text": "공장이에요. 기숙사예요.",
+    "voice": "female",
+    "key": "6b355cc0"
+   },
+   {
+    "text": "사무실",
+    "voice": "female",
+    "key": "356cde79"
+   },
+   {
+    "text": "기숙사",
+    "voice": "female",
+    "key": "adfd9be0"
+   },
+   {
+    "text": "여기는 기숙사예요.",
+    "voice": "female",
+    "key": "e5f24266"
+   },
+   {
+    "text": "저기는 식당이에요.",
+    "voice": "female",
+    "key": "4f02144f"
+   },
+   {
+    "text": "휴게실",
+    "voice": "female",
+    "key": "c2bda9f9"
+   },
+   {
+    "text": "여기는 휴게실이에요.",
+    "voice": "female",
+    "key": "1431be6f"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 17 라디오",
+  "items": [
+   {
+    "text": "가방 어디예요?",
+    "voice": "female",
+    "who": "otter",
+    "key": "a00f2f95"
+   },
+   {
+    "text": "책상 아래예요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "70707993"
+   },
+   {
+    "text": "아, 책상 아래! 고마워요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "1c00945e"
+   }
+  ],
+  "joinKey": "01368d30"
+ },
+ {
+  "part": "C",
+  "title": "Day 17 (eps)",
+  "items": [
+   {
+    "text": "책상",
+    "voice": "female",
+    "key": "59ce4b1d"
+   },
+   {
+    "text": "책상 위",
+    "voice": "female",
+    "key": "c65e86b9"
+   },
+   {
+    "text": "아래",
+    "voice": "female",
+    "key": "e840377b"
+   },
+   {
+    "text": "책상 아래",
+    "voice": "female",
+    "key": "e2f5d833"
+   },
+   {
+    "text": "공장 앞",
+    "voice": "female",
+    "key": "7ecf8557"
+   },
+   {
+    "text": "뒤",
+    "voice": "female",
+    "key": "9445d3c1"
+   },
+   {
+    "text": "기숙사 뒤",
+    "voice": "female",
+    "key": "956967ec"
+   },
+   {
+    "text": "옆",
+    "voice": "female",
+    "key": "31980f7b"
+   },
+   {
+    "text": "식당 옆",
+    "voice": "female",
+    "key": "5b9d2123"
+   },
+   {
+    "text": "상자",
+    "voice": "female",
+    "key": "40a0d83e"
+   },
+   {
+    "text": "상자 안",
+    "voice": "female",
+    "key": "8659a976"
+   },
+   {
+    "text": "공장 밖",
+    "voice": "female",
+    "key": "b68f527f"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 18 라디오",
+  "items": [
+   {
+    "text": "장갑이 있어요?",
+    "voice": "female",
+    "who": "bear",
+    "key": "e020828c"
+   },
+   {
+    "text": "네, 상자 안에 있어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "11f24c7b"
+   },
+   {
+    "text": "마스크도 있어요?",
+    "voice": "female",
+    "who": "bear",
+    "key": "5f5f804c"
+   },
+   {
+    "text": "아니요, 마스크는 없어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "70863ec0"
+   }
+  ],
+  "joinKey": "135a04be"
+ },
+ {
+  "part": "C",
+  "title": "Day 18 (eps)",
+  "items": [
+   {
+    "text": "물이 있어요.",
+    "voice": "female",
+    "key": "9807ea2b"
+   },
+   {
+    "text": "휴지가 없어요.",
+    "voice": "female",
+    "key": "8c82e0cb"
+   },
+   {
+    "text": "장갑",
+    "voice": "female",
+    "key": "03d89e2d"
+   },
+   {
+    "text": "장갑이 있어요.",
+    "voice": "female",
+    "key": "f1209d4f"
+   },
+   {
+    "text": "공구",
+    "voice": "female",
+    "key": "fc017416"
+   },
+   {
+    "text": "공구가 상자 안에 있어요.",
+    "voice": "female",
+    "key": "6d36dea9"
+   },
+   {
+    "text": "상자가 책상 위에 있어요.",
+    "voice": "female",
+    "key": "4e266e6e"
+   },
+   {
+    "text": "냉장고",
+    "voice": "female",
+    "key": "a1e18e5f"
+   },
+   {
+    "text": "냉장고에 물이 있어요.",
+    "voice": "female",
+    "key": "3ad34cf3"
+   },
+   {
+    "text": "마스크",
+    "voice": "female",
+    "key": "c74725dd"
+   },
+   {
+    "text": "마스크가 없어요.",
+    "voice": "female",
+    "key": "9a4a77d5"
+   },
+   {
+    "text": "장갑이 없어요.",
+    "voice": "female",
+    "key": "a86f2e01"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 19 라디오",
+  "items": [
+   {
+    "text": "실례합니다. 작업장이 어디에 있어요?",
+    "voice": "female",
+    "who": "otter",
+    "key": "925d89f0"
+   },
+   {
+    "text": "작업장은 저기에 있어요. 창고 옆이에요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "91ec77d3"
+   },
+   {
+    "text": "탈의실은요?",
+    "voice": "female",
+    "who": "otter",
+    "key": "632f28b6"
+   },
+   {
+    "text": "탈의실은 사무실 안에 있어요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "267d2c61"
+   }
+  ],
+  "joinKey": "4ea14555"
+ },
+ {
+  "part": "C",
+  "title": "Day 19 (eps)",
+  "items": [
+   {
+    "text": "어디",
+    "voice": "female",
+    "key": "a604175f"
+   },
+   {
+    "text": "화장실이 어디에 있어요?",
+    "voice": "female",
+    "key": "89667139"
+   },
+   {
+    "text": "작업장이 어디에 있어요?",
+    "voice": "female",
+    "key": "8ca066b9"
+   },
+   {
+    "text": "여기",
+    "voice": "female",
+    "key": "52b28f1b"
+   },
+   {
+    "text": "여기에 있어요.",
+    "voice": "female",
+    "key": "92fe522d"
+   },
+   {
+    "text": "거기",
+    "voice": "female",
+    "key": "b4d87c57"
+   },
+   {
+    "text": "거기에 있어요?",
+    "voice": "female",
+    "key": "88ab31ee"
+   },
+   {
+    "text": "저기",
+    "voice": "female",
+    "key": "5197f3e7"
+   },
+   {
+    "text": "저기에 있어요.",
+    "voice": "female",
+    "key": "460b9d41"
+   },
+   {
+    "text": "탈의실",
+    "voice": "female",
+    "key": "a3fbad29"
+   },
+   {
+    "text": "탈의실이 어디에 있어요?",
+    "voice": "female",
+    "key": "168d9ba0"
+   },
+   {
+    "text": "창고",
+    "voice": "female",
+    "key": "690c6b72"
+   },
+   {
+    "text": "창고는 공장 뒤에 있어요.",
+    "voice": "female",
+    "key": "c8731512"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 20 라디오",
+  "items": [
+   {
+    "text": "기숙사 어때요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "f4034176"
+   },
+   {
+    "text": "방이 좋아요. 침대도 있어요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "182f18e3"
+   },
+   {
+    "text": "와이파이는요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "fc732b05"
+   },
+   {
+    "text": "와이파이는 안 좋아요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "c567ef9e"
+   }
+  ],
+  "joinKey": "cd026443"
+ },
+ {
+  "part": "C",
+  "title": "Day 20 (eps)",
+  "items": [
+   {
+    "text": "방",
+    "voice": "female",
+    "key": "0f386a62"
+   },
+   {
+    "text": "제 방이에요.",
+    "voice": "female",
+    "key": "e64d2444"
+   },
+   {
+    "text": "침대",
+    "voice": "female",
+    "key": "ebeb7d6f"
+   },
+   {
+    "text": "방에 침대가 있어요.",
+    "voice": "female",
+    "key": "96970758"
+   },
+   {
+    "text": "세탁기",
+    "voice": "female",
+    "key": "ccf00634"
+   },
+   {
+    "text": "세탁기가 어디에 있어요?",
+    "voice": "female",
+    "key": "b0074e31"
+   },
+   {
+    "text": "에어컨",
+    "voice": "female",
+    "key": "8a3e4639"
+   },
+   {
+    "text": "방에 에어컨이 없어요.",
+    "voice": "female",
+    "key": "0c04453a"
+   },
+   {
+    "text": "와이파이",
+    "voice": "female",
+    "key": "4f88a953"
+   },
+   {
+    "text": "기숙사에 와이파이가 있어요?",
+    "voice": "female",
+    "key": "5596a001"
+   },
+   {
+    "text": "좋아요",
+    "voice": "female",
+    "key": "0dfec614"
+   },
+   {
+    "text": "기숙사가 좋아요.",
+    "voice": "female",
+    "key": "98f3a8fd"
+   },
+   {
+    "text": "와이파이가 안 좋아요.",
+    "voice": "female",
+    "key": "518c4b22"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 21 라디오",
+  "items": [
+   {
+    "text": "반장님, 지금 어디에 있어요?",
+    "voice": "female",
+    "who": "bear",
+    "key": "bd2da721"
+   },
+   {
+    "text": "창고에 있어요. 왜요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "fd308a5e"
+   },
+   {
+    "text": "사장님이 사무실에 있어요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "857d890e"
+   },
+   {
+    "text": "네, 알겠어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "e590215a"
+   }
+  ],
+  "joinKey": "11fd8c78"
+ },
+ {
+  "part": "B",
+  "title": "Day 21 라디오",
+  "items": [
+   {
+    "text": "식당이 어디에 있어요?",
+    "voice": "female",
+    "who": "otter",
+    "key": "79c7c284"
+   },
+   {
+    "text": "식당은 기숙사 옆에 있어요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "e4a8b6e2"
+   },
+   {
+    "text": "휴게실은요?",
+    "voice": "female",
+    "who": "otter",
+    "key": "61e553e6"
+   },
+   {
+    "text": "휴게실은 식당 안에 있어요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "b7ba8601"
+   }
+  ],
+  "joinKey": "b6b788bc"
+ },
+ {
+  "part": "C",
+  "title": "Day 21 (eps)",
+  "items": [
+   {
+    "text": "사장님",
+    "voice": "female",
+    "key": "4c8b95f4"
+   },
+   {
+    "text": "사장님은 사무실에 있어요.",
+    "voice": "female",
+    "key": "8bb1c0ba"
+   },
+   {
+    "text": "반장님",
+    "voice": "female",
+    "key": "62de3188"
+   },
+   {
+    "text": "반장님이 작업장에 있어요.",
+    "voice": "female",
+    "key": "c161a60f"
+   },
+   {
+    "text": "동료",
+    "voice": "female",
+    "key": "a5a39dba"
+   },
+   {
+    "text": "제 동료예요.",
+    "voice": "female",
+    "key": "b61b54a4"
+   },
+   {
+    "text": "지금",
+    "voice": "female",
+    "key": "d948e5bf"
+   },
+   {
+    "text": "지금 어디에 있어요?",
+    "voice": "female",
+    "key": "6a95a268"
+   },
+   {
+    "text": "지금 창고에 있어요.",
+    "voice": "female",
+    "key": "1caf839a"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 22 라디오",
+  "items": [
+   {
+    "text": "안녕하세요. 저는 범이예요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "05b8acf5"
+   },
+   {
+    "text": "반가워요. 여기는 작업장이에요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "907c7484"
+   },
+   {
+    "text": "공구는 어디에 있어요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "b339b38c"
+   },
+   {
+    "text": "공구는 책상 아래 상자 안에 있어요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "1f612d47"
+   }
+  ],
+  "joinKey": "9b719e01"
+ },
+ {
+  "part": "C",
+  "title": "Day 22 (eps)",
+  "items": [
+   {
+    "text": "세탁기가 기숙사 안에 있어요.",
+    "voice": "female",
+    "key": "8c2ffc8f"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 23 라디오",
+  "items": [
+   {
+    "text": "범이 씨, 안전모 있어요?",
+    "voice": "male",
+    "who": "boss",
+    "key": "e7a50ab1"
+   },
+   {
+    "text": "네, 여기 있어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "6bc24372"
+   },
+   {
+    "text": "안전화도 있어요?",
+    "voice": "male",
+    "who": "boss",
+    "key": "16325a9d"
+   },
+   {
+    "text": "아니요, 안전화가 없어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "d78b7574"
+   },
+   {
+    "text": "안전화는 사무실에 있어요.",
+    "voice": "male",
+    "who": "boss",
+    "key": "8318f4de"
+   }
+  ],
+  "joinKey": "df74d087"
+ },
+ {
+  "part": "C",
+  "title": "Day 23 (eps)",
+  "items": [
+   {
+    "text": "망치",
+    "voice": "female",
+    "key": "ff8d62fa"
+   },
+   {
+    "text": "망치가 어디에 있어요?",
+    "voice": "female",
+    "key": "2736f4fb"
+   },
+   {
+    "text": "드라이버",
+    "voice": "female",
+    "key": "0d05094f"
+   },
+   {
+    "text": "드라이버가 책상 위에 있어요.",
+    "voice": "female",
+    "key": "332dab07"
+   },
+   {
+    "text": "펜치",
+    "voice": "female",
+    "key": "21018493"
+   },
+   {
+    "text": "펜치가 없어요.",
+    "voice": "female",
+    "key": "7edfba5b"
+   },
+   {
+    "text": "안전모",
+    "voice": "female",
+    "key": "636a55f1"
+   },
+   {
+    "text": "안전모가 있어요?",
+    "voice": "female",
+    "key": "897a2ee4"
+   },
+   {
+    "text": "안전화",
+    "voice": "female",
+    "key": "8fed4435"
+   },
+   {
+    "text": "안전화가 사무실에 있어요.",
+    "voice": "female",
+    "key": "3c917535"
+   },
+   {
+    "text": "보안경",
+    "voice": "female",
+    "key": "16363c92"
+   },
+   {
+    "text": "보안경이 상자 안에 있어요.",
+    "voice": "female",
+    "key": "a45ee239"
+   },
+   {
+    "text": "귀마개",
+    "voice": "female",
+    "key": "d3579859"
+   },
+   {
+    "text": "귀마개가 필요해요.",
+    "voice": "female",
+    "key": "fe98bd6d"
+   },
+   {
+    "text": "쓰다",
+    "voice": "female",
+    "key": "a9bba1fb"
+   },
+   {
+    "text": "안전모를 써요.",
+    "voice": "female",
+    "key": "8291d325"
+   },
+   {
+    "text": "신다",
+    "voice": "female",
+    "key": "96f5490b"
+   },
+   {
+    "text": "안전화를 신어요.",
+    "voice": "female",
+    "key": "321ca927"
+   },
+   {
+    "text": "보안경을 써요.",
+    "voice": "female",
+    "key": "47d9e5fc"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 24 라디오",
+  "items": [
+   {
+    "text": "여러분, 작업장에 들어갈 때 안전모를 꼭 쓰세요.",
+    "voice": "male",
+    "who": "boss",
+    "key": "b0a38f54"
+   },
+   {
+    "text": "그리고 안전화를 신고 일하세요.",
+    "voice": "male",
+    "who": "boss",
+    "key": "12b5b05e"
+   },
+   {
+    "text": "반장님, 보안경도 써요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "92f2dfd9"
+   },
+   {
+    "text": "네, 보안경도 꼭 쓰세요.",
+    "voice": "male",
+    "who": "boss",
+    "key": "c1a7bec8"
+   }
+  ],
+  "joinKey": "ab4cd4b6"
+ },
+ {
+  "part": "C",
+  "title": "Day 24 (eps)",
+  "items": [
+   {
+    "text": "안전모를 쓰세요.",
+    "voice": "female",
+    "key": "34edbef7"
+   },
+   {
+    "text": "꼭",
+    "voice": "female",
+    "key": "0b20c716"
+   },
+   {
+    "text": "꼭 쓰세요.",
+    "voice": "female",
+    "key": "5486223c"
+   },
+   {
+    "text": "들어가다",
+    "voice": "female",
+    "key": "a1d8cd9b"
+   },
+   {
+    "text": "작업장에 들어가요.",
+    "voice": "female",
+    "key": "473e5436"
+   },
+   {
+    "text": "일하다",
+    "voice": "female",
+    "key": "36979175"
+   },
+   {
+    "text": "공장에서 일해요.",
+    "voice": "female",
+    "key": "468b6b2d"
+   },
+   {
+    "text": "건네주다",
+    "voice": "female",
+    "key": "d4df63b7"
+   },
+   {
+    "text": "망치 좀 건네주세요.",
+    "voice": "female",
+    "key": "fab0d5dc"
+   },
+   {
+    "text": "좀",
+    "voice": "female",
+    "key": "b78f706d"
+   },
+   {
+    "text": "물 좀 주세요.",
+    "voice": "female",
+    "key": "49115a4d"
+   },
+   {
+    "text": "작업장에 들어갈 때",
+    "voice": "female",
+    "key": "1498448c"
+   },
+   {
+    "text": "작업장에 들어갈 때 안전모를 꼭 쓰세요.",
+    "voice": "female",
+    "key": "e3da3663"
+   },
+   {
+    "text": "안전화를 신고 일하세요.",
+    "voice": "female",
+    "key": "692e6e8f"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 25 라디오",
+  "items": [
+   {
+    "text": "이건 기계 전원 버튼이에요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "d872ad93"
+   },
+   {
+    "text": "초록색 버튼을 누르세요. 기계가 켜져요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "6f0ce3a5"
+   },
+   {
+    "text": "빨간색 버튼은요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "034f956e"
+   },
+   {
+    "text": "빨간색 버튼은 끄는 버튼이에요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "9e44617c"
+   }
+  ],
+  "joinKey": "020b4760"
+ },
+ {
+  "part": "C",
+  "title": "Day 25 (eps)",
+  "items": [
+   {
+    "text": "기계",
+    "voice": "female",
+    "key": "680eebdb"
+   },
+   {
+    "text": "기계가 커요.",
+    "voice": "female",
+    "key": "caa2aca7"
+   },
+   {
+    "text": "전원",
+    "voice": "female",
+    "key": "9a2b43e3"
+   },
+   {
+    "text": "전원 버튼이에요.",
+    "voice": "female",
+    "key": "ea2f90ef"
+   },
+   {
+    "text": "버튼",
+    "voice": "female",
+    "key": "53e3eb27"
+   },
+   {
+    "text": "버튼이 어디에 있어요?",
+    "voice": "female",
+    "key": "36e9caea"
+   },
+   {
+    "text": "켜다",
+    "voice": "female",
+    "key": "96606907"
+   },
+   {
+    "text": "기계를 켜세요.",
+    "voice": "female",
+    "key": "0bc13831"
+   },
+   {
+    "text": "끄다",
+    "voice": "female",
+    "key": "97f54adf"
+   },
+   {
+    "text": "기계를 끄세요.",
+    "voice": "female",
+    "key": "1010f9e9"
+   },
+   {
+    "text": "누르다",
+    "voice": "female",
+    "key": "d4930f31"
+   },
+   {
+    "text": "버튼을 누르세요.",
+    "voice": "female",
+    "key": "ec62db5b"
+   },
+   {
+    "text": "초록색",
+    "voice": "female",
+    "key": "494a5e83"
+   },
+   {
+    "text": "초록색 버튼",
+    "voice": "female",
+    "key": "466a2181"
+   },
+   {
+    "text": "빨간색",
+    "voice": "female",
+    "key": "d3c1505e"
+   },
+   {
+    "text": "빨간색 버튼",
+    "voice": "female",
+    "key": "4639a2b2"
+   },
+   {
+    "text": "초록색 버튼을 누르세요.",
+    "voice": "female",
+    "key": "dc5d04bd"
+   },
+   {
+    "text": "기계 전원을 켜세요.",
+    "voice": "female",
+    "key": "42d26e2f"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 26 라디오",
+  "items": [
+   {
+    "text": "범이 씨, 이 상자 좀 옮겨 주세요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "8be35eee"
+   },
+   {
+    "text": "어디로 옮겨요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "7c957cc3"
+   },
+   {
+    "text": "창고로 옮겨 주세요. 무거워요. 조심하세요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "5fb158d6"
+   },
+   {
+    "text": "네, 알겠습니다.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "034f061f"
+   }
+  ],
+  "joinKey": "737bb259"
+ },
+ {
+  "part": "C",
+  "title": "Day 26 (eps)",
+  "items": [
+   {
+    "text": "옮겨 주세요.",
+    "voice": "female",
+    "key": "b170f37d"
+   },
+   {
+    "text": "옮기다",
+    "voice": "female",
+    "key": "156419d7"
+   },
+   {
+    "text": "상자를 옮겨요.",
+    "voice": "female",
+    "key": "8916b18a"
+   },
+   {
+    "text": "올리다",
+    "voice": "female",
+    "key": "d6ca51e1"
+   },
+   {
+    "text": "선반 위에 올려 주세요.",
+    "voice": "female",
+    "key": "928e062f"
+   },
+   {
+    "text": "내려놓다",
+    "voice": "female",
+    "key": "eb29d570"
+   },
+   {
+    "text": "바닥에 내려놓으세요.",
+    "voice": "female",
+    "key": "9122bd0b"
+   },
+   {
+    "text": "창고가 공장 뒤에 있어요.",
+    "voice": "female",
+    "key": "772d4b4e"
+   },
+   {
+    "text": "선반",
+    "voice": "female",
+    "key": "bc12098f"
+   },
+   {
+    "text": "선반 위에 상자가 있어요.",
+    "voice": "female",
+    "key": "2042cd80"
+   },
+   {
+    "text": "무겁다",
+    "voice": "female",
+    "key": "b1b5883c"
+   },
+   {
+    "text": "상자가 무거워요.",
+    "voice": "female",
+    "key": "81f3a044"
+   },
+   {
+    "text": "가볍다",
+    "voice": "female",
+    "key": "98d431cc"
+   },
+   {
+    "text": "이 상자는 가벼워요.",
+    "voice": "female",
+    "key": "0afb3d74"
+   },
+   {
+    "text": "이 상자를 창고로 옮겨 주세요.",
+    "voice": "female",
+    "key": "4b0499ed"
+   },
+   {
+    "text": "상자를 선반 위에 올려 주세요.",
+    "voice": "female",
+    "key": "5e254898"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 27 라디오",
+  "items": [
+   {
+    "text": "작업을 시작하면 초록색 버튼을 누르세요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "adae6e8a"
+   },
+   {
+    "text": "작업이 끝나면 빨간색 버튼을 누르세요. 전원이 꺼져요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "8717c5d5"
+   },
+   {
+    "text": "퇴근 전에 또 뭐 해요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "bf520765"
+   },
+   {
+    "text": "전원을 꼭 확인하세요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "024d05cd"
+   }
+  ],
+  "joinKey": "a5f21655"
+ },
+ {
+  "part": "C",
+  "title": "Day 27 (eps)",
+  "items": [
+   {
+    "text": "작업",
+    "voice": "female",
+    "key": "b03111bd"
+   },
+   {
+    "text": "작업을 시작해요.",
+    "voice": "female",
+    "key": "adfa2ca4"
+   },
+   {
+    "text": "시작하다",
+    "voice": "female",
+    "key": "fd291d2c"
+   },
+   {
+    "text": "작업을 시작하세요.",
+    "voice": "female",
+    "key": "76adbbc4"
+   },
+   {
+    "text": "끝나다",
+    "voice": "female",
+    "key": "0949107a"
+   },
+   {
+    "text": "작업이 끝나요.",
+    "voice": "female",
+    "key": "c5156c8a"
+   },
+   {
+    "text": "확인하다",
+    "voice": "female",
+    "key": "d428a6ee"
+   },
+   {
+    "text": "전원을 확인하세요.",
+    "voice": "female",
+    "key": "9fb5d314"
+   },
+   {
+    "text": "퇴근하다",
+    "voice": "female",
+    "key": "1231fefb"
+   },
+   {
+    "text": "여섯 시에 퇴근해요.",
+    "voice": "female",
+    "key": "91874f18"
+   },
+   {
+    "text": "출근하다",
+    "voice": "female",
+    "key": "4d2eab53"
+   },
+   {
+    "text": "여덟 시에 출근해요.",
+    "voice": "female",
+    "key": "ecbf21f0"
+   },
+   {
+    "text": "작업이 끝나면 전원을 끄세요.",
+    "voice": "female",
+    "key": "bf7d4e52"
+   },
+   {
+    "text": "작업이 끝나면 기계 전원을 끄세요.",
+    "voice": "female",
+    "key": "f1b2446e"
+   },
+   {
+    "text": "퇴근 전에 전원을 꼭 확인하세요.",
+    "voice": "female",
+    "key": "7334ec19"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 28 라디오",
+  "items": [
+   {
+    "text": "기사님, 이 버스 서울역에 가요?",
+    "voice": "female",
+    "who": "otter",
+    "key": "40891bbf"
+   },
+   {
+    "text": "아니요, 안 가요. 지하철을 타세요.",
+    "voice": "male",
+    "who": "driver",
+    "key": "d213b9dc"
+   },
+   {
+    "text": "지하철역이 어디에 있어요?",
+    "voice": "female",
+    "who": "otter",
+    "key": "66569ea1"
+   },
+   {
+    "text": "은행 앞에 있어요.",
+    "voice": "male",
+    "who": "driver",
+    "key": "f98e9137"
+   }
+  ],
+  "joinKey": "5b3e9b70"
+ },
+ {
+  "part": "C",
+  "title": "Day 28 (eps)",
+  "items": [
+   {
+    "text": "지하철",
+    "voice": "female",
+    "key": "a6b7939d"
+   },
+   {
+    "text": "지하철을 타요.",
+    "voice": "female",
+    "key": "66c579d1"
+   },
+   {
+    "text": "버스를 타요.",
+    "voice": "female",
+    "key": "b2875053"
+   },
+   {
+    "text": "역",
+    "voice": "female",
+    "key": "4a937dd6"
+   },
+   {
+    "text": "역이 어디에 있어요?",
+    "voice": "female",
+    "key": "fcff73a3"
+   },
+   {
+    "text": "정류장",
+    "voice": "female",
+    "key": "b7969bf5"
+   },
+   {
+    "text": "정류장이 은행 앞에 있어요.",
+    "voice": "female",
+    "key": "31e77656"
+   },
+   {
+    "text": "타다",
+    "voice": "female",
+    "key": "b9f525eb"
+   },
+   {
+    "text": "지하철을 타세요.",
+    "voice": "female",
+    "key": "98a1c3e3"
+   },
+   {
+    "text": "내리다",
+    "voice": "female",
+    "key": "40311259"
+   },
+   {
+    "text": "여기에서 내려요.",
+    "voice": "female",
+    "key": "735d76c7"
+   },
+   {
+    "text": "다음",
+    "voice": "female",
+    "key": "04064b37"
+   },
+   {
+    "text": "다음 역",
+    "voice": "female",
+    "key": "4ab32408"
+   },
+   {
+    "text": "버스를 타고 시청에서 내려요.",
+    "voice": "female",
+    "key": "3e37dfb0"
+   },
+   {
+    "text": "다음 정류장에서 내려요.",
+    "voice": "female",
+    "key": "789fd9a3"
+   },
+   {
+    "text": "다음 역에서 내리세요.",
+    "voice": "female",
+    "key": "c5a186aa"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 29 라디오",
+  "items": [
+   {
+    "text": "실례합니다. 강남역에 어떻게 가요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "bcc9d8d7"
+   },
+   {
+    "text": "여기에서 1호선을 타세요. 그리고 시청역에서 2호선으로 갈아타세요.",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "0cffa950"
+   },
+   {
+    "text": "교통카드 충전은 어디에서 해요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "c3376d5d"
+   },
+   {
+    "text": "역 안 편의점에서 해요.",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "6a8b0578"
+   }
+  ],
+  "joinKey": "f8679387"
+ },
+ {
+  "part": "C",
+  "title": "Day 29 (eps)",
+  "items": [
+   {
+    "text": "호선",
+    "voice": "female",
+    "key": "675e8b7f"
+   },
+   {
+    "text": "1호선을 타세요.",
+    "voice": "female",
+    "key": "566ab280"
+   },
+   {
+    "text": "갈아타다",
+    "voice": "female",
+    "key": "f6a6a767"
+   },
+   {
+    "text": "시청역에서 갈아타요.",
+    "voice": "female",
+    "key": "22a36261"
+   },
+   {
+    "text": "1호선으로 갈아타세요.",
+    "voice": "female",
+    "key": "a89d65e4"
+   },
+   {
+    "text": "교통카드",
+    "voice": "female",
+    "key": "6a9df948"
+   },
+   {
+    "text": "교통카드가 있어요?",
+    "voice": "female",
+    "key": "b89a3e85"
+   },
+   {
+    "text": "충전하다",
+    "voice": "female",
+    "key": "5647a36e"
+   },
+   {
+    "text": "교통카드를 충전해요.",
+    "voice": "female",
+    "key": "7d5d3d35"
+   },
+   {
+    "text": "찍다",
+    "voice": "female",
+    "key": "879901d6"
+   },
+   {
+    "text": "카드를 찍으세요.",
+    "voice": "female",
+    "key": "e5d946e0"
+   },
+   {
+    "text": "편의점",
+    "voice": "female",
+    "key": "398e7315"
+   },
+   {
+    "text": "편의점에서 충전해요.",
+    "voice": "female",
+    "key": "d1144dc8"
+   },
+   {
+    "text": "서울역에서 1호선으로 갈아타세요.",
+    "voice": "female",
+    "key": "c33a5d85"
+   },
+   {
+    "text": "편의점에서 교통카드를 충전해요.",
+    "voice": "female",
+    "key": "c8966b79"
+   },
+   {
+    "text": "교통카드를 찍으세요.",
+    "voice": "female",
+    "key": "9191cdc5"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 30 라디오",
+  "items": [
+   {
+    "text": "기사님, 안산 공장으로 가 주세요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "ae309bbc"
+   },
+   {
+    "text": "네. 공장 앞에서 내려요?",
+    "voice": "male",
+    "who": "driver",
+    "key": "1c73e2e3"
+   },
+   {
+    "text": "아니요, 정류장 옆에서 내려 주세요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "712d5a6c"
+   }
+  ],
+  "joinKey": "49b00793"
+ },
+ {
+  "part": "C",
+  "title": "Day 30 (eps)",
+  "items": [
+   {
+    "text": "택시",
+    "voice": "female",
+    "key": "a3fac32e"
+   },
+   {
+    "text": "택시를 타요.",
+    "voice": "female",
+    "key": "83ad6108"
+   },
+   {
+    "text": "걸어가다",
+    "voice": "female",
+    "key": "f95e0dc7"
+   },
+   {
+    "text": "역까지 걸어가요.",
+    "voice": "female",
+    "key": "2636fa78"
+   },
+   {
+    "text": "역 앞에서 내려 주세요.",
+    "voice": "female",
+    "key": "07a41c32"
+   },
+   {
+    "text": "시청역에서 2호선으로 갈아타세요.",
+    "voice": "female",
+    "key": "27a07a19"
+   },
+   {
+    "text": "교통카드를 충전해 주세요.",
+    "voice": "female",
+    "key": "bc19792b"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 31 라디오",
+  "items": [
+   {
+    "text": "여기는 화기엄금 구역이에요. 담배를 피우면 안 돼요.",
+    "voice": "male",
+    "who": "boss",
+    "key": "ff13e0af"
+   },
+   {
+    "text": "휴게실에서는 괜찮아요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "1774d38b"
+   },
+   {
+    "text": "아니요, 공장 안은 모두 금연이에요.",
+    "voice": "male",
+    "who": "boss",
+    "key": "79f54cb8"
+   },
+   {
+    "text": "흡연실은 공장 밖에 있어요.",
+    "voice": "male",
+    "who": "boss",
+    "key": "1988c7a5"
+   }
+  ],
+  "joinKey": "a7a4559e"
+ },
+ {
+  "part": "C",
+  "title": "Day 31 (eps)",
+  "items": [
+   {
+    "text": "여기는 금연이에요.",
+    "voice": "female",
+    "key": "63aa6eb9"
+   },
+   {
+    "text": "출입금지",
+    "voice": "female",
+    "key": "80b7087c"
+   },
+   {
+    "text": "출입금지 구역이에요.",
+    "voice": "female",
+    "key": "0ec80451"
+   },
+   {
+    "text": "화기엄금",
+    "voice": "female",
+    "key": "88c72cc7"
+   },
+   {
+    "text": "화기엄금! 불을 쓰면 안 돼요.",
+    "voice": "female",
+    "key": "f19853e0"
+   },
+   {
+    "text": "담배",
+    "voice": "female",
+    "key": "688d0333"
+   },
+   {
+    "text": "담배가 있어요?",
+    "voice": "female",
+    "key": "06ec4a52"
+   },
+   {
+    "text": "피우다",
+    "voice": "female",
+    "key": "927f7a1d"
+   },
+   {
+    "text": "담배를 피워요.",
+    "voice": "female",
+    "key": "8b527735"
+   },
+   {
+    "text": "여기에서 담배를 피우면 안 돼요.",
+    "voice": "female",
+    "key": "6d3f05f9"
+   },
+   {
+    "text": "관계자",
+    "voice": "female",
+    "key": "36934c81"
+   },
+   {
+    "text": "관계자 외 출입금지",
+    "voice": "female",
+    "key": "e0f2d470"
+   },
+   {
+    "text": "관계자 외에는 들어가면 안 됩니다.",
+    "voice": "female",
+    "key": "ae657896"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 32 라디오",
+  "items": [
+   {
+    "text": "범이 씨, 거기 바닥이 미끄러우니까 조심하세요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "13f20d80"
+   },
+   {
+    "text": "네. 왜 미끄러워요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "a33a7cab"
+   },
+   {
+    "text": "아까 기름이 떨어졌어요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "4e21e05b"
+   },
+   {
+    "text": "그리고 저 사다리는 위험하니까 쓰지 마세요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "0759e0a9"
+   }
+  ],
+  "joinKey": "90e44a1d"
+ },
+ {
+  "part": "C",
+  "title": "Day 32 (eps)",
+  "items": [
+   {
+    "text": "위험하다",
+    "voice": "female",
+    "key": "2ed27e47"
+   },
+   {
+    "text": "여기는 위험해요.",
+    "voice": "female",
+    "key": "b0d99bd7"
+   },
+   {
+    "text": "조심하다",
+    "voice": "female",
+    "key": "5ceee55f"
+   },
+   {
+    "text": "조심하세요!",
+    "voice": "female",
+    "key": "de1c3874"
+   },
+   {
+    "text": "바닥",
+    "voice": "female",
+    "key": "9882a3fc"
+   },
+   {
+    "text": "바닥이 젖었어요.",
+    "voice": "female",
+    "key": "65830468"
+   },
+   {
+    "text": "미끄럽다",
+    "voice": "female",
+    "key": "a1bcc78a"
+   },
+   {
+    "text": "바닥이 미끄러워요.",
+    "voice": "female",
+    "key": "9d927faa"
+   },
+   {
+    "text": "감전",
+    "voice": "female",
+    "key": "e2d82e3b"
+   },
+   {
+    "text": "감전 주의",
+    "voice": "female",
+    "key": "48a9874d"
+   },
+   {
+    "text": "추락",
+    "voice": "female",
+    "key": "fabd8e64"
+   },
+   {
+    "text": "추락 주의",
+    "voice": "female",
+    "key": "12f99b18"
+   },
+   {
+    "text": "주의",
+    "voice": "female",
+    "key": "223176b3"
+   },
+   {
+    "text": "미끄럼 주의",
+    "voice": "female",
+    "key": "f61b189b"
+   },
+   {
+    "text": "바닥이 미끄러우니까 조심하세요.",
+    "voice": "female",
+    "key": "931ac166"
+   },
+   {
+    "text": "위험하니까 들어가지 마세요.",
+    "voice": "female",
+    "key": "b8230c07"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 33 라디오",
+  "items": [
+   {
+    "text": "안내 말씀 드리겠습니다. B동 뒤는 고압 전기 구역입니다.",
+    "voice": "male",
+    "who": "boss",
+    "key": "80603d8b"
+   },
+   {
+    "text": "관계자 외에는 들어가면 안 됩니다.",
+    "voice": "male",
+    "who": "boss",
+    "key": "344c711b"
+   },
+   {
+    "text": "소화기는 각 층 비상구 옆에 있습니다.",
+    "voice": "male",
+    "who": "boss",
+    "key": "d3190612"
+   },
+   {
+    "text": "불이 나면 비상구로 나가십시오.",
+    "voice": "male",
+    "who": "boss",
+    "key": "75b2ba66"
+   }
+  ],
+  "joinKey": "a31f19a7"
+ },
+ {
+  "part": "C",
+  "title": "Day 33 (eps)",
+  "items": [
+   {
+    "text": "여기는 위험 구역입니다.",
+    "voice": "female",
+    "key": "2b8acf21"
+   },
+   {
+    "text": "구역",
+    "voice": "female",
+    "key": "572d6e4c"
+   },
+   {
+    "text": "위험 구역",
+    "voice": "female",
+    "key": "34852a4e"
+   },
+   {
+    "text": "고압",
+    "voice": "female",
+    "key": "d170ddc8"
+   },
+   {
+    "text": "고압 전기 위험",
+    "voice": "female",
+    "key": "1f9c17c8"
+   },
+   {
+    "text": "비상구는 왼쪽에 있습니다.",
+    "voice": "female",
+    "key": "f0c59a02"
+   },
+   {
+    "text": "소화기",
+    "voice": "female",
+    "key": "4366ad75"
+   },
+   {
+    "text": "소화기가 어디에 있어요?",
+    "voice": "female",
+    "key": "641b3af8"
+   },
+   {
+    "text": "불",
+    "voice": "female",
+    "key": "b037d4d5"
+   },
+   {
+    "text": "불이 났어요!",
+    "voice": "female",
+    "key": "3f8ad7fa"
+   },
+   {
+    "text": "왼쪽",
+    "voice": "female",
+    "key": "53af534c"
+   },
+   {
+    "text": "왼쪽으로 가세요.",
+    "voice": "female",
+    "key": "a38959aa"
+   },
+   {
+    "text": "오른쪽",
+    "voice": "female",
+    "key": "9d7e2372"
+   },
+   {
+    "text": "오른쪽에 있어요.",
+    "voice": "female",
+    "key": "57267360"
+   },
+   {
+    "text": "비상구는 오른쪽에 있습니다.",
+    "voice": "female",
+    "key": "c89a7c6a"
+   },
+   {
+    "text": "불이 나면 비상구로 나가십시오.",
+    "voice": "female",
+    "key": "d8eddaa3"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 34 라디오",
+  "items": [
+   {
+    "text": "범이 씨, 어디 가요?",
+    "voice": "female",
+    "who": "magpie",
+    "key": "7940940e"
+   },
+   {
+    "text": "은행에 가요. 고향에 돈을 보내려고요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "dbe91edc"
+   },
+   {
+    "text": "저도 통장을 만들려고 해요. 같이 가요!",
+    "voice": "female",
+    "who": "magpie",
+    "key": "d9278bc9"
+   }
+  ],
+  "joinKey": "e5d57524"
+ },
+ {
+  "part": "C",
+  "title": "Day 34 (eps)",
+  "items": [
+   {
+    "text": "은행에 가요.",
+    "voice": "female",
+    "key": "f28d7bca"
+   },
+   {
+    "text": "돈",
+    "voice": "female",
+    "key": "704d7a15"
+   },
+   {
+    "text": "돈이 없어요.",
+    "voice": "female",
+    "key": "3b042779"
+   },
+   {
+    "text": "통장",
+    "voice": "female",
+    "key": "1bb5b141"
+   },
+   {
+    "text": "통장을 만들어요.",
+    "voice": "female",
+    "key": "66ff13b1"
+   },
+   {
+    "text": "보내다",
+    "voice": "female",
+    "key": "e70e0f81"
+   },
+   {
+    "text": "돈을 보내요.",
+    "voice": "female",
+    "key": "ddc8cc9b"
+   },
+   {
+    "text": "송금하다",
+    "voice": "female",
+    "key": "acf84e8a"
+   },
+   {
+    "text": "고향에 송금해요.",
+    "voice": "female",
+    "key": "0db22e55"
+   },
+   {
+    "text": "고향",
+    "voice": "female",
+    "key": "a18b5538"
+   },
+   {
+    "text": "고향이 어디예요?",
+    "voice": "female",
+    "key": "2fdc80cd"
+   },
+   {
+    "text": "가족",
+    "voice": "female",
+    "key": "f5e62b94"
+   },
+   {
+    "text": "가족이 보고 싶어요.",
+    "voice": "female",
+    "key": "054e4a10"
+   },
+   {
+    "text": "돈을 보내려고 은행에 갔어요.",
+    "voice": "female",
+    "key": "7426ef7a"
+   },
+   {
+    "text": "고향에 돈을 보내려고 은행에 갔어요.",
+    "voice": "female",
+    "key": "243ff519"
+   },
+   {
+    "text": "가족에게 돈을 보내려고 해요.",
+    "voice": "female",
+    "key": "0fc1ada2"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 35 라디오",
+  "items": [
+   {
+    "text": "어떻게 오셨어요?",
+    "voice": "female",
+    "who": "clerk",
+    "key": "2bae1fc3"
+   },
+   {
+    "text": "인도네시아로 돈을 보내려고 해요. 수수료가 얼마예요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "75036203"
+   },
+   {
+    "text": "수수료는 오천 원이에요. 외국인등록증 보여 주세요.",
+    "voice": "female",
+    "who": "clerk",
+    "key": "41d62241"
+   }
+  ],
+  "joinKey": "a4526940"
+ },
+ {
+  "part": "C",
+  "title": "Day 35 (eps)",
+  "items": [
+   {
+    "text": "환전하다",
+    "voice": "female",
+    "key": "bbfe950f"
+   },
+   {
+    "text": "달러로 환전해요.",
+    "voice": "female",
+    "key": "c23c872b"
+   },
+   {
+    "text": "수수료",
+    "voice": "female",
+    "key": "888a0c91"
+   },
+   {
+    "text": "수수료가 얼마예요?",
+    "voice": "female",
+    "key": "86afec42"
+   },
+   {
+    "text": "달러",
+    "voice": "female",
+    "key": "a466aa5f"
+   },
+   {
+    "text": "100달러",
+    "voice": "female",
+    "key": "355678ea"
+   },
+   {
+    "text": "신분증",
+    "voice": "female",
+    "key": "072fec42"
+   },
+   {
+    "text": "신분증 보여 주세요.",
+    "voice": "female",
+    "key": "74c5d4c0"
+   },
+   {
+    "text": "외국인등록증",
+    "voice": "female",
+    "key": "85fa7cc5"
+   },
+   {
+    "text": "외국인등록증이 있어요?",
+    "voice": "female",
+    "key": "967085a4"
+   },
+   {
+    "text": "번호표",
+    "voice": "female",
+    "key": "8d6a9a11"
+   },
+   {
+    "text": "번호표를 뽑으세요.",
+    "voice": "female",
+    "key": "b1dded9e"
+   },
+   {
+    "text": "기다리다",
+    "voice": "female",
+    "key": "3512c583"
+   },
+   {
+    "text": "잠깐만 기다리세요.",
+    "voice": "female",
+    "key": "929217c9"
+   },
+   {
+    "text": "신분증 좀 보여 주세요.",
+    "voice": "female",
+    "key": "4339bd70"
+   },
+   {
+    "text": "번호표를 뽑고 기다리세요.",
+    "voice": "female",
+    "key": "303eab5a"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 36 라디오",
+  "items": [
+   {
+    "text": "인도네시아로 소포를 보내려고 하는데 얼마예요?",
+    "voice": "female",
+    "who": "otter",
+    "key": "95105ea8"
+   },
+   {
+    "text": "무게를 재 볼게요. 3킬로네요.",
+    "voice": "female",
+    "who": "clerk",
+    "key": "113d5e5e"
+   },
+   {
+    "text": "항공편은 삼만 원이고 일주일 걸려요. 선편은 만 원인데 한 달 걸려요.",
+    "voice": "female",
+    "who": "clerk",
+    "key": "6d6c51ff"
+   },
+   {
+    "text": "그럼 항공편으로 보내 주세요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "b6e581f7"
+   }
+  ],
+  "joinKey": "7f5b86eb"
+ },
+ {
+  "part": "C",
+  "title": "Day 36 (eps)",
+  "items": [
+   {
+    "text": "우체국",
+    "voice": "female",
+    "key": "5f7215d2"
+   },
+   {
+    "text": "우체국이 어디에 있어요?",
+    "voice": "female",
+    "key": "6e07063f"
+   },
+   {
+    "text": "소포",
+    "voice": "female",
+    "key": "898541ff"
+   },
+   {
+    "text": "소포를 보내요.",
+    "voice": "female",
+    "key": "bf372079"
+   },
+   {
+    "text": "택배",
+    "voice": "female",
+    "key": "ff854302"
+   },
+   {
+    "text": "택배가 왔어요.",
+    "voice": "female",
+    "key": "f0c1a4d4"
+   },
+   {
+    "text": "주소",
+    "voice": "female",
+    "key": "763520ef"
+   },
+   {
+    "text": "주소를 쓰세요.",
+    "voice": "female",
+    "key": "1af7b1a9"
+   },
+   {
+    "text": "무게",
+    "voice": "female",
+    "key": "4ea9f327"
+   },
+   {
+    "text": "무게를 재요.",
+    "voice": "female",
+    "key": "6d37356f"
+   },
+   {
+    "text": "킬로",
+    "voice": "female",
+    "key": "61d2c92f"
+   },
+   {
+    "text": "3킬로예요.",
+    "voice": "female",
+    "key": "f4826c52"
+   },
+   {
+    "text": "항공편",
+    "voice": "female",
+    "key": "0c7404f3"
+   },
+   {
+    "text": "항공편으로 보내요.",
+    "voice": "female",
+    "key": "12cf656b"
+   },
+   {
+    "text": "선편",
+    "voice": "female",
+    "key": "5be6f16f"
+   },
+   {
+    "text": "선편은 싸요.",
+    "voice": "female",
+    "key": "1e24f36f"
+   },
+   {
+    "text": "걸리다",
+    "voice": "female",
+    "key": "265cff3d"
+   },
+   {
+    "text": "일주일 걸려요.",
+    "voice": "female",
+    "key": "3617cda5"
+   },
+   {
+    "text": "여기에 주소를 쓰세요.",
+    "voice": "female",
+    "key": "c87e3c95"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 37 라디오",
+  "items": [
+   {
+    "text": "범이 씨, 토요일에 뭐 했어요?",
+    "voice": "female",
+    "who": "otter",
+    "key": "12024af4"
+   },
+   {
+    "text": "아침에 고향에 돈을 보내려고 은행에 갔어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "05a261f2"
+   },
+   {
+    "text": "그리고 동생에게 선물을 보내려고 우체국에도 갔어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "f04c90cd"
+   },
+   {
+    "text": "와, 바빴네요!",
+    "voice": "female",
+    "who": "otter",
+    "key": "48165da8"
+   }
+  ],
+  "joinKey": "1b1e970a"
+ },
+ {
+  "part": "C",
+  "title": "Day 37 (eps)",
+  "items": [
+   {
+    "text": "편지",
+    "voice": "female",
+    "key": "91a79f5f"
+   },
+   {
+    "text": "편지를 써요.",
+    "voice": "female",
+    "key": "b946c40b"
+   },
+   {
+    "text": "부치다",
+    "voice": "female",
+    "key": "3471a0d1"
+   },
+   {
+    "text": "소포를 부쳐요.",
+    "voice": "female",
+    "key": "c6aeb4c1"
+   },
+   {
+    "text": "편지를 부치려고 우체국에 가요.",
+    "voice": "female",
+    "key": "be725772"
+   },
+   {
+    "text": "환전하려고 은행에 왔어요.",
+    "voice": "female",
+    "key": "1a322282"
+   },
+   {
+    "text": "선편은 한 달 걸려요.",
+    "voice": "female",
+    "key": "57e15129"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 38 라디오",
+  "items": [
+   {
+    "text": "이게 근로계약서예요. 천천히 읽어 보세요.",
+    "voice": "male",
+    "who": "boss",
+    "key": "81dbb034"
+   },
+   {
+    "text": "근무 시간은 몇 시부터 몇 시까지예요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "405d9129"
+   },
+   {
+    "text": "여덟 시부터 다섯 시까지예요. 휴일은 토요일하고 일요일이에요.",
+    "voice": "male",
+    "who": "boss",
+    "key": "72a6719a"
+   },
+   {
+    "text": "네, 알겠습니다. 여기에 서명할게요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "76172fdc"
+   }
+  ],
+  "joinKey": "0adb839a"
+ },
+ {
+  "part": "C",
+  "title": "Day 38 (eps)",
+  "items": [
+   {
+    "text": "근로계약서",
+    "voice": "female",
+    "key": "1554c518"
+   },
+   {
+    "text": "근로계약서를 읽어요.",
+    "voice": "female",
+    "key": "92438fff"
+   },
+   {
+    "text": "서명하다",
+    "voice": "female",
+    "key": "1ac45180"
+   },
+   {
+    "text": "여기에 서명하세요.",
+    "voice": "female",
+    "key": "fcdd7ace"
+   },
+   {
+    "text": "월급",
+    "voice": "female",
+    "key": "01c22828"
+   },
+   {
+    "text": "월급이 얼마예요?",
+    "voice": "female",
+    "key": "458f8849"
+   },
+   {
+    "text": "기본급",
+    "voice": "female",
+    "key": "41473e82"
+   },
+   {
+    "text": "기본급은 이백만 원이에요.",
+    "voice": "female",
+    "key": "312d20d9"
+   },
+   {
+    "text": "근무 시간",
+    "voice": "female",
+    "key": "eb68901d"
+   },
+   {
+    "text": "근무 시간은 아홉 시부터 여섯 시까지예요.",
+    "voice": "female",
+    "key": "9a58721b"
+   },
+   {
+    "text": "휴일",
+    "voice": "female",
+    "key": "3a7e4497"
+   },
+   {
+    "text": "휴일은 일요일이에요.",
+    "voice": "female",
+    "key": "7a6064cf"
+   },
+   {
+    "text": "계약 기간",
+    "voice": "female",
+    "key": "dba72d80"
+   },
+   {
+    "text": "계약 기간은 일 년이에요.",
+    "voice": "female",
+    "key": "9d636832"
+   },
+   {
+    "text": "아홉 시부터 여섯 시까지 일해요.",
+    "voice": "female",
+    "key": "2497e50d"
+   },
+   {
+    "text": "여기에 서명해 주세요.",
+    "voice": "female",
+    "key": "f6008d5e"
+   },
+   {
+    "text": "계약 기간은 삼 년이에요.",
+    "voice": "female",
+    "key": "1d707372"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 39 라디오",
+  "items": [
+   {
+    "text": "이번 달 월급이 지난달보다 많아요. 왜 그래요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "630cc2e0"
+   },
+   {
+    "text": "야간근무를 했어요. 그래서 야간 수당이 포함됐어요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "b5edcad4"
+   },
+   {
+    "text": "아, 연장근로 수당도 있어요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "843e1bb3"
+   },
+   {
+    "text": "네, 급여명세서 아래에 있어요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "05463e2b"
+   }
+  ],
+  "joinKey": "215775a3"
+ },
+ {
+  "part": "C",
+  "title": "Day 39 (eps)",
+  "items": [
+   {
+    "text": "급여명세서",
+    "voice": "female",
+    "key": "03e200f9"
+   },
+   {
+    "text": "급여명세서를 확인하세요.",
+    "voice": "female",
+    "key": "925984d6"
+   },
+   {
+    "text": "연장근로",
+    "voice": "female",
+    "key": "bbd0d120"
+   },
+   {
+    "text": "어제 연장근로를 했어요.",
+    "voice": "female",
+    "key": "eb1ba220"
+   },
+   {
+    "text": "야간근무",
+    "voice": "female",
+    "key": "4f25dc8f"
+   },
+   {
+    "text": "이번 주는 야간근무예요.",
+    "voice": "female",
+    "key": "9b52678b"
+   },
+   {
+    "text": "수당",
+    "voice": "female",
+    "key": "a2995154"
+   },
+   {
+    "text": "야간 수당이 있어요.",
+    "voice": "female",
+    "key": "693e9664"
+   },
+   {
+    "text": "포함되다",
+    "voice": "female",
+    "key": "2019486f"
+   },
+   {
+    "text": "식비가 포함됐어요.",
+    "voice": "female",
+    "key": "64aa4ef8"
+   },
+   {
+    "text": "세금",
+    "voice": "female",
+    "key": "2c6a89b7"
+   },
+   {
+    "text": "세금을 내요.",
+    "voice": "female",
+    "key": "3b99a98f"
+   },
+   {
+    "text": "보험",
+    "voice": "female",
+    "key": "6dcbc62b"
+   },
+   {
+    "text": "건강보험이 있어요.",
+    "voice": "female",
+    "key": "3aa19486"
+   },
+   {
+    "text": "급여명세서에 연장근로 수당이 포함되었어요.",
+    "voice": "female",
+    "key": "bc8e6dfd"
+   },
+   {
+    "text": "이번 달은 야간근무를 해서 월급이 많아요.",
+    "voice": "female",
+    "key": "cc74eef2"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 40 라디오",
+  "items": [
+   {
+    "text": "반장님, 다음 주 금요일에 연차 휴가를 쓰려고 해요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "0b0168b3"
+   },
+   {
+    "text": "왜요? 무슨 일 있어요?",
+    "voice": "male",
+    "who": "boss",
+    "key": "163a34a4"
+   },
+   {
+    "text": "친구 결혼식에 가려고 해요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "67948f7f"
+   },
+   {
+    "text": "알겠어요. 사무실에 가서 휴가 신청서를 쓰세요.",
+    "voice": "male",
+    "who": "boss",
+    "key": "b898eb85"
+   }
+  ],
+  "joinKey": "6a326122"
+ },
+ {
+  "part": "C",
+  "title": "Day 40 (eps)",
+  "items": [
+   {
+    "text": "연차 휴가",
+    "voice": "female",
+    "key": "87e99e11"
+   },
+   {
+    "text": "연차 휴가가 며칠 있어요?",
+    "voice": "female",
+    "key": "7c7737ca"
+   },
+   {
+    "text": "신청하다",
+    "voice": "female",
+    "key": "f6e58c64"
+   },
+   {
+    "text": "휴가를 신청해요.",
+    "voice": "female",
+    "key": "9e4bcf8a"
+   },
+   {
+    "text": "다음 주",
+    "voice": "female",
+    "key": "3bc7836b"
+   },
+   {
+    "text": "다음 주에 쉬어요.",
+    "voice": "female",
+    "key": "ce965909"
+   },
+   {
+    "text": "금요일",
+    "voice": "female",
+    "key": "4165b97d"
+   },
+   {
+    "text": "금요일에 만나요.",
+    "voice": "female",
+    "key": "6ddba1bb"
+   },
+   {
+    "text": "월요일",
+    "voice": "female",
+    "key": "460596f9"
+   },
+   {
+    "text": "월요일부터 일해요.",
+    "voice": "female",
+    "key": "c7963869"
+   },
+   {
+    "text": "주말에 쉬어요.",
+    "voice": "female",
+    "key": "79db48e9"
+   },
+   {
+    "text": "며칠",
+    "voice": "female",
+    "key": "3c539447"
+   },
+   {
+    "text": "며칠 쉬어요?",
+    "voice": "female",
+    "key": "70bc4a6c"
+   },
+   {
+    "text": "다음 주 금요일에 연차 휴가를 쓰려고 해요.",
+    "voice": "female",
+    "key": "1d8c5891"
+   },
+   {
+    "text": "월요일에 휴가를 신청하려고 해요.",
+    "voice": "female",
+    "key": "171563e0"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 41 라디오",
+  "items": [
+   {
+    "text": "반장님, 죄송해요. 버스가 안 와서 조금 늦을 것 같아요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "9c63cefa"
+   },
+   {
+    "text": "몇 시에 와요?",
+    "voice": "male",
+    "who": "boss",
+    "key": "32f8b60a"
+   },
+   {
+    "text": "아홉 시 반에 도착해요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "06e21e62"
+   },
+   {
+    "text": "알겠어요. 다음에는 일찍 나오세요.",
+    "voice": "male",
+    "who": "boss",
+    "key": "46ca9807"
+   }
+  ],
+  "joinKey": "80f85c64"
+ },
+ {
+  "part": "C",
+  "title": "Day 41 (eps)",
+  "items": [
+   {
+    "text": "결근",
+    "voice": "female",
+    "key": "6a5302f3"
+   },
+   {
+    "text": "어제 결근했어요.",
+    "voice": "female",
+    "key": "8d181807"
+   },
+   {
+    "text": "지각",
+    "voice": "female",
+    "key": "e045cac4"
+   },
+   {
+    "text": "지각하면 안 돼요.",
+    "voice": "female",
+    "key": "37f13c22"
+   },
+   {
+    "text": "조퇴",
+    "voice": "female",
+    "key": "8c350a4b"
+   },
+   {
+    "text": "오늘 조퇴해도 돼요?",
+    "voice": "female",
+    "key": "e4e95028"
+   },
+   {
+    "text": "몸",
+    "voice": "female",
+    "key": "80428e45"
+   },
+   {
+    "text": "몸이 안 좋아요.",
+    "voice": "female",
+    "key": "d3bf59f8"
+   },
+   {
+    "text": "늦다",
+    "voice": "female",
+    "key": "d2d797ed"
+   },
+   {
+    "text": "버스가 늦게 왔어요.",
+    "voice": "female",
+    "key": "5214ffc5"
+   },
+   {
+    "text": "연락하다",
+    "voice": "female",
+    "key": "834d30e4"
+   },
+   {
+    "text": "반장님께 연락하세요.",
+    "voice": "female",
+    "key": "5c62a6dd"
+   },
+   {
+    "text": "몸이 아파서 조퇴를 신청했어요.",
+    "voice": "female",
+    "key": "f3ea936c"
+   },
+   {
+    "text": "조퇴해도 돼요?",
+    "voice": "female",
+    "key": "825abc92"
+   },
+   {
+    "text": "버스가 늦게 와서 지각했어요.",
+    "voice": "female",
+    "key": "a0fd79fc"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 42 라디오",
+  "items": [
+   {
+    "text": "반장님, 오늘 작업이 다 끝났습니다.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "86fa8d4f"
+   },
+   {
+    "text": "수고했어요. 기계 전원은 껐어요?",
+    "voice": "male",
+    "who": "boss",
+    "key": "53909897"
+   },
+   {
+    "text": "네, 확인했습니다. 먼저 가 보겠습니다.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "cd3836af"
+   },
+   {
+    "text": "네, 수고하셨습니다. 안녕히 가세요.",
+    "voice": "male",
+    "who": "boss",
+    "key": "fd042adc"
+   }
+  ],
+  "joinKey": "8c0f742a"
+ },
+ {
+  "part": "C",
+  "title": "Day 42 (eps)",
+  "items": [
+   {
+    "text": "인사하다",
+    "voice": "female",
+    "key": "ef642937"
+   },
+   {
+    "text": "선배에게 인사해요.",
+    "voice": "female",
+    "key": "d3458071"
+   },
+   {
+    "text": "선배",
+    "voice": "female",
+    "key": "e4124887"
+   },
+   {
+    "text": "선배님, 안녕하세요.",
+    "voice": "female",
+    "key": "991fa1b4"
+   },
+   {
+    "text": "보고하다",
+    "voice": "female",
+    "key": "f4fe829f"
+   },
+   {
+    "text": "반장님께 보고해요.",
+    "voice": "female",
+    "key": "687f1b46"
+   },
+   {
+    "text": "수고하셨습니다",
+    "voice": "female",
+    "key": "cf5bd1aa"
+   },
+   {
+    "text": "오늘도 수고하셨습니다.",
+    "voice": "female",
+    "key": "7a4e38f4"
+   },
+   {
+    "text": "먼저 가 보겠습니다",
+    "voice": "female",
+    "key": "d8538e64"
+   },
+   {
+    "text": "반장님, 먼저 가 보겠습니다.",
+    "voice": "female",
+    "key": "b3d63f4b"
+   },
+   {
+    "text": "안녕히 가세요",
+    "voice": "female",
+    "key": "6a96a67c"
+   },
+   {
+    "text": "안녕히 가세요!",
+    "voice": "female",
+    "key": "2827e467"
+   },
+   {
+    "text": "안녕히 계세요",
+    "voice": "female",
+    "key": "60ad9b60"
+   },
+   {
+    "text": "안녕히 계세요!",
+    "voice": "female",
+    "key": "724b6753"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 43 라디오",
+  "items": [
+   {
+    "text": "범이 씨, 이 상자는 B동으로 가야 돼요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "bbc4a203"
+   },
+   {
+    "text": "아, 죄송합니다. 제가 실수했습니다.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "189f690b"
+   },
+   {
+    "text": "지금 다시 옮기겠습니다.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "a4146e79"
+   },
+   {
+    "text": "괜찮아요. 다음에는 번호를 꼭 확인하세요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "20199c83"
+   }
+  ],
+  "joinKey": "024c1775"
+ },
+ {
+  "part": "C",
+  "title": "Day 43 (eps)",
+  "items": [
+   {
+    "text": "죄송합니다",
+    "voice": "female",
+    "key": "654f9327"
+   },
+   {
+    "text": "늦어서 죄송합니다.",
+    "voice": "female",
+    "key": "9c03e059"
+   },
+   {
+    "text": "미안해요",
+    "voice": "female",
+    "key": "4bd16997"
+   },
+   {
+    "text": "정말 미안해요.",
+    "voice": "female",
+    "key": "b0f07fa0"
+   },
+   {
+    "text": "실수하다",
+    "voice": "female",
+    "key": "85211567"
+   },
+   {
+    "text": "제가 실수했어요.",
+    "voice": "female",
+    "key": "5295de7b"
+   },
+   {
+    "text": "사과하다",
+    "voice": "female",
+    "key": "eb7dc003"
+   },
+   {
+    "text": "친구에게 사과했어요.",
+    "voice": "female",
+    "key": "7f610a87"
+   },
+   {
+    "text": "다시",
+    "voice": "female",
+    "key": "940274e7"
+   },
+   {
+    "text": "다시 해 볼게요.",
+    "voice": "female",
+    "key": "9dc10ccb"
+   },
+   {
+    "text": "괜찮다",
+    "voice": "female",
+    "key": "8881be23"
+   },
+   {
+    "text": "괜찮아요.",
+    "voice": "female",
+    "key": "f7c71341"
+   },
+   {
+    "text": "다시 확인하겠습니다.",
+    "voice": "female",
+    "key": "01b5dba7"
+   },
+   {
+    "text": "죄송합니다. 제가 실수했습니다. 다시 확인하겠습니다.",
+    "voice": "female",
+    "key": "801e5a9c"
+   },
+   {
+    "text": "괜찮아요. 다음에 조심하세요.",
+    "voice": "female",
+    "key": "65a9fce5"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 44 라디오",
+  "items": [
+   {
+    "text": "어서 오세요! 들어오세요.",
+    "voice": "female",
+    "who": "magpie",
+    "key": "2ffbbfd4"
+   },
+   {
+    "text": "초대해 주셔서 감사합니다. 이거 집들이 선물이에요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "3527b4a3"
+   },
+   {
+    "text": "휴지하고 세제예요. 모든 일이 잘 풀리세요!",
+    "voice": "male",
+    "who": "tiger",
+    "key": "35914fbd"
+   },
+   {
+    "text": "와, 고마워요! 집이 좀 작지만 편하게 계세요.",
+    "voice": "female",
+    "who": "magpie",
+    "key": "264d27ec"
+   }
+  ],
+  "joinKey": "1358f070"
+ },
+ {
+  "part": "C",
+  "title": "Day 44 (eps)",
+  "items": [
+   {
+    "text": "집들이",
+    "voice": "female",
+    "key": "0a3b985a"
+   },
+   {
+    "text": "토요일에 집들이를 해요.",
+    "voice": "female",
+    "key": "00866082"
+   },
+   {
+    "text": "초대하다",
+    "voice": "female",
+    "key": "a933d483"
+   },
+   {
+    "text": "친구를 집에 초대해요.",
+    "voice": "female",
+    "key": "bc05afa8"
+   },
+   {
+    "text": "선물",
+    "voice": "female",
+    "key": "d80d7ca3"
+   },
+   {
+    "text": "선물을 준비해요.",
+    "voice": "female",
+    "key": "cdaa816f"
+   },
+   {
+    "text": "휴지를 샀어요.",
+    "voice": "female",
+    "key": "015cc391"
+   },
+   {
+    "text": "세제",
+    "voice": "female",
+    "key": "37d0569b"
+   },
+   {
+    "text": "세제가 필요해요.",
+    "voice": "female",
+    "key": "2eeb07f7"
+   },
+   {
+    "text": "초대해 주셔서 감사합니다",
+    "voice": "female",
+    "key": "329a15c2"
+   },
+   {
+    "text": "초대해 주셔서 감사합니다.",
+    "voice": "female",
+    "key": "94908284"
+   },
+   {
+    "text": "집이 좋네요",
+    "voice": "female",
+    "key": "28bcbf4f"
+   },
+   {
+    "text": "와, 집이 좋네요!",
+    "voice": "female",
+    "key": "82893d5c"
+   },
+   {
+    "text": "집들이 선물로 휴지를 샀어요.",
+    "voice": "female",
+    "key": "f4638474"
+   },
+   {
+    "text": "선물로 휴지하고 세제를 샀어요.",
+    "voice": "female",
+    "key": "1947c2d7"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 45 라디오",
+  "items": [
+   {
+    "text": "범이 씨, 다음 주 토요일에 우리 집에서 집들이를 해요. 올 수 있어요?",
+    "voice": "female",
+    "who": "bear",
+    "key": "1578f98c"
+   },
+   {
+    "text": "네, 갈게요! 초대해 줘서 고마워요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "6cb58c5b"
+   },
+   {
+    "text": "저녁 여섯 시에 와요. 선물은 필요 없어요!",
+    "voice": "female",
+    "who": "bear",
+    "key": "94db9c90"
+   },
+   {
+    "text": "그래도 휴지 하나 가져갈게요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "ad3d06fe"
+   }
+  ],
+  "joinKey": "015ed198"
+ },
+ {
+  "part": "C",
+  "title": "Day 45 (eps)",
+  "items": [
+   {
+    "text": "축하하다",
+    "voice": "female",
+    "key": "b02fca8e"
+   },
+   {
+    "text": "이사 축하해요!",
+    "voice": "female",
+    "key": "33c29183"
+   },
+   {
+    "text": "이사하다",
+    "voice": "female",
+    "key": "a1b9e88b"
+   },
+   {
+    "text": "지난주에 이사했어요.",
+    "voice": "female",
+    "key": "bc6add93"
+   },
+   {
+    "text": "먼저 가 보겠습니다. 수고하세요.",
+    "voice": "female",
+    "key": "1d8d3174"
+   },
+   {
+    "text": "제가 실수했습니다. 죄송합니다.",
+    "voice": "female",
+    "key": "250da1a4"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 46 라디오",
+  "items": [
+   {
+    "text": "범이 씨, 이 안내문 봤어요? 한국어 수업이 무료예요.",
+    "voice": "female",
+    "who": "magpie",
+    "key": "7420f9f4"
+   },
+   {
+    "text": "언제 해요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "63c12e05"
+   },
+   {
+    "text": "매주 일요일 오전 열 시부터 열두 시까지예요.",
+    "voice": "female",
+    "who": "magpie",
+    "key": "0e9ba2f7"
+   },
+   {
+    "text": "좋아요! 같이 신청해요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "551a6676"
+   }
+  ],
+  "joinKey": "a32c1675"
+ },
+ {
+  "part": "C",
+  "title": "Day 46 (eps)",
+  "items": [
+   {
+    "text": "안내문",
+    "voice": "female",
+    "key": "7ecb6191"
+   },
+   {
+    "text": "안내문을 읽으세요.",
+    "voice": "female",
+    "key": "63f0495a"
+   },
+   {
+    "text": "모집",
+    "voice": "female",
+    "key": "bc942c2c"
+   },
+   {
+    "text": "학생 모집",
+    "voice": "female",
+    "key": "d4aeb644"
+   },
+   {
+    "text": "기간",
+    "voice": "female",
+    "key": "280e871b"
+   },
+   {
+    "text": "신청 기간",
+    "voice": "female",
+    "key": "b05de47c"
+   },
+   {
+    "text": "대상",
+    "voice": "female",
+    "key": "ce997844"
+   },
+   {
+    "text": "대상: 외국인 근로자",
+    "voice": "female",
+    "key": "a3c5fe67"
+   },
+   {
+    "text": "참가비",
+    "voice": "female",
+    "key": "caaa4941"
+   },
+   {
+    "text": "참가비는 없어요.",
+    "voice": "female",
+    "key": "ce13e5fd"
+   },
+   {
+    "text": "무료",
+    "voice": "female",
+    "key": "8e8adbe7"
+   },
+   {
+    "text": "수업이 무료예요.",
+    "voice": "female",
+    "key": "7503bf1a"
+   },
+   {
+    "text": "문의",
+    "voice": "female",
+    "key": "03443927"
+   },
+   {
+    "text": "문의: 031-123-4567",
+    "voice": "female",
+    "key": "e7a4bab9"
+   },
+   {
+    "text": "외국인 근로자 한국어 수업은 무료예요.",
+    "voice": "female",
+    "key": "d7766c3e"
+   },
+   {
+    "text": "신청 기간은 이번 달 말까지입니다.",
+    "voice": "female",
+    "key": "270587bf"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 47 라디오",
+  "items": [
+   {
+    "text": "안내 말씀 드리겠습니다. 이번 주 토요일 오전 열 시에 기숙사 소독이 있습니다.",
+    "voice": "male",
+    "who": "boss",
+    "key": "09e3cb86"
+   },
+   {
+    "text": "소독 전에 음식은 냉장고에 넣어 주시기 바랍니다.",
+    "voice": "male",
+    "who": "boss",
+    "key": "b962cc86"
+   },
+   {
+    "text": "소독 시간에는 방에 있으면 안 됩니다. 열두 시 이후에 들어오십시오.",
+    "voice": "male",
+    "who": "boss",
+    "key": "d58d517c"
+   }
+  ],
+  "joinKey": "ed2d1abd"
+ },
+ {
+  "part": "C",
+  "title": "Day 47 (eps)",
+  "items": [
+   {
+    "text": "소독",
+    "voice": "female",
+    "key": "70b77aa4"
+   },
+   {
+    "text": "내일 소독이 있어요.",
+    "voice": "female",
+    "key": "bf50e784"
+   },
+   {
+    "text": "일정",
+    "voice": "female",
+    "key": "f79fccc4"
+   },
+   {
+    "text": "일정을 확인하세요.",
+    "voice": "female",
+    "key": "3c3316ff"
+   },
+   {
+    "text": "창문",
+    "voice": "female",
+    "key": "40ecb07a"
+   },
+   {
+    "text": "창문을 여세요.",
+    "voice": "female",
+    "key": "3cbf8d2c"
+   },
+   {
+    "text": "열다",
+    "voice": "female",
+    "key": "9697936f"
+   },
+   {
+    "text": "문을 열어요.",
+    "voice": "female",
+    "key": "93de056b"
+   },
+   {
+    "text": "닫다",
+    "voice": "female",
+    "key": "ca6c4ac8"
+   },
+   {
+    "text": "창문을 닫으세요.",
+    "voice": "female",
+    "key": "a63c1c31"
+   },
+   {
+    "text": "방을 청소해요.",
+    "voice": "female",
+    "key": "4735853b"
+   },
+   {
+    "text": "청소하다",
+    "voice": "female",
+    "key": "8c30e192"
+   },
+   {
+    "text": "토요일에 청소해요.",
+    "voice": "female",
+    "key": "15ce9a36"
+   },
+   {
+    "text": "창문을 닫아 주시기 바랍니다.",
+    "voice": "female",
+    "key": "b0392ebe"
+   },
+   {
+    "text": "토요일 오전 열 시에 기숙사 소독이 있습니다.",
+    "voice": "female",
+    "key": "2bb22b5e"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 48 라디오",
+  "items": [
+   {
+    "text": "실례합니다. 화장실이 어디에 있어요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "18a51203"
+   },
+   {
+    "text": "2층에 있어요. 그런데 엘리베이터가 고장 났어요.",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "ffd0cb6b"
+   },
+   {
+    "text": "계단은 출구 옆에 있어요.",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "7555c30b"
+   },
+   {
+    "text": "감사합니다!",
+    "voice": "male",
+    "who": "tiger",
+    "key": "d4febc3a"
+   }
+  ],
+  "joinKey": "15358ba8"
+ },
+ {
+  "part": "C",
+  "title": "Day 48 (eps)",
+  "items": [
+   {
+    "text": "화장실이 어디예요?",
+    "voice": "female",
+    "key": "fffb5b9d"
+   },
+   {
+    "text": "흡연실",
+    "voice": "female",
+    "key": "a56aadee"
+   },
+   {
+    "text": "흡연실은 밖에 있어요.",
+    "voice": "female",
+    "key": "04f01c82"
+   },
+   {
+    "text": "계단",
+    "voice": "female",
+    "key": "567648ab"
+   },
+   {
+    "text": "계단으로 올라가세요.",
+    "voice": "female",
+    "key": "4def4f43"
+   },
+   {
+    "text": "엘리베이터",
+    "voice": "female",
+    "key": "d68b42dd"
+   },
+   {
+    "text": "엘리베이터를 타세요.",
+    "voice": "female",
+    "key": "c851062b"
+   },
+   {
+    "text": "주차장",
+    "voice": "female",
+    "key": "31965e92"
+   },
+   {
+    "text": "주차장이 넓어요.",
+    "voice": "female",
+    "key": "96435823"
+   },
+   {
+    "text": "출구는 저쪽이에요.",
+    "voice": "female",
+    "key": "3b1cdefe"
+   },
+   {
+    "text": "입구에서 기다려요.",
+    "voice": "female",
+    "key": "08c879ac"
+   },
+   {
+    "text": "출구는 왼쪽에 있어요.",
+    "voice": "female",
+    "key": "93c8602a"
+   },
+   {
+    "text": "엘리베이터가 고장 나서 계단으로 가세요.",
+    "voice": "female",
+    "key": "6ce5e05c"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 49 라디오",
+  "items": [
+   {
+    "text": "다음 달에 시험이 있어요. 그래서 요즘 매일 공부해요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "a17dc7dc"
+   },
+   {
+    "text": "힘들지 않아요?",
+    "voice": "female",
+    "who": "magpie",
+    "key": "2a49cbc4"
+   },
+   {
+    "text": "힘들어요. 하지만 재미있어요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "19d2b4b3"
+   },
+   {
+    "text": "그러면 주말에 같이 공부해요!",
+    "voice": "female",
+    "who": "magpie",
+    "key": "45653e8a"
+   }
+  ],
+  "joinKey": "7cf0790a"
+ },
+ {
+  "part": "C",
+  "title": "Day 49 (eps)",
+  "items": [
+   {
+    "text": "그리고",
+    "voice": "female",
+    "key": "d3b96971"
+   },
+   {
+    "text": "밥을 먹어요. 그리고 커피를 마셔요.",
+    "voice": "female",
+    "key": "1d048b81"
+   },
+   {
+    "text": "그래서",
+    "voice": "female",
+    "key": "25d34b61"
+   },
+   {
+    "text": "비가 와요. 그래서 우산을 써요.",
+    "voice": "female",
+    "key": "24bc6ff3"
+   },
+   {
+    "text": "하지만",
+    "voice": "female",
+    "key": "e36b6f09"
+   },
+   {
+    "text": "비싸요. 하지만 맛있어요.",
+    "voice": "female",
+    "key": "3235c94e"
+   },
+   {
+    "text": "그런데",
+    "voice": "female",
+    "key": "53903b8d"
+   },
+   {
+    "text": "그런데 내일 시간 있어요?",
+    "voice": "female",
+    "key": "7466342e"
+   },
+   {
+    "text": "그러면",
+    "voice": "female",
+    "key": "4fc58f2d"
+   },
+   {
+    "text": "그러면 같이 가요.",
+    "voice": "female",
+    "key": "4833801c"
+   },
+   {
+    "text": "재미있다",
+    "voice": "female",
+    "key": "0d120e6f"
+   },
+   {
+    "text": "한국어가 재미있어요.",
+    "voice": "female",
+    "key": "faa9face"
+   },
+   {
+    "text": "어렵다",
+    "voice": "female",
+    "key": "0cddb1d8"
+   },
+   {
+    "text": "시험이 어려워요.",
+    "voice": "female",
+    "key": "b05479bb"
+   },
+   {
+    "text": "한국어는 어려워요. 하지만 재미있어요.",
+    "voice": "female",
+    "key": "8a02fe28"
+   },
+   {
+    "text": "비가 와요. 그래서 집에 있어요.",
+    "voice": "female",
+    "key": "f2cdddd0"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 50 라디오",
+  "items": [
+   {
+    "text": "올해 한국에 온 외국인 근로자는 작년보다 증가했습니다.",
+    "voice": "female",
+    "who": "otter",
+    "key": "c91529aa"
+   },
+   {
+    "text": "나라별로는 베트남이 가장 많고, 그다음은 인도네시아입니다.",
+    "voice": "female",
+    "who": "otter",
+    "key": "4c2d6693"
+   },
+   {
+    "text": "반면에 산업 재해는 작년보다 감소했습니다.",
+    "voice": "female",
+    "who": "otter",
+    "key": "cf2d1372"
+   }
+  ],
+  "joinKey": "ed9c4e35"
+ },
+ {
+  "part": "C",
+  "title": "Day 50 (eps)",
+  "items": [
+   {
+    "text": "증가하다",
+    "voice": "female",
+    "key": "ed6bcbce"
+   },
+   {
+    "text": "수가 증가했어요.",
+    "voice": "female",
+    "key": "9f93c78a"
+   },
+   {
+    "text": "감소하다",
+    "voice": "female",
+    "key": "54ea6d9f"
+   },
+   {
+    "text": "사고가 감소했어요.",
+    "voice": "female",
+    "key": "d6f5a711"
+   },
+   {
+    "text": "가장",
+    "voice": "female",
+    "key": "a1f6f858"
+   },
+   {
+    "text": "가장 많아요.",
+    "voice": "female",
+    "key": "b357b7c4"
+   },
+   {
+    "text": "작년",
+    "voice": "female",
+    "key": "2e87d5aa"
+   },
+   {
+    "text": "작년에 한국에 왔어요.",
+    "voice": "female",
+    "key": "2576d277"
+   },
+   {
+    "text": "올해",
+    "voice": "female",
+    "key": "1bbfcde7"
+   },
+   {
+    "text": "올해는 바빠요.",
+    "voice": "female",
+    "key": "4ae511f5"
+   },
+   {
+    "text": "학생 수",
+    "voice": "female",
+    "key": "c331fb4d"
+   },
+   {
+    "text": "명",
+    "voice": "female",
+    "key": "b342de8e"
+   },
+   {
+    "text": "이백 명",
+    "voice": "female",
+    "key": "78937f5f"
+   },
+   {
+    "text": "작년보다 올해 근로자 수가 증가했습니다.",
+    "voice": "female",
+    "key": "7139d88a"
+   },
+   {
+    "text": "올해가 작년보다 많아요.",
+    "voice": "female",
+    "key": "4c303f92"
+   },
+   {
+    "text": "인도네시아 근로자가 가장 많습니다.",
+    "voice": "female",
+    "key": "746e7623"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 51 라디오",
+  "items": [
+   {
+    "text": "범이 씨, 일요일에 뭐 해요?",
+    "voice": "female",
+    "who": "magpie",
+    "key": "573b1d86"
+   },
+   {
+    "text": "아직 계획이 없어요. 왜요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "d7ca1c17"
+   },
+   {
+    "text": "한강 공원에서 자전거를 탈까요? 날씨가 좋을 거예요.",
+    "voice": "female",
+    "who": "magpie",
+    "key": "2ad0ecbf"
+   },
+   {
+    "text": "물론이죠! 몇 시에 만날까요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "fc70448b"
+   },
+   {
+    "text": "오후 두 시에 여의나루역 출구에서 만나요.",
+    "voice": "female",
+    "who": "magpie",
+    "key": "88862cb8"
+   }
+  ],
+  "joinKey": "63343403"
+ },
+ {
+  "part": "C",
+  "title": "Day 51 (eps)",
+  "items": [
+   {
+    "text": "물론이죠",
+    "voice": "female",
+    "key": "4fad6fa7"
+   },
+   {
+    "text": "물론이죠! 같이 가요.",
+    "voice": "female",
+    "key": "b180c9a1"
+   },
+   {
+    "text": "글쎄요",
+    "voice": "female",
+    "key": "5aa9070d"
+   },
+   {
+    "text": "글쎄요, 잘 모르겠어요.",
+    "voice": "female",
+    "key": "bee1e933"
+   },
+   {
+    "text": "아직",
+    "voice": "female",
+    "key": "8f363960"
+   },
+   {
+    "text": "아직 안 먹었어요.",
+    "voice": "female",
+    "key": "af9af70d"
+   },
+   {
+    "text": "벌써",
+    "voice": "female",
+    "key": "ffbb6833"
+   },
+   {
+    "text": "벌써 끝났어요?",
+    "voice": "female",
+    "key": "d2caf7f5"
+   },
+   {
+    "text": "그럼요",
+    "voice": "female",
+    "key": "303fdb3d"
+   },
+   {
+    "text": "그럼요, 괜찮아요.",
+    "voice": "female",
+    "key": "8d3d0c77"
+   },
+   {
+    "text": "같이 점심 먹을까요?",
+    "voice": "female",
+    "key": "e20069fc"
+   },
+   {
+    "text": "A: 내일 시간 있어요? B: 미안해요. 내일은 일해요.",
+    "voice": "female",
+    "key": "c98fc5a9"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 52 라디오",
+  "items": [
+   {
+    "text": "안내 말씀 드리겠습니다. 다음 주 수요일에 건강검진이 있습니다.",
+    "voice": "male",
+    "who": "boss",
+    "key": "09be1145"
+   },
+   {
+    "text": "대상은 올해 입사한 직원입니다. 신청은 이번 주 금요일까지 사무실에서 하십시오.",
+    "voice": "male",
+    "who": "boss",
+    "key": "e9e9fee6"
+   },
+   {
+    "text": "검진 전날 밤 아홉 시 이후에는 음식을 드시면 안 됩니다.",
+    "voice": "male",
+    "who": "boss",
+    "key": "680e1f47"
+   }
+  ],
+  "joinKey": "8e3d0aa9"
+ },
+ {
+  "part": "C",
+  "title": "Day 52 (eps)",
+  "items": [
+   {
+    "text": "수업을 신청했어요.",
+    "voice": "female",
+    "key": "b0a55cfd"
+   },
+   {
+    "text": "마감",
+    "voice": "female",
+    "key": "b52037df"
+   },
+   {
+    "text": "마감은 금요일이에요.",
+    "voice": "female",
+    "key": "9c8b080b"
+   },
+   {
+    "text": "신청 마감은 금요일이에요.",
+    "voice": "female",
+    "key": "f94f228a"
+   },
+   {
+    "text": "사고가 작년보다 감소했습니다.",
+    "voice": "female",
+    "key": "4df0b615"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 53 라디오",
+  "items": [
+   {
+    "text": "범이 씨, 운전할 수 있어요?",
+    "voice": "female",
+    "who": "magpie",
+    "key": "c5b6065a"
+   },
+   {
+    "text": "아니요, 운전은 못 해요. 하지만 지게차는 운전할 수 있어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "56dc05cd"
+   },
+   {
+    "text": "와, 대단해요! 요리도 할 수 있어요?",
+    "voice": "female",
+    "who": "magpie",
+    "key": "4de6e489"
+   },
+   {
+    "text": "네, 라면하고 김치볶음밥을 만들 수 있어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "92a871e9"
+   }
+  ],
+  "joinKey": "e6492dd8"
+ },
+ {
+  "part": "C",
+  "title": "Day 53 (eps)",
+  "items": [
+   {
+    "text": "한국어를 읽을 수 있어요.",
+    "voice": "female",
+    "key": "936643f9"
+   },
+   {
+    "text": "오늘은 갈 수 없어요.",
+    "voice": "female",
+    "key": "4245fae3"
+   },
+   {
+    "text": "읽다",
+    "voice": "female",
+    "key": "7b453a66"
+   },
+   {
+    "text": "책을 읽어요.",
+    "voice": "female",
+    "key": "4d165721"
+   },
+   {
+    "text": "운전하다",
+    "voice": "female",
+    "key": "0ff54343"
+   },
+   {
+    "text": "운전할 수 있어요?",
+    "voice": "female",
+    "key": "0f759c86"
+   },
+   {
+    "text": "수영하다",
+    "voice": "female",
+    "key": "41b6e668"
+   },
+   {
+    "text": "수영할 수 없어요.",
+    "voice": "female",
+    "key": "3774ece8"
+   },
+   {
+    "text": "요리하다",
+    "voice": "female",
+    "key": "4f32816b"
+   },
+   {
+    "text": "한국 음식을 요리할 수 있어요.",
+    "voice": "female",
+    "key": "fd98f7ad"
+   },
+   {
+    "text": "못",
+    "voice": "female",
+    "key": "7d42898c"
+   },
+   {
+    "text": "매운 음식을 못 먹어요.",
+    "voice": "female",
+    "key": "549f69ce"
+   },
+   {
+    "text": "내일은 일이 있어서 만날 수 없어요.",
+    "voice": "female",
+    "key": "54ba213b"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 54 라디오",
+  "items": [
+   {
+    "text": "비자를 연장하려고 하는데요. 뭘 준비해야 돼요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "af86eca0"
+   },
+   {
+    "text": "여권, 외국인등록증, 근로계약서를 가져오셔야 돼요.",
+    "voice": "female",
+    "who": "clerk",
+    "key": "7e595c2c"
+   },
+   {
+    "text": "예약도 해야 돼요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "8c034d56"
+   },
+   {
+    "text": "네, 인터넷으로 먼저 예약해야 돼요.",
+    "voice": "female",
+    "who": "clerk",
+    "key": "0df05eb7"
+   }
+  ],
+  "joinKey": "b18fffc8"
+ },
+ {
+  "part": "C",
+  "title": "Day 54 (eps)",
+  "items": [
+   {
+    "text": "내일까지 서류를 내야 돼요.",
+    "voice": "female",
+    "key": "cea9fff7"
+   },
+   {
+    "text": "서류",
+    "voice": "female",
+    "key": "f4137d13"
+   },
+   {
+    "text": "서류가 필요해요.",
+    "voice": "female",
+    "key": "00589d0f"
+   },
+   {
+    "text": "내다",
+    "voice": "female",
+    "key": "b9c0142f"
+   },
+   {
+    "text": "서류를 내요.",
+    "voice": "female",
+    "key": "71f7ff4b"
+   },
+   {
+    "text": "비자",
+    "voice": "female",
+    "key": "eae0b7e3"
+   },
+   {
+    "text": "비자가 곧 끝나요.",
+    "voice": "female",
+    "key": "0c33eb23"
+   },
+   {
+    "text": "연장하다",
+    "voice": "female",
+    "key": "00e994dc"
+   },
+   {
+    "text": "비자를 연장해요.",
+    "voice": "female",
+    "key": "88528e02"
+   },
+   {
+    "text": "일찍",
+    "voice": "female",
+    "key": "ffa6255c"
+   },
+   {
+    "text": "일찍 오세요.",
+    "voice": "female",
+    "key": "cff581fe"
+   },
+   {
+    "text": "출입국사무소",
+    "voice": "female",
+    "key": "70e35dcd"
+   },
+   {
+    "text": "출입국사무소에 가요.",
+    "voice": "female",
+    "key": "072e21ad"
+   },
+   {
+    "text": "비자 만료 전에 출입국사무소에 가야 돼요.",
+    "voice": "female",
+    "key": "5dc5a779"
+   },
+   {
+    "text": "신분증을 꼭 가져가야 돼요.",
+    "voice": "female",
+    "key": "f3331bc1"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 55 라디오",
+  "items": [
+   {
+    "text": "곰돌 씨는 왜 한국에 왔어요?",
+    "voice": "female",
+    "who": "otter",
+    "key": "87401849"
+   },
+   {
+    "text": "돈을 벌려고 왔어요. 동생이 대학교에 다녀서 돈이 필요해요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "1418566e"
+   },
+   {
+    "text": "힘들지만 괜찮아요. 내년에 집을 사려고 열심히 모아요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "ae7cefc6"
+   }
+  ],
+  "joinKey": "362b320e"
+ },
+ {
+  "part": "C",
+  "title": "Day 55 (eps)",
+  "items": [
+   {
+    "text": "이유가 뭐예요?",
+    "voice": "female",
+    "key": "0354fde6"
+   },
+   {
+    "text": "목적",
+    "voice": "female",
+    "key": "6892fc59"
+   },
+   {
+    "text": "방문 목적",
+    "voice": "female",
+    "key": "118c4fc8"
+   },
+   {
+    "text": "피곤하다",
+    "voice": "female",
+    "key": "e94c6c2b"
+   },
+   {
+    "text": "너무 피곤해요.",
+    "voice": "female",
+    "key": "a4c2866d"
+   },
+   {
+    "text": "배우다",
+    "voice": "female",
+    "key": "97534489"
+   },
+   {
+    "text": "한국어를 배워요.",
+    "voice": "female",
+    "key": "a4d8d7a6"
+   },
+   {
+    "text": "일찍 자다",
+    "voice": "female",
+    "key": "e852a3d8"
+   },
+   {
+    "text": "오늘은 일찍 자요.",
+    "voice": "female",
+    "key": "6f14fbf6"
+   },
+   {
+    "text": "한국어를 배우려고 학원에 다녀요.",
+    "voice": "female",
+    "key": "ca11f747"
+   },
+   {
+    "text": "시간이 없으니까 택시를 탑시다.",
+    "voice": "female",
+    "key": "43daf6fd"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 56 라디오",
+  "items": [
+   {
+    "text": "기숙사 규칙을 알려 줄게요. 방에서 요리하면 안 돼요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "1074d34a"
+   },
+   {
+    "text": "라면도 안 돼요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "24e5496d"
+   },
+   {
+    "text": "라면은 1층 부엌에서 끓여도 돼요. 그리고 밤 열 시 이후에는 조용히 해야 돼요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "4d47c349"
+   },
+   {
+    "text": "네, 규칙을 잘 지킬게요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "b85cae3f"
+   }
+  ],
+  "joinKey": "c1bbd5ba"
+ },
+ {
+  "part": "C",
+  "title": "Day 56 (eps)",
+  "items": [
+   {
+    "text": "여기 앉아도 돼요.",
+    "voice": "female",
+    "key": "af98afba"
+   },
+   {
+    "text": "사진",
+    "voice": "female",
+    "key": "b2123317"
+   },
+   {
+    "text": "사진을 찍어요.",
+    "voice": "female",
+    "key": "02025b54"
+   },
+   {
+    "text": "떠들다",
+    "voice": "female",
+    "key": "313de8fd"
+   },
+   {
+    "text": "도서관에서 떠들면 안 돼요.",
+    "voice": "female",
+    "key": "3c37a63f"
+   },
+   {
+    "text": "규칙",
+    "voice": "female",
+    "key": "c4b1d840"
+   },
+   {
+    "text": "기숙사 규칙",
+    "voice": "female",
+    "key": "6ada11b7"
+   },
+   {
+    "text": "지키다",
+    "voice": "female",
+    "key": "d4c021dd"
+   },
+   {
+    "text": "규칙을 지켜요.",
+    "voice": "female",
+    "key": "9988cba6"
+   },
+   {
+    "text": "쓰레기",
+    "voice": "female",
+    "key": "6aea8c2d"
+   },
+   {
+    "text": "쓰레기를 버려요.",
+    "voice": "female",
+    "key": "e7f8db7b"
+   },
+   {
+    "text": "버리다",
+    "voice": "female",
+    "key": "366abde9"
+   },
+   {
+    "text": "여기에 버리세요.",
+    "voice": "female",
+    "key": "1710428b"
+   },
+   {
+    "text": "여기에 쓰레기를 버려도 돼요?",
+    "voice": "female",
+    "key": "76f58562"
+   },
+   {
+    "text": "음식물 쓰레기는 따로 버려야 돼요.",
+    "voice": "female",
+    "key": "0192bcc6"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 57 라디오",
+  "items": [
+   {
+    "text": "반장님, 기계가 갑자기 멈췄어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "8dc34896"
+   },
+   {
+    "text": "전원을 끄고 기다리세요. 제가 바로 갈게요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "586bd78b"
+   },
+   {
+    "text": "불량품도 몇 개 나왔어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "67bb1a80"
+   },
+   {
+    "text": "불량품은 빨간 상자에 넣으세요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "dab39e24"
+   }
+  ],
+  "joinKey": "42d0cde0"
+ },
+ {
+  "part": "C",
+  "title": "Day 57 (eps)",
+  "items": [
+   {
+    "text": "회사에 다녀요.",
+    "voice": "female",
+    "key": "254a6929"
+   },
+   {
+    "text": "사장님이 오셨어요.",
+    "voice": "female",
+    "key": "93b9594e"
+   },
+   {
+    "text": "직원",
+    "voice": "female",
+    "key": "6b0ee0fe"
+   },
+   {
+    "text": "직원이 열 명이에요.",
+    "voice": "female",
+    "key": "2d25798f"
+   },
+   {
+    "text": "물건",
+    "voice": "female",
+    "key": "26949977"
+   },
+   {
+    "text": "물건을 옮겨요.",
+    "voice": "female",
+    "key": "92ea7427"
+   },
+   {
+    "text": "불량품",
+    "voice": "female",
+    "key": "236cf894"
+   },
+   {
+    "text": "불량품을 찾으세요.",
+    "voice": "female",
+    "key": "e9c50140"
+   },
+   {
+    "text": "고장 나다",
+    "voice": "female",
+    "key": "b232067c"
+   },
+   {
+    "text": "기계가 고장 났어요.",
+    "voice": "female",
+    "key": "ccf58062"
+   },
+   {
+    "text": "고치다",
+    "voice": "female",
+    "key": "d92ac9f1"
+   },
+   {
+    "text": "기계를 고쳐요.",
+    "voice": "female",
+    "key": "ab3d0045"
+   },
+   {
+    "text": "바쁘다",
+    "voice": "female",
+    "key": "402007bd"
+   },
+   {
+    "text": "요즘 많이 바빠요.",
+    "voice": "female",
+    "key": "825caf9f"
+   },
+   {
+    "text": "기계가 고장 나서 고쳐 주세요.",
+    "voice": "female",
+    "key": "7260b84a"
+   },
+   {
+    "text": "불량품이 많으니까 다시 확인하세요.",
+    "voice": "female",
+    "key": "01142ba1"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 58 라디오",
+  "items": [
+   {
+    "text": "토리 씨, 이 근처에 시장이 있어요?",
+    "voice": "female",
+    "who": "otter",
+    "key": "fbd0bf2d"
+   },
+   {
+    "text": "네, 걸어서 십 분 걸려요. 마트보다 싸요.",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "6542f41c"
+   },
+   {
+    "text": "거기에서 과일도 팔아요?",
+    "voice": "female",
+    "who": "otter",
+    "key": "e2ecc68c"
+   },
+   {
+    "text": "그럼요. 과일하고 채소가 아주 신선해요.",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "a33e0037"
+   }
+  ],
+  "joinKey": "233734e7"
+ },
+ {
+  "part": "C",
+  "title": "Day 58 (eps)",
+  "items": [
+   {
+    "text": "시장",
+    "voice": "female",
+    "key": "76480c74"
+   },
+   {
+    "text": "시장에서 과일을 사요.",
+    "voice": "female",
+    "key": "187b89d6"
+   },
+   {
+    "text": "마트",
+    "voice": "female",
+    "key": "5db53a57"
+   },
+   {
+    "text": "마트가 가까워요.",
+    "voice": "female",
+    "key": "7ab76fdf"
+   },
+   {
+    "text": "가깝다",
+    "voice": "female",
+    "key": "dd1e591c"
+   },
+   {
+    "text": "집에서 가까워요.",
+    "voice": "female",
+    "key": "49a9d558"
+   },
+   {
+    "text": "멀다",
+    "voice": "female",
+    "key": "9763fa6b"
+   },
+   {
+    "text": "회사가 멀어요.",
+    "voice": "female",
+    "key": "558a0751"
+   },
+   {
+    "text": "사다",
+    "voice": "female",
+    "key": "92b425b7"
+   },
+   {
+    "text": "우유를 사요.",
+    "voice": "female",
+    "key": "19668dcf"
+   },
+   {
+    "text": "팔다",
+    "voice": "female",
+    "key": "cb6dda8f"
+   },
+   {
+    "text": "여기에서 팔아요?",
+    "voice": "female",
+    "key": "66767b04"
+   },
+   {
+    "text": "건강",
+    "voice": "female",
+    "key": "ffde230c"
+   },
+   {
+    "text": "건강이 중요해요.",
+    "voice": "female",
+    "key": "ca25d789"
+   },
+   {
+    "text": "운동하다",
+    "voice": "female",
+    "key": "790a93ec"
+   },
+   {
+    "text": "매일 운동해요.",
+    "voice": "female",
+    "key": "d67c18e0"
+   },
+   {
+    "text": "마트가 집에서 가까워요.",
+    "voice": "female",
+    "key": "f2681088"
+   },
+   {
+    "text": "건강을 위해서 매일 운동해요.",
+    "voice": "female",
+    "key": "ee18d76f"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 59 라디오",
+  "items": [
+   {
+    "text": "여보세요, 거기 행복공장이죠? 내일 면접 시간을 확인하려고 전화했어요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "842727bc"
+   },
+   {
+    "text": "네, 성함이 어떻게 되세요?",
+    "voice": "female",
+    "who": "bear",
+    "key": "401e5510"
+   },
+   {
+    "text": "수리입니다.",
+    "voice": "female",
+    "who": "otter",
+    "key": "3a4cbb38"
+   },
+   {
+    "text": "수리 씨는 내일 오전 열 시예요. 신분증을 꼭 가져오세요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "dd8ec2d5"
+   }
+  ],
+  "joinKey": "4dde6626"
+ },
+ {
+  "part": "C",
+  "title": "Day 59 (eps)",
+  "items": [
+   {
+    "text": "중심 생각",
+    "voice": "female",
+    "key": "96a3c9f0"
+   },
+   {
+    "text": "중심 생각을 고르세요.",
+    "voice": "female",
+    "key": "514620f6"
+   },
+   {
+    "text": "대화",
+    "voice": "female",
+    "key": "5bbcf83b"
+   },
+   {
+    "text": "대화를 들으세요.",
+    "voice": "female",
+    "key": "571aed0f"
+   },
+   {
+    "text": "고르다",
+    "voice": "female",
+    "key": "3626ba8d"
+   },
+   {
+    "text": "알맞은 것을 고르세요.",
+    "voice": "female",
+    "key": "8914b108"
+   },
+   {
+    "text": "알맞다",
+    "voice": "female",
+    "key": "0393e583"
+   },
+   {
+    "text": "알맞은 답",
+    "voice": "female",
+    "key": "9dea1038"
+   },
+   {
+    "text": "듣다",
+    "voice": "female",
+    "key": "acd11650"
+   },
+   {
+    "text": "라디오를 들어요.",
+    "voice": "female",
+    "key": "90ddc21f"
+   },
+   {
+    "text": "어디가 아프세요? — 머리가 아프고 열이 나요.",
+    "voice": "female",
+    "key": "21e51d3a"
+   },
+   {
+    "text": "이거 얼마예요? — 만 원이에요.",
+    "voice": "female",
+    "key": "7ffb7d80"
+   },
+   {
+    "text": "안전모를 안 쓰면 작업장에 들어갈 수 없습니다.",
+    "voice": "female",
+    "key": "e527c0b9"
+   },
+   {
+    "text": "주말에 같이 등산 갈까요?",
+    "voice": "female",
+    "key": "94efa1ec"
+   },
+   {
+    "text": "이 서류를 언제까지 내야 돼요?",
+    "voice": "female",
+    "key": "e7929d44"
+   },
+   {
+    "text": "알맞은 답을 고르세요.",
+    "voice": "female",
+    "key": "feb2eb0e"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 60 라디오",
+  "items": [
+   {
+    "text": "범이 씨, 처음에 한글도 못 읽었지요?",
+    "voice": "female",
+    "who": "shiba",
+    "key": "330463e6"
+   },
+   {
+    "text": "네! 그런데 지금은 안내문도 읽을 수 있어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "bdc3fa0c"
+   },
+   {
+    "text": "다음 목표는 뭐예요?",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "cb158c2d"
+   },
+   {
+    "text": "6개월 과정을 끝내고 시험에 꼭 합격할 거예요!",
+    "voice": "male",
+    "who": "tiger",
+    "key": "602f4ee4"
+   }
+  ],
+  "joinKey": "d4356766"
+ },
+ {
+  "part": "C",
+  "title": "Day 60 (eps)",
+  "items": [
+   {
+    "text": "수료증",
+    "voice": "female",
+    "key": "b478d562"
+   },
+   {
+    "text": "수료증을 받았어요.",
+    "voice": "female",
+    "key": "f508af99"
+   },
+   {
+    "text": "졸업하다",
+    "voice": "female",
+    "key": "baa87c44"
+   },
+   {
+    "text": "다음 달에 졸업해요.",
+    "voice": "female",
+    "key": "afe3b4ae"
+   },
+   {
+    "text": "열심히",
+    "voice": "female",
+    "key": "1061c61d"
+   },
+   {
+    "text": "열심히 공부했어요.",
+    "voice": "female",
+    "key": "16c0d2d0"
+   },
+   {
+    "text": "꿈",
+    "voice": "female",
+    "key": "70216615"
+   },
+   {
+    "text": "제 꿈은 한국에서 일하는 거예요.",
+    "voice": "female",
+    "key": "74d9ef80"
+   },
+   {
+    "text": "60일 동안 열심히 공부했어요.",
+    "voice": "female",
+    "key": "dfdcc277"
+   },
+   {
+    "text": "여러분, 60일 동안 정말 수고하셨습니다!",
+    "voice": "female",
+    "key": "159af2b7"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 173 라디오",
+  "items": [
+   {
+    "text": "범이 씨, 세 시에 회의가 있는데 자료 준비했어요?",
+    "voice": "female",
+    "who": "bear",
+    "key": "879c1196"
+   },
+   {
+    "text": "준비했는데 프린터가 고장 났어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "4cc6f4e7"
+   },
+   {
+    "text": "그럼 2층 프린터를 쓰세요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "080dfda2"
+   }
+  ],
+  "joinKey": "934b9386"
+ },
+ {
+  "part": "C",
+  "title": "Day 173 (eps)",
+  "items": [
+   {
+    "text": "회의가 있는데 자료가 없어요.",
+    "voice": "female",
+    "key": "dc13583b"
+   },
+   {
+    "text": "회의",
+    "voice": "female",
+    "key": "18fc7103"
+   },
+   {
+    "text": "오후에 회의가 있어요.",
+    "voice": "female",
+    "key": "b7b7424d"
+   },
+   {
+    "text": "자료",
+    "voice": "female",
+    "key": "c4960563"
+   },
+   {
+    "text": "자료를 준비했어요.",
+    "voice": "female",
+    "key": "f563886d"
+   },
+   {
+    "text": "준비하다",
+    "voice": "female",
+    "key": "6c737d37"
+   },
+   {
+    "text": "발표를 준비하는데 시간이 없어요.",
+    "voice": "female",
+    "key": "46cd90cf"
+   },
+   {
+    "text": "발표",
+    "voice": "female",
+    "key": "f2346f5f"
+   },
+   {
+    "text": "내일 발표가 있어요.",
+    "voice": "female",
+    "key": "8df02033"
+   },
+   {
+    "text": "복사하다",
+    "voice": "female",
+    "key": "67c9502a"
+   },
+   {
+    "text": "자료를 열 장 복사했는데 부족해요.",
+    "voice": "female",
+    "key": "6c4e05fa"
+   },
+   {
+    "text": "부족하다",
+    "voice": "female",
+    "key": "59e301c0"
+   },
+   {
+    "text": "시간이 부족해요.",
+    "voice": "female",
+    "key": "78a068c2"
+   },
+   {
+    "text": "배가 고픈데 같이 밥 먹을까요?",
+    "voice": "female",
+    "key": "965f401d"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 174 라디오",
+  "items": [
+   {
+    "text": "범이 씨, 밖에 비가 많이 오니까 우산 가져가세요.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "abd64b41"
+   },
+   {
+    "text": "고마워요. 그런데 길이 미끄러울 것 같아요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "06c3a06e"
+   },
+   {
+    "text": "네, 그러니까 천천히 가세요.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "ec7c590d"
+   }
+  ],
+  "joinKey": "27305bc5"
+ },
+ {
+  "part": "C",
+  "title": "Day 174 (eps)",
+  "items": [
+   {
+    "text": "비가 오니까 우산을 가져가세요.",
+    "voice": "female",
+    "key": "913b259f"
+   },
+   {
+    "text": "우산",
+    "voice": "female",
+    "key": "e1d00d97"
+   },
+   {
+    "text": "우산을 가져가세요.",
+    "voice": "female",
+    "key": "78988239"
+   },
+   {
+    "text": "길이 미끄러우니까 조심하세요.",
+    "voice": "female",
+    "key": "53812839"
+   },
+   {
+    "text": "붐비다",
+    "voice": "female",
+    "key": "73acb04d"
+   },
+   {
+    "text": "주말에는 붐비니까 평일에 가요.",
+    "voice": "female",
+    "key": "d3cc4d38"
+   },
+   {
+    "text": "사람이 많으니까 다음에 와요.",
+    "voice": "female",
+    "key": "7097af3f"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 175 라디오",
+  "items": [
+   {
+    "text": "오늘 아침 고속도로에서 사고가 났기 때문에 길이 많이 막히고 있습니다.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "8aa7be42"
+   },
+   {
+    "text": "출근하시는 분들은 지하철을 이용하시기 바랍니다.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "3cb29789"
+   },
+   {
+    "text": "아, 오늘은 지하철을 타야겠어요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "0509c8dd"
+   }
+  ],
+  "joinKey": "d57a9832"
+ },
+ {
+  "part": "C",
+  "title": "Day 175 (eps)",
+  "items": [
+   {
+    "text": "길이 막히기 때문에 지하철을 타요.",
+    "voice": "female",
+    "key": "04eabf5e"
+   },
+   {
+    "text": "감기 때문에 회사에 못 갔어요.",
+    "voice": "female",
+    "key": "67d63104"
+   },
+   {
+    "text": "교통",
+    "voice": "female",
+    "key": "aec91958"
+   },
+   {
+    "text": "출근 시간에는 교통이 복잡해요.",
+    "voice": "female",
+    "key": "5fd578fc"
+   },
+   {
+    "text": "막히다",
+    "voice": "female",
+    "key": "d75609ae"
+   },
+   {
+    "text": "길이 많이 막혀요.",
+    "voice": "female",
+    "key": "03d720b6"
+   },
+   {
+    "text": "지각하다",
+    "voice": "female",
+    "key": "30210050"
+   },
+   {
+    "text": "버스 때문에 지각했어요.",
+    "voice": "female",
+    "key": "0d45aa04"
+   },
+   {
+    "text": "사고",
+    "voice": "female",
+    "key": "8eb0f96b"
+   },
+   {
+    "text": "사고 때문에 길이 막혀요.",
+    "voice": "female",
+    "key": "c7539e94"
+   },
+   {
+    "text": "길이 막혔기 때문에 지각했어요.",
+    "voice": "female",
+    "key": "db2bf225"
+   },
+   {
+    "text": "비 때문에 경기가 취소됐어요.",
+    "voice": "female",
+    "key": "707d255c"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 176 라디오",
+  "items": [
+   {
+    "text": "범이 씨, 표정이 안 좋은 것 같아요. 괜찮아요?",
+    "voice": "female",
+    "who": "bear",
+    "key": "7893e532"
+   },
+   {
+    "text": "어제 늦게 자서 좀 피곤해요. 감기에도 걸린 것 같아요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "54461d18"
+   },
+   {
+    "text": "그럼 오늘은 일찍 퇴근하세요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "11d0daa8"
+   }
+  ],
+  "joinKey": "3104a741"
+ },
+ {
+  "part": "C",
+  "title": "Day 176 (eps)",
+  "items": [
+   {
+    "text": "민수 씨가 피곤한 것 같아요.",
+    "voice": "female",
+    "key": "c9f2b32b"
+   },
+   {
+    "text": "요즘 너무 피곤해요.",
+    "voice": "female",
+    "key": "980e4c83"
+   },
+   {
+    "text": "감기",
+    "voice": "female",
+    "key": "b713baf7"
+   },
+   {
+    "text": "감기에 걸린 것 같아요.",
+    "voice": "female",
+    "key": "6e821aa1"
+   },
+   {
+    "text": "표정",
+    "voice": "female",
+    "key": "dde4c0e4"
+   },
+   {
+    "text": "표정이 안 좋은 것 같아요.",
+    "voice": "female",
+    "key": "b2b9688d"
+   },
+   {
+    "text": "걱정되다",
+    "voice": "female",
+    "key": "a34aaf31"
+   },
+   {
+    "text": "시험 결과가 걱정돼요.",
+    "voice": "female",
+    "key": "3ae40d7f"
+   },
+   {
+    "text": "밖에 사람이 많은 것 같아요.",
+    "voice": "female",
+    "key": "336fb3c7"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 177 라디오",
+  "items": [
+   {
+    "text": "시루 씨, 좋은 소식이 있어요. 다음 달부터 반장으로 일하게 됐어요!",
+    "voice": "male",
+    "who": "tiger",
+    "key": "158490ea"
+   },
+   {
+    "text": "와, 축하해요! 그럼 부서도 바뀌어요?",
+    "voice": "female",
+    "who": "shiba",
+    "key": "c2f3130c"
+   },
+   {
+    "text": "네, 그래서 공장 근처로 이사하게 됐어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "47343408"
+   }
+  ],
+  "joinKey": "6e8551ac"
+ },
+ {
+  "part": "C",
+  "title": "Day 177 (eps)",
+  "items": [
+   {
+    "text": "다음 달에 부산으로 이사하게 됐어요.",
+    "voice": "female",
+    "key": "cb767251"
+   },
+   {
+    "text": "회사 근처로 이사했어요.",
+    "voice": "female",
+    "key": "366be533"
+   },
+   {
+    "text": "취직하다",
+    "voice": "female",
+    "key": "9021c4b8"
+   },
+   {
+    "text": "한국 회사에 취직하게 됐어요.",
+    "voice": "female",
+    "key": "e9ec495f"
+   },
+   {
+    "text": "승진하다",
+    "voice": "female",
+    "key": "b052823e"
+   },
+   {
+    "text": "반장으로 승진하게 됐어요.",
+    "voice": "female",
+    "key": "30079885"
+   },
+   {
+    "text": "기회",
+    "voice": "female",
+    "key": "9f558203"
+   },
+   {
+    "text": "좋은 기회가 생겼어요.",
+    "voice": "female",
+    "key": "67797ed5"
+   },
+   {
+    "text": "결정하다",
+    "voice": "female",
+    "key": "1e9d496c"
+   },
+   {
+    "text": "한국에 가기로 결정했어요.",
+    "voice": "female",
+    "key": "e0042f31"
+   },
+   {
+    "text": "처음에는 매운 음식을 못 먹었는데 이제 잘 먹게 됐어요.",
+    "voice": "female",
+    "key": "507d361f"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 178 라디오",
+  "items": [
+   {
+    "text": "범이 씨, 제주도에 가 본 적이 있어요?",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "7187a74d"
+   },
+   {
+    "text": "아니요, 아직 없어요. 토리 씨는요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "8bb5a754"
+   },
+   {
+    "text": "작년에 처음 가 봤는데 바다가 정말 예뻤어요.",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "4a952825"
+   },
+   {
+    "text": "저도 이번 휴가 때 꼭 가 볼게요!",
+    "voice": "male",
+    "who": "tiger",
+    "key": "9b0aa78a"
+   }
+  ],
+  "joinKey": "40339e8d"
+ },
+ {
+  "part": "C",
+  "title": "Day 178 (eps)",
+  "items": [
+   {
+    "text": "이 옷을 입어 보세요.",
+    "voice": "female",
+    "key": "8e1fb11d"
+   },
+   {
+    "text": "한국 음식을 먹어 본 적이 있어요?",
+    "voice": "female",
+    "key": "92b7b9c8"
+   },
+   {
+    "text": "경험",
+    "voice": "female",
+    "key": "901b4e1a"
+   },
+   {
+    "text": "좋은 경험이었어요.",
+    "voice": "female",
+    "key": "75d00f71"
+   },
+   {
+    "text": "여행",
+    "voice": "female",
+    "key": "d975fea0"
+   },
+   {
+    "text": "제주도 여행을 가 봤어요.",
+    "voice": "female",
+    "key": "76965166"
+   },
+   {
+    "text": "처음",
+    "voice": "female",
+    "key": "0c7329cb"
+   },
+   {
+    "text": "처음 먹어 봤어요.",
+    "voice": "female",
+    "key": "f327e37a"
+   },
+   {
+    "text": "도전하다",
+    "voice": "female",
+    "key": "9e205893"
+   },
+   {
+    "text": "새로운 일에 도전해 보고 싶어요.",
+    "voice": "female",
+    "key": "111fdd1b"
+   },
+   {
+    "text": "제주도에 가 본 적이 있어요?",
+    "voice": "female",
+    "key": "0d2ab7f9"
+   },
+   {
+    "text": "아직 한 번도 스키를 타 본 적이 없어요.",
+    "voice": "female",
+    "key": "4aebf973"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 179 라디오",
+  "items": [
+   {
+    "text": "한국에 처음 왔을 때 어땠어요?",
+    "voice": "female",
+    "who": "shiba",
+    "key": "3e0377d5"
+   },
+   {
+    "text": "말을 잘 못했기 때문에 힘들었어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "3407561d"
+   },
+   {
+    "text": "그런데 매일 공부해서 이제 반장으로 일하게 됐어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "dc8cebfc"
+   }
+  ],
+  "joinKey": "5b24fb50"
+ },
+ {
+  "part": "C",
+  "title": "Day 179 (eps)",
+  "items": [
+   {
+    "text": "비가 올 것 같아요.",
+    "voice": "female",
+    "key": "876b6891"
+   },
+   {
+    "text": "회의가 있는데 같이 갈래요?",
+    "voice": "female",
+    "key": "3de2475b"
+   },
+   {
+    "text": "-는데",
+    "voice": "female",
+    "key": "73c38be2"
+   },
+   {
+    "text": "-(으)니까",
+    "voice": "female",
+    "key": "5fc0d005"
+   },
+   {
+    "text": "-게 되다",
+    "voice": "female",
+    "key": "48360b76"
+   },
+   {
+    "text": "-아/어 보다",
+    "voice": "female",
+    "key": "59d5ac17"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 16 라디오",
+  "items": [
+   {
+    "text": "안녕하세요. 저는 토리예요.",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "461542b4"
+   },
+   {
+    "text": "안녕하세요. 제 이름은 시루예요.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "d491a068"
+   },
+   {
+    "text": "시루 씨는 학생이에요?",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "9717dda0"
+   },
+   {
+    "text": "아니요, 저는 회사원이에요.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "11d2502b"
+   }
+  ],
+  "joinKey": "ae30f964"
+ },
+ {
+  "part": "C",
+  "title": "Day 16 (topik)",
+  "items": [
+   {
+    "text": "저",
+    "voice": "female",
+    "key": "378ea6ed"
+   },
+   {
+    "text": "저는 토리예요.",
+    "voice": "female",
+    "key": "5799cbed"
+   },
+   {
+    "text": "저는 학생이에요.",
+    "voice": "female",
+    "key": "5284d6a1"
+   },
+   {
+    "text": "이름",
+    "voice": "female",
+    "key": "b94a114f"
+   },
+   {
+    "text": "제 이름은 시루예요.",
+    "voice": "female",
+    "key": "00352897"
+   },
+   {
+    "text": "어느 나라 사람이에요?",
+    "voice": "female",
+    "key": "dfeffe36"
+   },
+   {
+    "text": "인도네시아",
+    "voice": "female",
+    "key": "196a79bd"
+   },
+   {
+    "text": "저는 인도네시아 사람이에요.",
+    "voice": "female",
+    "key": "7cab1997"
+   },
+   {
+    "text": "한국 사람이에요.",
+    "voice": "female",
+    "key": "b138e86e"
+   },
+   {
+    "text": "학생",
+    "voice": "female",
+    "key": "98f7109d"
+   },
+   {
+    "text": "회사원",
+    "voice": "female",
+    "key": "9070eb3d"
+   },
+   {
+    "text": "시루 씨는 회사원이에요.",
+    "voice": "female",
+    "key": "b1b24743"
+   },
+   {
+    "text": "제 이름은 토리예요.",
+    "voice": "female",
+    "key": "b937a6a7"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 17 라디오",
+  "items": [
+   {
+    "text": "토리 씨, 이건 뭐예요?",
+    "voice": "female",
+    "who": "otter",
+    "key": "8cc46484"
+   },
+   {
+    "text": "그건 한국어 책이에요.",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "8b7de5fb"
+   },
+   {
+    "text": "저건 뭐예요?",
+    "voice": "female",
+    "who": "otter",
+    "key": "de19d640"
+   },
+   {
+    "text": "저건 시계예요.",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "b4adeee1"
+   }
+  ],
+  "joinKey": "d9cdc9c5"
+ },
+ {
+  "part": "C",
+  "title": "Day 17 (topik)",
+  "items": [
+   {
+    "text": "이것",
+    "voice": "female",
+    "key": "b62c2396"
+   },
+   {
+    "text": "이것은 책이에요.",
+    "voice": "female",
+    "key": "8d015757"
+   },
+   {
+    "text": "그것",
+    "voice": "female",
+    "key": "f4319172"
+   },
+   {
+    "text": "그것은 가방이에요.",
+    "voice": "female",
+    "key": "89a104d3"
+   },
+   {
+    "text": "저것",
+    "voice": "female",
+    "key": "e29a6b2a"
+   },
+   {
+    "text": "저것은 시계예요.",
+    "voice": "female",
+    "key": "f3ac6f10"
+   },
+   {
+    "text": "무엇",
+    "voice": "female",
+    "key": "884f97e2"
+   },
+   {
+    "text": "이것은 무엇이에요?",
+    "voice": "female",
+    "key": "fa0f77ea"
+   },
+   {
+    "text": "그것은 한국어 책이에요.",
+    "voice": "female",
+    "key": "f9d3af16"
+   },
+   {
+    "text": "연필",
+    "voice": "female",
+    "key": "0678501b"
+   },
+   {
+    "text": "이것은 연필이에요.",
+    "voice": "female",
+    "key": "f9d8dc08"
+   },
+   {
+    "text": "공책",
+    "voice": "female",
+    "key": "253281a1"
+   },
+   {
+    "text": "공책이에요?",
+    "voice": "female",
+    "key": "e30b912c"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 18 라디오",
+  "items": [
+   {
+    "text": "시루 씨, 전화번호가 몇 번이에요?",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "cd532325"
+   },
+   {
+    "text": "공일공, 사삼이칠, 팔팔오일이에요.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "0c975803"
+   },
+   {
+    "text": "팔팔오일? 네, 고마워요!",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "7ef38aa3"
+   }
+  ],
+  "joinKey": "96597069"
+ },
+ {
+  "part": "C",
+  "title": "Day 18 (topik)",
+  "items": [
+   {
+    "text": "삼",
+    "voice": "female",
+    "key": "7b9ba9f9"
+   },
+   {
+    "text": "육",
+    "voice": "female",
+    "key": "169651fa"
+   },
+   {
+    "text": "칠",
+    "voice": "female",
+    "key": "d78ae9cd"
+   },
+   {
+    "text": "팔",
+    "voice": "female",
+    "key": "23b5e271"
+   },
+   {
+    "text": "구",
+    "voice": "female",
+    "key": "cc1d3de9"
+   },
+   {
+    "text": "십",
+    "voice": "female",
+    "key": "4a9e82d6"
+   },
+   {
+    "text": "백",
+    "voice": "female",
+    "key": "07385dca"
+   },
+   {
+    "text": "전화번호",
+    "voice": "female",
+    "key": "8653c667"
+   },
+   {
+    "text": "전화번호가 몇 번이에요?",
+    "voice": "female",
+    "key": "57859d8d"
+   },
+   {
+    "text": "칠십팔",
+    "voice": "female",
+    "key": "695f469c"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 19 라디오",
+  "items": [
+   {
+    "text": "시루 씨, 지금 몇 시예요?",
+    "voice": "female",
+    "who": "otter",
+    "key": "90599fbb"
+   },
+   {
+    "text": "열두 시 십 분이에요.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "aae28e9e"
+   },
+   {
+    "text": "점심시간이에요! 같이 가요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "040708bf"
+   }
+  ],
+  "joinKey": "48c016a2"
+ },
+ {
+  "part": "C",
+  "title": "Day 19 (topik)",
+  "items": [
+   {
+    "text": "하나",
+    "voice": "female",
+    "key": "19e27d47"
+   },
+   {
+    "text": "한 시",
+    "voice": "female",
+    "key": "306cee25"
+   },
+   {
+    "text": "둘",
+    "voice": "female",
+    "key": "e044b865"
+   },
+   {
+    "text": "두 시",
+    "voice": "female",
+    "key": "b48d9be1"
+   },
+   {
+    "text": "셋",
+    "voice": "female",
+    "key": "ec9935dc"
+   },
+   {
+    "text": "세 시",
+    "voice": "female",
+    "key": "b2da2999"
+   },
+   {
+    "text": "넷",
+    "voice": "female",
+    "key": "0149a558"
+   },
+   {
+    "text": "네 시",
+    "voice": "female",
+    "key": "21bd57bd"
+   },
+   {
+    "text": "시",
+    "voice": "female",
+    "key": "5b9e9d99"
+   },
+   {
+    "text": "지금 세 시예요.",
+    "voice": "female",
+    "key": "3a37a3b3"
+   },
+   {
+    "text": "분",
+    "voice": "female",
+    "key": "b437db21"
+   },
+   {
+    "text": "십 분",
+    "voice": "female",
+    "key": "340233b2"
+   },
+   {
+    "text": "지금 몇 시예요?",
+    "voice": "female",
+    "key": "c3b767e3"
+   },
+   {
+    "text": "네 시 반이에요.",
+    "voice": "female",
+    "key": "c30fb063"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 20 라디오",
+  "items": [
+   {
+    "text": "토리 씨, 커피 좋아해요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "95ac2b9c"
+   },
+   {
+    "text": "아니요, 저는 커피를 안 좋아해요.",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "2da829fe"
+   },
+   {
+    "text": "저는 빵을 좋아해요.",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "2660e8fb"
+   },
+   {
+    "text": "저는 커피를 정말 좋아해요!",
+    "voice": "male",
+    "who": "tiger",
+    "key": "326dd2b7"
+   }
+  ],
+  "joinKey": "4a1a7ab1"
+ },
+ {
+  "part": "C",
+  "title": "Day 20 (topik)",
+  "items": [
+   {
+    "text": "저는 커피를 좋아해요.",
+    "voice": "female",
+    "key": "0aaa0104"
+   },
+   {
+    "text": "저는 비를 싫어해요.",
+    "voice": "female",
+    "key": "002a396e"
+   },
+   {
+    "text": "토리는 커피를 안 좋아해요.",
+    "voice": "female",
+    "key": "e79d0ce6"
+   },
+   {
+    "text": "비를 싫어해요.",
+    "voice": "female",
+    "key": "d0ed4bbc"
+   },
+   {
+    "text": "빵을 좋아해요.",
+    "voice": "female",
+    "key": "6064edd1"
+   },
+   {
+    "text": "월요일을 싫어해요.",
+    "voice": "female",
+    "key": "ae1790dc"
+   },
+   {
+    "text": "금요일을 좋아해요.",
+    "voice": "female",
+    "key": "1e695ac0"
+   },
+   {
+    "text": "주말",
+    "voice": "female",
+    "key": "a9aaeacb"
+   },
+   {
+    "text": "주말을 좋아해요.",
+    "voice": "female",
+    "key": "bbdc42a2"
+   },
+   {
+    "text": "저는 주말을 좋아해요.",
+    "voice": "female",
+    "key": "539467c8"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 21 라디오",
+  "items": [
+   {
+    "text": "안녕하세요. 저는 한국어 선생님이에요.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "2550227c"
+   },
+   {
+    "text": "선생님, 수업이 몇 시예요?",
+    "voice": "female",
+    "who": "otter",
+    "key": "0f4c1215"
+   },
+   {
+    "text": "수업은 아홉 시 반이에요.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "72bb8a7d"
+   }
+  ],
+  "joinKey": "64f50be6"
+ },
+ {
+  "part": "B",
+  "title": "Day 21 라디오",
+  "items": [
+   {
+    "text": "수리 씨는 무슨 요일을 좋아해요?",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "f581cd07"
+   },
+   {
+    "text": "저는 금요일을 좋아해요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "f62c7b0a"
+   },
+   {
+    "text": "월요일은요?",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "c68fb0e6"
+   },
+   {
+    "text": "월요일은 싫어해요!",
+    "voice": "female",
+    "who": "otter",
+    "key": "645a9c4d"
+   }
+  ],
+  "joinKey": "dec26449"
+ },
+ {
+  "part": "C",
+  "title": "Day 21 (topik)",
+  "items": [
+   {
+    "text": "선생님",
+    "voice": "female",
+    "key": "79e9fcf8"
+   },
+   {
+    "text": "저는 한국어 선생님이에요.",
+    "voice": "female",
+    "key": "f5a7622d"
+   },
+   {
+    "text": "친구",
+    "voice": "female",
+    "key": "0fd11f2f"
+   },
+   {
+    "text": "제 친구예요.",
+    "voice": "female",
+    "key": "48c96f1b"
+   },
+   {
+    "text": "수업",
+    "voice": "female",
+    "key": "a744eea0"
+   },
+   {
+    "text": "수업이 아홉 시예요.",
+    "voice": "female",
+    "key": "69a99b3f"
+   },
+   {
+    "text": "제 친구는 회사원이에요.",
+    "voice": "female",
+    "key": "0e9136cb"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 22 라디오",
+  "items": [
+   {
+    "text": "안녕하세요. 저는 시루예요. 회사원이에요.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "255b89c6"
+   },
+   {
+    "text": "저는 토리예요. 학생이에요.",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "b849279b"
+   },
+   {
+    "text": "버스가 몇 시예요?",
+    "voice": "female",
+    "who": "shiba",
+    "key": "fc44e87d"
+   },
+   {
+    "text": "여덟 시 이십 분이에요.",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "990b30df"
+   }
+  ],
+  "joinKey": "9b5de914"
+ },
+ {
+  "part": "C",
+  "title": "Day 22 (topik)",
+  "items": [
+   {
+    "text": "이건 뭐예요?",
+    "voice": "female",
+    "key": "ba76419c"
+   },
+   {
+    "text": "저는 월요일을 안 좋아해요.",
+    "voice": "female",
+    "key": "aef9598e"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 23 라디오",
+  "items": [
+   {
+    "text": "어서 오세요. 몇 분이세요?",
+    "voice": "female",
+    "who": "shiba",
+    "key": "5496a307"
+   },
+   {
+    "text": "두 명이에요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "68be5cd4"
+   },
+   {
+    "text": "여기 앉으세요. 메뉴 여기 있어요.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "1607a6a8"
+   },
+   {
+    "text": "비빔밥 하나하고 불고기 하나 주세요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "6a2931e0"
+   }
+  ],
+  "joinKey": "b0b30f36"
+ },
+ {
+  "part": "C",
+  "title": "Day 23 (topik)",
+  "items": [
+   {
+    "text": "식당에 가요.",
+    "voice": "female",
+    "key": "dcf4710d"
+   },
+   {
+    "text": "메뉴",
+    "voice": "female",
+    "key": "1796541f"
+   },
+   {
+    "text": "메뉴 좀 주세요.",
+    "voice": "female",
+    "key": "9d85ca6b"
+   },
+   {
+    "text": "비빔밥",
+    "voice": "female",
+    "key": "22e7f0fe"
+   },
+   {
+    "text": "비빔밥 하나 주세요.",
+    "voice": "female",
+    "key": "96df72dc"
+   },
+   {
+    "text": "불고기",
+    "voice": "female",
+    "key": "7501248d"
+   },
+   {
+    "text": "불고기가 맛있어요.",
+    "voice": "female",
+    "key": "3ead92b8"
+   },
+   {
+    "text": "김치찌개",
+    "voice": "female",
+    "key": "b4f20adf"
+   },
+   {
+    "text": "김치찌개 두 개 주세요.",
+    "voice": "female",
+    "key": "d0ac068f"
+   },
+   {
+    "text": "반찬",
+    "voice": "female",
+    "key": "c19af92b"
+   },
+   {
+    "text": "반찬 더 주세요.",
+    "voice": "female",
+    "key": "2b8ab853"
+   },
+   {
+    "text": "주문하다",
+    "voice": "female",
+    "key": "9507812f"
+   },
+   {
+    "text": "지금 주문할게요.",
+    "voice": "female",
+    "key": "0c72320f"
+   },
+   {
+    "text": "김치찌개 하나 주세요.",
+    "voice": "female",
+    "key": "e11a2a41"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 24 라디오",
+  "items": [
+   {
+    "text": "이 김치찌개는 조금 매워요.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "0a2d6357"
+   },
+   {
+    "text": "저는 매운 음식을 못 먹어요. 안 매운 메뉴 있어요?",
+    "voice": "female",
+    "who": "otter",
+    "key": "6df49a61"
+   },
+   {
+    "text": "불고기는 안 매워요. 달고 맛있어요.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "bdb6c2be"
+   },
+   {
+    "text": "그럼 불고기 하나 주세요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "dfeaaf6d"
+   }
+  ],
+  "joinKey": "70bbabde"
+ },
+ {
+  "part": "C",
+  "title": "Day 24 (topik)",
+  "items": [
+   {
+    "text": "맵다",
+    "voice": "female",
+    "key": "b4419c2e"
+   },
+   {
+    "text": "김치찌개가 매워요.",
+    "voice": "female",
+    "key": "453a66ad"
+   },
+   {
+    "text": "맛있다",
+    "voice": "female",
+    "key": "2310b7d8"
+   },
+   {
+    "text": "맛없다",
+    "voice": "female",
+    "key": "4abaddce"
+   },
+   {
+    "text": "이건 맛없어요.",
+    "voice": "female",
+    "key": "42c6eace"
+   },
+   {
+    "text": "짜다",
+    "voice": "female",
+    "key": "9d879ec7"
+   },
+   {
+    "text": "국이 좀 짜요.",
+    "voice": "female",
+    "key": "45a3ac4c"
+   },
+   {
+    "text": "달다",
+    "voice": "female",
+    "key": "ac6b6ff7"
+   },
+   {
+    "text": "불고기는 달아요.",
+    "voice": "female",
+    "key": "f4967c2b"
+   },
+   {
+    "text": "조금",
+    "voice": "female",
+    "key": "b882728f"
+   },
+   {
+    "text": "조금 매워요.",
+    "voice": "female",
+    "key": "dbc5e967"
+   },
+   {
+    "text": "더",
+    "voice": "female",
+    "key": "e44c9db1"
+   },
+   {
+    "text": "물 좀 더 주세요.",
+    "voice": "female",
+    "key": "01b61411"
+   },
+   {
+    "text": "조금 맵지만 맛있어요.",
+    "voice": "female",
+    "key": "ca91dac3"
+   },
+   {
+    "text": "김치찌개가 조금 맵지만 맛있어요.",
+    "voice": "female",
+    "key": "eecec38b"
+   },
+   {
+    "text": "조금 짜지만 맛있어요.",
+    "voice": "female",
+    "key": "d4db2c90"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 25 라디오",
+  "items": [
+   {
+    "text": "어서 오세요.",
+    "voice": "female",
+    "who": "ajumma",
+    "key": "ac478713"
+   },
+   {
+    "text": "이 사과 얼마예요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "c0a2c0cd"
+   },
+   {
+    "text": "한 개에 천 원이에요.",
+    "voice": "female",
+    "who": "ajumma",
+    "key": "98d6d9b5"
+   },
+   {
+    "text": "바나나는요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "7fdc6f9d"
+   },
+   {
+    "text": "바나나는 삼천 원이에요.",
+    "voice": "female",
+    "who": "ajumma",
+    "key": "07bd3193"
+   }
+  ],
+  "joinKey": "e3a4ea61"
+ },
+ {
+  "part": "C",
+  "title": "Day 25 (topik)",
+  "items": [
+   {
+    "text": "가게",
+    "voice": "female",
+    "key": "bb1e7ab3"
+   },
+   {
+    "text": "가게에 가요.",
+    "voice": "female",
+    "key": "d4d8e5d3"
+   },
+   {
+    "text": "사과가 맛있어요.",
+    "voice": "female",
+    "key": "9a36cab6"
+   },
+   {
+    "text": "바나나",
+    "voice": "female",
+    "key": "3e83efa9"
+   },
+   {
+    "text": "바나나 주세요.",
+    "voice": "female",
+    "key": "94de3295"
+   },
+   {
+    "text": "귤",
+    "voice": "female",
+    "key": "541e1401"
+   },
+   {
+    "text": "귤이 달아요.",
+    "voice": "female",
+    "key": "b923e1b7"
+   },
+   {
+    "text": "얼마",
+    "voice": "female",
+    "key": "ba1e5623"
+   },
+   {
+    "text": "얼마예요?",
+    "voice": "female",
+    "key": "f72f0b00"
+   },
+   {
+    "text": "원",
+    "voice": "female",
+    "key": "6798647d"
+   },
+   {
+    "text": "천 원이에요.",
+    "voice": "female",
+    "key": "5e22d79f"
+   },
+   {
+    "text": "사과 한 개",
+    "voice": "female",
+    "key": "37fbebaf"
+   },
+   {
+    "text": "이 사과 얼마예요?",
+    "voice": "female",
+    "key": "728c0f52"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 26 라디오",
+  "items": [
+   {
+    "text": "사과 다섯 개에 오천 원이에요.",
+    "voice": "female",
+    "who": "ajumma",
+    "key": "7812dcc2"
+   },
+   {
+    "text": "좀 비싸요. 좀 깎아 주세요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "7fbc616a"
+   },
+   {
+    "text": "그럼 사천 원만 주세요.",
+    "voice": "female",
+    "who": "ajumma",
+    "key": "e678df53"
+   },
+   {
+    "text": "감사합니다. 현금으로 계산할게요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "778cfea5"
+   }
+  ],
+  "joinKey": "85d18fbf"
+ },
+ {
+  "part": "C",
+  "title": "Day 26 (topik)",
+  "items": [
+   {
+    "text": "싸다",
+    "voice": "female",
+    "key": "87ed91b3"
+   },
+   {
+    "text": "여기는 싸요.",
+    "voice": "female",
+    "key": "3504f54f"
+   },
+   {
+    "text": "비싸다",
+    "voice": "female",
+    "key": "036446ad"
+   },
+   {
+    "text": "좀 비싸요.",
+    "voice": "female",
+    "key": "85f07421"
+   },
+   {
+    "text": "깎다",
+    "voice": "female",
+    "key": "5b703545"
+   },
+   {
+    "text": "좀 깎아 주세요.",
+    "voice": "female",
+    "key": "c122e999"
+   },
+   {
+    "text": "할인",
+    "voice": "female",
+    "key": "379549ef"
+   },
+   {
+    "text": "할인돼요?",
+    "voice": "female",
+    "key": "fc2cc768"
+   },
+   {
+    "text": "현금",
+    "voice": "female",
+    "key": "0a178e0b"
+   },
+   {
+    "text": "현금으로 계산해요.",
+    "voice": "female",
+    "key": "26338e89"
+   },
+   {
+    "text": "카드로 계산해요.",
+    "voice": "female",
+    "key": "741ce173"
+   },
+   {
+    "text": "계산하다",
+    "voice": "female",
+    "key": "8ae243bf"
+   },
+   {
+    "text": "어디에서 계산해요?",
+    "voice": "female",
+    "key": "82f6131e"
+   },
+   {
+    "text": "좀 비싸요. 좀 깎아 주세요.",
+    "voice": "female",
+    "key": "b08e122d"
+   },
+   {
+    "text": "카드로 계산해도 돼요?",
+    "voice": "female",
+    "key": "ac70643e"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 27 라디오",
+  "items": [
+   {
+    "text": "이 신발 좀 작아요. 큰 거 있어요?",
+    "voice": "female",
+    "who": "magpie",
+    "key": "58a5324b"
+   },
+   {
+    "text": "네, 여기 있어요.",
+    "voice": "female",
+    "who": "staff",
+    "key": "9d6b742d"
+   },
+   {
+    "text": "봉투에 넣어 드릴까요?",
+    "voice": "female",
+    "who": "staff",
+    "key": "88871b88"
+   },
+   {
+    "text": "아니요, 괜찮아요. 가방이 있어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "45775959"
+   }
+  ],
+  "joinKey": "11c538a3"
+ },
+ {
+  "part": "C",
+  "title": "Day 27 (topik)",
+  "items": [
+   {
+    "text": "옷을 사요.",
+    "voice": "female",
+    "key": "868b8b06"
+   },
+   {
+    "text": "신발",
+    "voice": "female",
+    "key": "3efe3083"
+   },
+   {
+    "text": "신발이 예뻐요.",
+    "voice": "female",
+    "key": "dbe3179d"
+   },
+   {
+    "text": "입다",
+    "voice": "female",
+    "key": "8f3755de"
+   },
+   {
+    "text": "옷을 입어요.",
+    "voice": "female",
+    "key": "754aa57f"
+   },
+   {
+    "text": "크다",
+    "voice": "female",
+    "key": "b882d677"
+   },
+   {
+    "text": "이 옷은 커요.",
+    "voice": "female",
+    "key": "fdf9e48e"
+   },
+   {
+    "text": "작다",
+    "voice": "female",
+    "key": "8e886cca"
+   },
+   {
+    "text": "신발이 좀 작아요.",
+    "voice": "female",
+    "key": "ffad16f4"
+   },
+   {
+    "text": "봉투",
+    "voice": "female",
+    "key": "42ef37aa"
+   },
+   {
+    "text": "봉투 하나 주세요.",
+    "voice": "female",
+    "key": "412d7590"
+   },
+   {
+    "text": "넣다",
+    "voice": "female",
+    "key": "b2a50d90"
+   },
+   {
+    "text": "봉투에 넣어 주세요.",
+    "voice": "female",
+    "key": "c1969539"
+   },
+   {
+    "text": "봉투 필요하세요?",
+    "voice": "female",
+    "key": "9d1356c3"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 31 라디오",
+  "items": [
+   {
+    "text": "어디가 아프세요?",
+    "voice": "female",
+    "who": "clerk",
+    "key": "12edc19c"
+   },
+   {
+    "text": "배가 아파요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "bcce032a"
+   },
+   {
+    "text": "그럼 내과로 가세요. 2층이에요.",
+    "voice": "female",
+    "who": "clerk",
+    "key": "91f64962"
+   }
+  ],
+  "joinKey": "b1b77f5b"
+ },
+ {
+  "part": "C",
+  "title": "Day 31 (topik)",
+  "items": [
+   {
+    "text": "병원에 가요.",
+    "voice": "female",
+    "key": "f46e3fdc"
+   },
+   {
+    "text": "아프다",
+    "voice": "female",
+    "key": "e9c0bf01"
+   },
+   {
+    "text": "많이 아파요.",
+    "voice": "female",
+    "key": "d4c37b65"
+   },
+   {
+    "text": "머리가 아파요.",
+    "voice": "female",
+    "key": "ca01dc59"
+   },
+   {
+    "text": "목",
+    "voice": "female",
+    "key": "8f42a5e2"
+   },
+   {
+    "text": "목이 아파요.",
+    "voice": "female",
+    "key": "a860a550"
+   },
+   {
+    "text": "배",
+    "voice": "female",
+    "key": "08385f5d"
+   },
+   {
+    "text": "배가 아파요.",
+    "voice": "female",
+    "key": "8ac0bc6f"
+   },
+   {
+    "text": "이가 아파요.",
+    "voice": "female",
+    "key": "27e7d503"
+   },
+   {
+    "text": "내과",
+    "voice": "female",
+    "key": "b1b04997"
+   },
+   {
+    "text": "내과는 2층이에요.",
+    "voice": "female",
+    "key": "7fca8500"
+   },
+   {
+    "text": "치과",
+    "voice": "female",
+    "key": "7fcc9edb"
+   },
+   {
+    "text": "치과에 가요.",
+    "voice": "female",
+    "key": "b9a166db"
+   },
+   {
+    "text": "이가 아파서 치과에 가요.",
+    "voice": "female",
+    "key": "853beeb9"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 32 라디오",
+  "items": [
+   {
+    "text": "어제부터 열이 나고 목이 아파서 왔어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "88a763f5"
+   },
+   {
+    "text": "기침도 해요?",
+    "voice": "female",
+    "who": "doctor",
+    "key": "1bf9b744"
+   },
+   {
+    "text": "네, 밤에 기침을 많이 해요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "4a533b64"
+   },
+   {
+    "text": "감기예요. 약을 드릴게요.",
+    "voice": "female",
+    "who": "doctor",
+    "key": "716704ee"
+   }
+  ],
+  "joinKey": "e0a7602c"
+ },
+ {
+  "part": "C",
+  "title": "Day 32 (topik)",
+  "items": [
+   {
+    "text": "감기에 걸렸어요.",
+    "voice": "female",
+    "key": "dd56b54b"
+   },
+   {
+    "text": "열",
+    "voice": "female",
+    "key": "439372d1"
+   },
+   {
+    "text": "열이 나요.",
+    "voice": "female",
+    "key": "9b96713d"
+   },
+   {
+    "text": "기침",
+    "voice": "female",
+    "key": "037a546f"
+   },
+   {
+    "text": "기침을 해요.",
+    "voice": "female",
+    "key": "b7318f87"
+   },
+   {
+    "text": "콧물",
+    "voice": "female",
+    "key": "3d26501c"
+   },
+   {
+    "text": "콧물이 나요.",
+    "voice": "female",
+    "key": "65da1d66"
+   },
+   {
+    "text": "어제",
+    "voice": "female",
+    "key": "ad9aaaf7"
+   },
+   {
+    "text": "어제 아팠어요.",
+    "voice": "female",
+    "key": "6873d055"
+   },
+   {
+    "text": "부터",
+    "voice": "female",
+    "key": "5be12267"
+   },
+   {
+    "text": "어제부터 아파요.",
+    "voice": "female",
+    "key": "0ab0e477"
+   },
+   {
+    "text": "목이 아파서 병원에 왔어요.",
+    "voice": "female",
+    "key": "f3715e41"
+   },
+   {
+    "text": "어제부터 열이 나서 병원에 왔어요.",
+    "voice": "female",
+    "key": "b01ab3d6"
+   },
+   {
+    "text": "기침을 많이 해서 목이 아파요.",
+    "voice": "female",
+    "key": "55cfb9aa"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 33 라디오",
+  "items": [
+   {
+    "text": "처방전 여기 있어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "a281d20b"
+   },
+   {
+    "text": "감기약이에요. 하루에 세 번, 식후 30분에 드세요.",
+    "voice": "female",
+    "who": "clerk",
+    "key": "7b07e4c6"
+   },
+   {
+    "text": "자기 전에도 먹어요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "44248f98"
+   },
+   {
+    "text": "아니요, 하루에 세 번만 드세요. 그리고 물을 많이 드세요.",
+    "voice": "female",
+    "who": "clerk",
+    "key": "317a4b1b"
+   }
+  ],
+  "joinKey": "31bddb1b"
+ },
+ {
+  "part": "C",
+  "title": "Day 33 (topik)",
+  "items": [
+   {
+    "text": "약국이 병원 옆에 있어요.",
+    "voice": "female",
+    "key": "4ff6406c"
+   },
+   {
+    "text": "약을 먹어요.",
+    "voice": "female",
+    "key": "dfd5d0ad"
+   },
+   {
+    "text": "처방전",
+    "voice": "female",
+    "key": "a6905520"
+   },
+   {
+    "text": "처방전 여기 있어요.",
+    "voice": "female",
+    "key": "1706c056"
+   },
+   {
+    "text": "식후",
+    "voice": "female",
+    "key": "692faf66"
+   },
+   {
+    "text": "식후에 드세요.",
+    "voice": "female",
+    "key": "a102bb44"
+   },
+   {
+    "text": "식전",
+    "voice": "female",
+    "key": "a93e3f26"
+   },
+   {
+    "text": "식전에 드세요.",
+    "voice": "female",
+    "key": "44a12804"
+   },
+   {
+    "text": "하루",
+    "voice": "female",
+    "key": "a9ee64f7"
+   },
+   {
+    "text": "하루 세 번",
+    "voice": "female",
+    "key": "a510e787"
+   },
+   {
+    "text": "번",
+    "voice": "female",
+    "key": "b03967d5"
+   },
+   {
+    "text": "두 번 드세요.",
+    "voice": "female",
+    "key": "68a23889"
+   },
+   {
+    "text": "드시다",
+    "voice": "female",
+    "key": "9e87d0a1"
+   },
+   {
+    "text": "약을 드세요.",
+    "voice": "female",
+    "key": "7daaa6b8"
+   },
+   {
+    "text": "이 처방전을 가지고 약국에 가세요.",
+    "voice": "female",
+    "key": "cec2bf38"
+   },
+   {
+    "text": "식후 30분에 약을 드세요.",
+    "voice": "female",
+    "key": "3f0dc188"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 38 라디오",
+  "items": [
+   {
+    "text": "수리 씨는 어느 계절을 좋아해요?",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "826463ab"
+   },
+   {
+    "text": "저는 가을을 좋아해요. 단풍이 예뻐요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "6ff77619"
+   },
+   {
+    "text": "저는 겨울이 좋아요. 눈이 와요!",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "0f47bf47"
+   },
+   {
+    "text": "저는 겨울은 너무 추워요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "674ff8ad"
+   }
+  ],
+  "joinKey": "e2860ec1"
+ },
+ {
+  "part": "C",
+  "title": "Day 38 (topik)",
+  "items": [
+   {
+    "text": "계절",
+    "voice": "female",
+    "key": "35e8684b"
+   },
+   {
+    "text": "한국은 계절이 네 개예요.",
+    "voice": "female",
+    "key": "0594ba5a"
+   },
+   {
+    "text": "봄에 꽃이 많아요.",
+    "voice": "female",
+    "key": "11b8061e"
+   },
+   {
+    "text": "여름",
+    "voice": "female",
+    "key": "e6a22717"
+   },
+   {
+    "text": "여름은 더워요.",
+    "voice": "female",
+    "key": "3c59f715"
+   },
+   {
+    "text": "가을",
+    "voice": "female",
+    "key": "02f7910b"
+   },
+   {
+    "text": "가을에 단풍이 예뻐요.",
+    "voice": "female",
+    "key": "8bec1aae"
+   },
+   {
+    "text": "겨울",
+    "voice": "female",
+    "key": "b0943bb7"
+   },
+   {
+    "text": "겨울에 눈이 와요.",
+    "voice": "female",
+    "key": "a52166b9"
+   },
+   {
+    "text": "날씨",
+    "voice": "female",
+    "key": "e609933f"
+   },
+   {
+    "text": "오늘 날씨가 좋아요.",
+    "voice": "female",
+    "key": "a80df788"
+   },
+   {
+    "text": "월",
+    "voice": "female",
+    "key": "63985e31"
+   },
+   {
+    "text": "삼월",
+    "voice": "female",
+    "key": "c2b003d7"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 39 라디오",
+  "items": [
+   {
+    "text": "인도네시아는 겨울이 있어요?",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "e25d3428"
+   },
+   {
+    "text": "아니요, 없어요. 일 년 내내 더워요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "babad9f3"
+   },
+   {
+    "text": "그럼 한국 겨울은 정말 춥겠어요.",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "c9e430d2"
+   },
+   {
+    "text": "네, 그래서 저는 봄하고 가을이 좋아요. 따뜻하고 시원해요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "8165ba89"
+   }
+  ],
+  "joinKey": "8bbe6783"
+ },
+ {
+  "part": "C",
+  "title": "Day 39 (topik)",
+  "items": [
+   {
+    "text": "따뜻하다",
+    "voice": "female",
+    "key": "3b0981ee"
+   },
+   {
+    "text": "봄은 따뜻해요.",
+    "voice": "female",
+    "key": "fdb4c322"
+   },
+   {
+    "text": "덥다",
+    "voice": "female",
+    "key": "aaef9fbe"
+   },
+   {
+    "text": "시원하다",
+    "voice": "female",
+    "key": "968ba1d7"
+   },
+   {
+    "text": "가을은 시원해요.",
+    "voice": "female",
+    "key": "60a842ab"
+   },
+   {
+    "text": "춥다",
+    "voice": "female",
+    "key": "75eebcfe"
+   },
+   {
+    "text": "겨울은 추워요.",
+    "voice": "female",
+    "key": "f06b59f5"
+   },
+   {
+    "text": "단풍",
+    "voice": "female",
+    "key": "a2e06228"
+   },
+   {
+    "text": "단풍이 빨개요.",
+    "voice": "female",
+    "key": "b2e41216"
+   },
+   {
+    "text": "아름답다",
+    "voice": "female",
+    "key": "d2407fae"
+   },
+   {
+    "text": "산이 아름다워요.",
+    "voice": "female",
+    "key": "e6db44fb"
+   },
+   {
+    "text": "하늘",
+    "voice": "female",
+    "key": "19e5a347"
+   },
+   {
+    "text": "가을 하늘이 높아요.",
+    "voice": "female",
+    "key": "15cf5fe1"
+   },
+   {
+    "text": "한국의 가을은 시원하고 단풍이 아름다워요.",
+    "voice": "female",
+    "key": "8b51500d"
+   },
+   {
+    "text": "겨울은 춥지만 눈이 예뻐요.",
+    "voice": "female",
+    "key": "baef6708"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 40 라디오",
+  "items": [
+   {
+    "text": "수리 씨, 이번 주말에 뭐 할 거예요?",
+    "voice": "female",
+    "who": "magpie",
+    "key": "7b32500c"
+   },
+   {
+    "text": "토요일에 친구하고 북한산에 등산할 거예요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "d788b53d"
+   },
+   {
+    "text": "일요일은요?",
+    "voice": "female",
+    "who": "magpie",
+    "key": "a49d1bde"
+   },
+   {
+    "text": "일요일에는 집에서 쉴 거예요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "36249870"
+   }
+  ],
+  "joinKey": "28664fe4"
+ },
+ {
+  "part": "C",
+  "title": "Day 40 (topik)",
+  "items": [
+   {
+    "text": "주말에 뭐 해요?",
+    "voice": "female",
+    "key": "044aa0bc"
+   },
+   {
+    "text": "이번",
+    "voice": "female",
+    "key": "bd455e9b"
+   },
+   {
+    "text": "이번 주말",
+    "voice": "female",
+    "key": "036ba6d5"
+   },
+   {
+    "text": "등산하다",
+    "voice": "female",
+    "key": "cf8d3a32"
+   },
+   {
+    "text": "산에서 등산해요.",
+    "voice": "female",
+    "key": "cff422b4"
+   },
+   {
+    "text": "친구하고 놀아요.",
+    "voice": "female",
+    "key": "18377f9b"
+   },
+   {
+    "text": "영화",
+    "voice": "female",
+    "key": "0077e90a"
+   },
+   {
+    "text": "영화를 봐요.",
+    "voice": "female",
+    "key": "fa4a0584"
+   },
+   {
+    "text": "만나다",
+    "voice": "female",
+    "key": "6f112625"
+   },
+   {
+    "text": "친구를 만나요.",
+    "voice": "female",
+    "key": "e4b83745"
+   },
+   {
+    "text": "이번 주말에 친구하고 등산할 거예요.",
+    "voice": "female",
+    "key": "1a773060"
+   },
+   {
+    "text": "주말에 영화를 볼 거예요.",
+    "voice": "female",
+    "key": "df069570"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 41 라디오",
+  "items": [
+   {
+    "text": "주말 날씨입니다. 토요일은 맑고 따뜻하겠습니다.",
+    "voice": "female",
+    "who": "otter",
+    "key": "066e9abf"
+   },
+   {
+    "text": "일요일에는 오후부터 비가 오겠습니다. 우산을 꼭 챙기세요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "f3761c82"
+   },
+   {
+    "text": "그럼 등산은 토요일에 가요!",
+    "voice": "female",
+    "who": "magpie",
+    "key": "58bdb677"
+   }
+  ],
+  "joinKey": "c66f394e"
+ },
+ {
+  "part": "C",
+  "title": "Day 41 (topik)",
+  "items": [
+   {
+    "text": "내일",
+    "voice": "female",
+    "key": "31d54817"
+   },
+   {
+    "text": "내일 만나요.",
+    "voice": "female",
+    "key": "9fe1bd7b"
+   },
+   {
+    "text": "비가 와요.",
+    "voice": "female",
+    "key": "00233fd9"
+   },
+   {
+    "text": "눈",
+    "voice": "female",
+    "key": "304ea855"
+   },
+   {
+    "text": "눈이 와요.",
+    "voice": "female",
+    "key": "36e36119"
+   },
+   {
+    "text": "바람",
+    "voice": "female",
+    "key": "01880247"
+   },
+   {
+    "text": "바람이 많이 불어요.",
+    "voice": "female",
+    "key": "18ed2acd"
+   },
+   {
+    "text": "맑다",
+    "voice": "female",
+    "key": "9337e30a"
+   },
+   {
+    "text": "하늘이 맑아요.",
+    "voice": "female",
+    "key": "0ee5cd30"
+   },
+   {
+    "text": "흐리다",
+    "voice": "female",
+    "key": "b88e0325"
+   },
+   {
+    "text": "오늘은 흐려요.",
+    "voice": "female",
+    "key": "32947505"
+   },
+   {
+    "text": "내일은 비가 올 거예요.",
+    "voice": "female",
+    "key": "921b8f2f"
+   },
+   {
+    "text": "토요일은 맑지만 일요일은 흐릴 거예요.",
+    "voice": "female",
+    "key": "f0edcfb6"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 16 라디오",
+  "items": [
+   {
+    "text": "안녕하세요! 저는 토리예요.",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "7d0dfb67"
+   },
+   {
+    "text": "안녕하세요! 저는 수리예요. 만나서 반가워요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "991477e9"
+   },
+   {
+    "text": "저도 반가워요!",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "e0c710b8"
+   }
+  ],
+  "joinKey": "5d6ce4aa"
+ },
+ {
+  "part": "C",
+  "title": "Day 16 (life)",
+  "items": [
+   {
+    "text": "안녕하세요",
+    "voice": "female",
+    "key": "2d028a0c"
+   },
+   {
+    "text": "반가워요",
+    "voice": "female",
+    "key": "109590a7"
+   },
+   {
+    "text": "만나서 반가워요.",
+    "voice": "female",
+    "key": "5d431b83"
+   },
+   {
+    "text": "이름이 뭐예요?",
+    "voice": "female",
+    "key": "d7b45f1e"
+   },
+   {
+    "text": "저는 수리예요.",
+    "voice": "female",
+    "key": "96151325"
+   },
+   {
+    "text": "감사합니다",
+    "voice": "female",
+    "key": "e348aaf2"
+   },
+   {
+    "text": "도와줘서 감사합니다.",
+    "voice": "female",
+    "key": "f8be778e"
+   },
+   {
+    "text": "늦어서 미안해요.",
+    "voice": "female",
+    "key": "e8c8214d"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 17 라디오",
+  "items": [
+   {
+    "text": "어서 오세요. 뭐 드릴까요?",
+    "voice": "female",
+    "who": "staff",
+    "key": "c164c42a"
+   },
+   {
+    "text": "아이스 아메리카노 하나 주세요.",
+    "voice": "female",
+    "who": "magpie",
+    "key": "ee106f97"
+   },
+   {
+    "text": "저는 라테 주세요. 케이크도 하나 주세요.",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "14376e85"
+   }
+  ],
+  "joinKey": "77c48b38"
+ },
+ {
+  "part": "C",
+  "title": "Day 17 (life)",
+  "items": [
+   {
+    "text": "커피 좋아해요?",
+    "voice": "female",
+    "key": "bce1748f"
+   },
+   {
+    "text": "아메리카노",
+    "voice": "female",
+    "key": "123e0e9d"
+   },
+   {
+    "text": "아이스 아메리카노 주세요.",
+    "voice": "female",
+    "key": "7dc61d15"
+   },
+   {
+    "text": "라테",
+    "voice": "female",
+    "key": "58667aaf"
+   },
+   {
+    "text": "라테 하나 주세요.",
+    "voice": "female",
+    "key": "f53597f1"
+   },
+   {
+    "text": "물 주세요.",
+    "voice": "female",
+    "key": "8c2174a5"
+   },
+   {
+    "text": "케이크",
+    "voice": "female",
+    "key": "0e089a15"
+   },
+   {
+    "text": "케이크도 주세요.",
+    "voice": "female",
+    "key": "5695a657"
+   },
+   {
+    "text": "라테 하나, 케이크 하나 주세요.",
+    "voice": "female",
+    "key": "b9c76445"
+   },
+   {
+    "text": "두 개",
+    "voice": "female",
+    "key": "74ca9c21"
+   },
+   {
+    "text": "쿠키 두 개 주세요.",
+    "voice": "female",
+    "key": "b68fe663"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 18 라디오",
+  "items": [
+   {
+    "text": "범이 씨, 떡볶이 먹어 봐요. 진짜 맛있어요!",
+    "voice": "female",
+    "who": "shiba",
+    "key": "315a67e3"
+   },
+   {
+    "text": "와, 맛있어요! 그런데 너무 매워요!",
+    "voice": "male",
+    "who": "tiger",
+    "key": "f15d65f1"
+   },
+   {
+    "text": "그럼 호떡 먹어요. 호떡은 달아요.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "6fddf452"
+   }
+  ],
+  "joinKey": "a48cb4b3"
+ },
+ {
+  "part": "C",
+  "title": "Day 18 (life)",
+  "items": [
+   {
+    "text": "맛있어요",
+    "voice": "female",
+    "key": "e33e7d54"
+   },
+   {
+    "text": "떡볶이가 맛있어요.",
+    "voice": "female",
+    "key": "feb4d63f"
+   },
+   {
+    "text": "맛없어요",
+    "voice": "female",
+    "key": "17d63bfe"
+   },
+   {
+    "text": "이거 맛없어요.",
+    "voice": "female",
+    "key": "6ccc1372"
+   },
+   {
+    "text": "매워요",
+    "voice": "female",
+    "key": "4fb77d19"
+   },
+   {
+    "text": "김치가 매워요.",
+    "voice": "female",
+    "key": "b753b35d"
+   },
+   {
+    "text": "달아요",
+    "voice": "female",
+    "key": "bdc54679"
+   },
+   {
+    "text": "호떡이 달아요.",
+    "voice": "female",
+    "key": "18b26d6e"
+   },
+   {
+    "text": "짜요",
+    "voice": "female",
+    "key": "2cd05277"
+   },
+   {
+    "text": "떡볶이",
+    "voice": "female",
+    "key": "50154930"
+   },
+   {
+    "text": "떡볶이 먹어요.",
+    "voice": "female",
+    "key": "b6891aef"
+   },
+   {
+    "text": "김밥",
+    "voice": "female",
+    "key": "a64f8c98"
+   },
+   {
+    "text": "김밥 두 줄 주세요.",
+    "voice": "female",
+    "key": "72f2350e"
+   },
+   {
+    "text": "김밥이 맛있어요.",
+    "voice": "female",
+    "key": "ff832e0b"
+   },
+   {
+    "text": "진짜 맛있어요!",
+    "voice": "female",
+    "key": "65870295"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 19 라디오",
+  "items": [
+   {
+    "text": "저기요, 이 옷 얼마예요?",
+    "voice": "female",
+    "who": "otter",
+    "key": "29df5783"
+   },
+   {
+    "text": "삼만 원이에요.",
+    "voice": "female",
+    "who": "staff",
+    "key": "a38a6b99"
+   },
+   {
+    "text": "와, 비싸요! 저건 얼마예요?",
+    "voice": "female",
+    "who": "magpie",
+    "key": "7a9ca847"
+   },
+   {
+    "text": "저건 만 원이에요.",
+    "voice": "female",
+    "who": "staff",
+    "key": "ab469251"
+   }
+  ],
+  "joinKey": "5a45d9a5"
+ },
+ {
+  "part": "C",
+  "title": "Day 19 (life)",
+  "items": [
+   {
+    "text": "이거 얼마예요?",
+    "voice": "female",
+    "key": "ce98f3d2"
+   },
+   {
+    "text": "이거",
+    "voice": "female",
+    "key": "052b0cf3"
+   },
+   {
+    "text": "이거 주세요.",
+    "voice": "female",
+    "key": "6c353e47"
+   },
+   {
+    "text": "만 원이에요.",
+    "voice": "female",
+    "key": "5c65c8cf"
+   },
+   {
+    "text": "천",
+    "voice": "female",
+    "key": "9b88f859"
+   },
+   {
+    "text": "오천 원이에요.",
+    "voice": "female",
+    "key": "13cbad21"
+   },
+   {
+    "text": "만",
+    "voice": "female",
+    "key": "6c3db5c9"
+   },
+   {
+    "text": "이만 원이에요.",
+    "voice": "female",
+    "key": "aef962e1"
+   },
+   {
+    "text": "비싸요",
+    "voice": "female",
+    "key": "137743dd"
+   },
+   {
+    "text": "너무 비싸요!",
+    "voice": "female",
+    "key": "a47ce5de"
+   },
+   {
+    "text": "싸요",
+    "voice": "female",
+    "key": "37da2fc3"
+   },
+   {
+    "text": "이 옷 얼마예요?",
+    "voice": "female",
+    "key": "55148e71"
+   },
+   {
+    "text": "만 오천 원이에요.",
+    "voice": "female",
+    "key": "90c0c815"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 20 라디오",
+  "items": [
+   {
+    "text": "토리 씨는 뭐 좋아해요?",
+    "voice": "female",
+    "who": "shiba",
+    "key": "a5e767e5"
+   },
+   {
+    "text": "저는 한국 드라마를 좋아해요. 시루 씨는요?",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "8b560320"
+   },
+   {
+    "text": "저는 운동을 좋아해요. 드라마는 안 좋아해요.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "cff419e8"
+   }
+  ],
+  "joinKey": "50238f55"
+ },
+ {
+  "part": "C",
+  "title": "Day 20 (life)",
+  "items": [
+   {
+    "text": "저는 노래를 좋아해요.",
+    "voice": "female",
+    "key": "a6f5bf24"
+   },
+   {
+    "text": "좋아해요",
+    "voice": "female",
+    "key": "a082f160"
+   },
+   {
+    "text": "드라마를 좋아해요.",
+    "voice": "female",
+    "key": "563ca010"
+   },
+   {
+    "text": "싫어해요",
+    "voice": "female",
+    "key": "0a621c70"
+   },
+   {
+    "text": "저는 운동을 싫어해요.",
+    "voice": "female",
+    "key": "2aade285"
+   },
+   {
+    "text": "드라마",
+    "voice": "female",
+    "key": "eb878f15"
+   },
+   {
+    "text": "한국 드라마 봐요.",
+    "voice": "female",
+    "key": "77136fa2"
+   },
+   {
+    "text": "노래",
+    "voice": "female",
+    "key": "50c20f27"
+   },
+   {
+    "text": "이 노래 좋아요!",
+    "voice": "female",
+    "key": "a4385a3d"
+   },
+   {
+    "text": "주말에 영화 봐요.",
+    "voice": "female",
+    "key": "17186488"
+   },
+   {
+    "text": "운동",
+    "voice": "female",
+    "key": "707f8a58"
+   },
+   {
+    "text": "저는 한국 노래를 좋아해요.",
+    "voice": "female",
+    "key": "171082d5"
+   },
+   {
+    "text": "저는 영화를 안 좋아해요.",
+    "voice": "female",
+    "key": "ec6a766b"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 21 라디오",
+  "items": [
+   {
+    "text": "수리 씨, 오늘 어디 가요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "e081c1a9"
+   },
+   {
+    "text": "명동에 가요. 옷 사요. 범이 씨도 같이 가요!",
+    "voice": "female",
+    "who": "otter",
+    "key": "65bb27c0"
+   },
+   {
+    "text": "좋아요! 그럼 먼저 카페에 가요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "47cdcd66"
+   },
+   {
+    "text": "네, 저는 라테 마셔요. 떡볶이도 먹어요!",
+    "voice": "female",
+    "who": "otter",
+    "key": "9e6b3b48"
+   }
+  ],
+  "joinKey": "c33da982"
+ },
+ {
+  "part": "C",
+  "title": "Day 21 (life)",
+  "items": [
+   {
+    "text": "같이",
+    "voice": "female",
+    "key": "e4b76612"
+   },
+   {
+    "text": "같이 가요!",
+    "voice": "female",
+    "key": "245ef839"
+   },
+   {
+    "text": "어디 가요?",
+    "voice": "female",
+    "key": "311c2e72"
+   },
+   {
+    "text": "가요",
+    "voice": "female",
+    "key": "d2f5b27b"
+   },
+   {
+    "text": "카페에 가요.",
+    "voice": "female",
+    "key": "68e8b28b"
+   },
+   {
+    "text": "같이 커피 마셔요.",
+    "voice": "female",
+    "key": "f77e3088"
+   },
+   {
+    "text": "이거 너무 비싸요.",
+    "voice": "female",
+    "key": "7f813309"
+   },
+   {
+    "text": "얼마예요",
+    "voice": "female",
+    "key": "dc67a93f"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "Day 22 라디오",
+  "items": [
+   {
+    "text": "범이 씨, 주말에 뭐 해요?",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "b5a524f0"
+   },
+   {
+    "text": "영화 봐요. 토리 씨도 영화 좋아해요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "df207574"
+   },
+   {
+    "text": "네, 좋아해요! 같이 가요. 영화 보고 떡볶이 먹어요!",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "96e6ef3c"
+   }
+  ],
+  "joinKey": "91fccd3b"
+ },
+ {
+  "part": "C",
+  "title": "Day 22 (life)",
+  "items": [
+   {
+    "text": "저는 한국 영화를 좋아해요.",
+    "voice": "female",
+    "key": "6a7d9f4e"
+   },
+   {
+    "text": "주세요",
+    "voice": "female",
+    "key": "c00f0405"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #003",
+  "items": [
+   {
+    "text": "오늘 뭐 해?",
+    "voice": "female",
+    "who": "shiba",
+    "key": "21a49e18"
+   },
+   {
+    "text": "그냥 집에 있어. 왜?",
+    "voice": "female",
+    "who": "otter",
+    "key": "4b01bdc8"
+   },
+   {
+    "text": "아니… 너 자꾸 신경 쓰여.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "2cff96ae"
+   },
+   {
+    "text": "뭐야, 갑자기? ㅎㅎ",
+    "voice": "female",
+    "who": "otter",
+    "key": "bc0da38d"
+   }
+  ],
+  "joinKey": "24740214"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #003 표현",
+  "items": [
+   {
+    "text": "너 자꾸 신경 쓰여.",
+    "voice": "female",
+    "key": "4f4f5e78"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #012",
+  "items": [
+   {
+    "text": "그 사람이랑 왜 그렇게 친해?",
+    "voice": "female",
+    "who": "otter",
+    "key": "efcda1a6"
+   },
+   {
+    "text": "그냥 회사 동료야.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "25ae3e47"
+   },
+   {
+    "text": "흥, 나보다 더 친한 것 같은데?",
+    "voice": "female",
+    "who": "otter",
+    "key": "fd4a0ac5"
+   },
+   {
+    "text": "에이, 질투해? 귀엽다.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "9655e233"
+   }
+  ],
+  "joinKey": "a6dc768a"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #012 표현",
+  "items": [
+   {
+    "text": "질투해?",
+    "voice": "female",
+    "key": "fb5318c6"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #025",
+  "items": [
+   {
+    "text": "왜 아무 말도 안 해?",
+    "voice": "female",
+    "who": "otter",
+    "key": "9a32a1ba"
+   },
+   {
+    "text": "말을 안 하니까 모르지!",
+    "voice": "female",
+    "who": "shiba",
+    "key": "b47438d6"
+   },
+   {
+    "text": "내가 잘못했어. 풀자.",
+    "voice": "female",
+    "who": "otter",
+    "key": "af9760f4"
+   },
+   {
+    "text": "…알았어. 대신 떡볶이 사 줘.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "3189ff4c"
+   }
+  ],
+  "joinKey": "3006bbd1"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #025 표현",
+  "items": [
+   {
+    "text": "내가 잘못했어.",
+    "voice": "female",
+    "key": "f67adb26"
+   },
+   {
+    "text": "풀자.",
+    "voice": "female",
+    "key": "5f60d24b"
+   },
+   {
+    "text": "내가 잘못했어, 풀자.",
+    "voice": "female",
+    "key": "b66b511a"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #032",
+  "items": [
+   {
+    "text": "나 이번 시험 만점 받았어!",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "72a691b1"
+   },
+   {
+    "text": "대박! 폼 미쳤다!",
+    "voice": "female",
+    "who": "magpie",
+    "key": "b9e9bf82"
+   },
+   {
+    "text": "ㅋㅋ 레전드지?",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "649a2248"
+   }
+  ],
+  "joinKey": "ef79b245"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #032 표현",
+  "items": [
+   {
+    "text": "대박!",
+    "voice": "female",
+    "key": "020dc9eb"
+   },
+   {
+    "text": "폼 미쳤다!",
+    "voice": "female",
+    "key": "ca4cd328"
+   },
+   {
+    "text": "나 시험 만점 받았어!",
+    "voice": "female",
+    "key": "32826ca3"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #041",
+  "items": [
+   {
+    "text": "점메추 좀!",
+    "voice": "female",
+    "who": "magpie",
+    "key": "8a3bf73c"
+   },
+   {
+    "text": "김치찌개 어때?",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "8cb7207e"
+   },
+   {
+    "text": "좋아. 오늘부터 갓생 살 거야.",
+    "voice": "female",
+    "who": "magpie",
+    "key": "7b37ea84"
+   }
+  ],
+  "joinKey": "5176e930"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #041 표현",
+  "items": [
+   {
+    "text": "점메추!",
+    "voice": "female",
+    "key": "be1e1bc4"
+   },
+   {
+    "text": "갓생",
+    "voice": "female",
+    "key": "49c57c9b"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #055",
+  "items": [
+   {
+    "text": "어제 너무 슬펐어.",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "067995fd"
+   },
+   {
+    "text": "왜? 원인을 분석해 보자.",
+    "voice": "female",
+    "who": "magpie",
+    "key": "2f58afc1"
+   },
+   {
+    "text": "너 완전 T야? 그냥 위로해 줘!",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "8f661ddc"
+   }
+  ],
+  "joinKey": "9820ab50"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #055 표현",
+  "items": [
+   {
+    "text": "나 극 I야.",
+    "voice": "female",
+    "key": "4daa0f57"
+   },
+   {
+    "text": "너 T야?",
+    "voice": "female",
+    "key": "5002d208"
+   },
+   {
+    "text": "사람 많은 데 가면 어때?",
+    "voice": "female",
+    "key": "a4dfe9e0"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #062",
+  "items": [
+   {
+    "text": "학생, 이뻐서 하나 더 넣어줬어!",
+    "voice": "female",
+    "who": "ajumma",
+    "key": "61d1d40b"
+   },
+   {
+    "text": "와, 감사합니다!",
+    "voice": "male",
+    "who": "tiger",
+    "key": "fc4c1566"
+   },
+   {
+    "text": "또 와~",
+    "voice": "female",
+    "who": "ajumma",
+    "key": "3a2c7741"
+   }
+  ],
+  "joinKey": "0769d6ed"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #062 표현",
+  "items": [
+   {
+    "text": "하나 더 넣어줬어!",
+    "voice": "female",
+    "key": "2ac02a95"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #074",
+  "items": [
+   {
+    "text": "아줌마, 이거 얼마예요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "91df8b49"
+   },
+   {
+    "text": "만 원이야.",
+    "voice": "female",
+    "who": "ajumma",
+    "key": "fdc76f05"
+   },
+   {
+    "text": "좀 깎아주세요~ 단골 할게요!",
+    "voice": "male",
+    "who": "tiger",
+    "key": "a35cad17"
+   },
+   {
+    "text": "아이고, 그럼 구천 원만 줘.",
+    "voice": "female",
+    "who": "ajumma",
+    "key": "4e3c7a25"
+   }
+  ],
+  "joinKey": "b7f1b6fd"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #074 표현",
+  "items": [
+   {
+    "text": "좀 깎아주세요~",
+    "voice": "female",
+    "key": "a1d96883"
+   },
+   {
+    "text": "단골 할게요!",
+    "voice": "female",
+    "key": "402575b2"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #088",
+  "items": [
+   {
+    "text": "이 집 김치 끝내주네!",
+    "voice": "male",
+    "who": "tiger",
+    "key": "28061fb9"
+   },
+   {
+    "text": "그렇지? 우리 엄마 레시피야.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "13d9b165"
+   },
+   {
+    "text": "고기가 입에서 살살 녹는다!",
+    "voice": "male",
+    "who": "tiger",
+    "key": "47030079"
+   }
+  ],
+  "joinKey": "7de00ead"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #088 표현",
+  "items": [
+   {
+    "text": "끝내주네!",
+    "voice": "female",
+    "key": "fbf6031d"
+   },
+   {
+    "text": "입에서 살살 녹는다!",
+    "voice": "female",
+    "key": "f38f8a10"
+   },
+   {
+    "text": "맛이 어때?",
+    "voice": "female",
+    "key": "73fe8f85"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #092",
+  "items": [
+   {
+    "text": "해가 중천에 떴다! 언제까지 잘 거야?",
+    "voice": "female",
+    "who": "mom",
+    "key": "a2a90c2c"
+   },
+   {
+    "text": "5분만 더…",
+    "voice": "male",
+    "who": "tiger",
+    "key": "875a7eb3"
+   },
+   {
+    "text": "5분은 무슨! 당장 일어나!",
+    "voice": "female",
+    "who": "mom",
+    "key": "ba07c160"
+   }
+  ],
+  "joinKey": "98798b56"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #092 표현",
+  "items": [
+   {
+    "text": "해가 중천에 떴다!",
+    "voice": "female",
+    "key": "4caae3af"
+   },
+   {
+    "text": "5분만 더…",
+    "voice": "female",
+    "key": "ac8524dc"
+   },
+   {
+    "text": "언제까지 잘 거야?",
+    "voice": "female",
+    "key": "e13e491a"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #105",
+  "items": [
+   {
+    "text": "밥은 먹고 다니니?",
+    "voice": "female",
+    "who": "mom",
+    "key": "2dc550d4"
+   },
+   {
+    "text": "네, 잘 먹어요.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "963e7573"
+   },
+   {
+    "text": "옷 따뜻하게 입고 다녀! 감기 걸린다.",
+    "voice": "female",
+    "who": "mom",
+    "key": "1d0e229b"
+   }
+  ],
+  "joinKey": "741ac46d"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #105 표현",
+  "items": [
+   {
+    "text": "따뜻하게 입고 다녀!",
+    "voice": "female",
+    "key": "526f1630"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #118",
+  "items": [
+   {
+    "text": "네 방이 돼지우리니? 당장 치워!",
+    "voice": "female",
+    "who": "mom",
+    "key": "fc8fc2c0"
+   },
+   {
+    "text": "이따가 할게요…",
+    "voice": "male",
+    "who": "tiger",
+    "key": "c49f303a"
+   },
+   {
+    "text": "이따가가 언제야!",
+    "voice": "female",
+    "who": "mom",
+    "key": "72c762fe"
+   }
+  ],
+  "joinKey": "c38dff45"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #118 표현",
+  "items": [
+   {
+    "text": "방이 돼지우리니?",
+    "voice": "female",
+    "key": "d4fc674f"
+   },
+   {
+    "text": "이따가 할게요.",
+    "voice": "female",
+    "key": "eb3d8445"
+   },
+   {
+    "text": "당장 치워!",
+    "voice": "female",
+    "key": "7fb3a52e"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #123",
+  "items": [
+   {
+    "text": "라떼는 말이야~ 아빠 젊은 시절엔 인기가 많았어.",
+    "voice": "male",
+    "who": "dad",
+    "key": "a6d179c4"
+   },
+   {
+    "text": "또 시작이다…",
+    "voice": "female",
+    "who": "bear",
+    "key": "62bb269a"
+   },
+   {
+    "text": "진짜야! 동네에서 제일 잘생겼었어.",
+    "voice": "male",
+    "who": "dad",
+    "key": "cacc9411"
+   }
+  ],
+  "joinKey": "306d4a33"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #123 표현",
+  "items": [
+   {
+    "text": "라떼는 말이야~",
+    "voice": "female",
+    "key": "79c12e4d"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #136",
+  "items": [
+   {
+    "text": "내비게이션 끄고 아빠만 믿어! 여기가 지름길이야.",
+    "voice": "male",
+    "who": "dad",
+    "key": "caadddb8"
+   },
+   {
+    "text": "아빠, 길 막히는데요?",
+    "voice": "female",
+    "who": "bear",
+    "key": "5816da17"
+   },
+   {
+    "text": "…원래 이 시간엔 안 막혀.",
+    "voice": "male",
+    "who": "dad",
+    "key": "486318b7"
+   }
+  ],
+  "joinKey": "138ecc5c"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #136 표현",
+  "items": [
+   {
+    "text": "아빠만 믿어!",
+    "voice": "female",
+    "key": "0902c15f"
+   },
+   {
+    "text": "지름길",
+    "voice": "female",
+    "key": "588fa0c9"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #149",
+  "items": [
+   {
+    "text": "왕이 넘어지면 뭔지 알아?",
+    "voice": "male",
+    "who": "dad",
+    "key": "86392e6c"
+   },
+   {
+    "text": "뭔데요?",
+    "voice": "female",
+    "who": "bear",
+    "key": "ea0e158e"
+   },
+   {
+    "text": "킹콩! 하하하!",
+    "voice": "male",
+    "who": "dad",
+    "key": "e14386e0"
+   },
+   {
+    "text": "아빠… 그건 아재 개그예요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "7e6af73d"
+   }
+  ],
+  "joinKey": "bf2ed900"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #149 표현",
+  "items": [
+   {
+    "text": "아재 개그",
+    "voice": "female",
+    "key": "54dc6209"
+   },
+   {
+    "text": "왕이 넘어지면 뭔지 알아?",
+    "voice": "female",
+    "key": "486e5463"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #154",
+  "items": [
+   {
+    "text": "야, 너 지금 몇 시야?",
+    "voice": "female",
+    "who": "magpie",
+    "key": "535f3405"
+   },
+   {
+    "text": "미안, 버스를 놓쳤어.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "bb85d931"
+   },
+   {
+    "text": "매번 늦으면 어떡해!",
+    "voice": "female",
+    "who": "magpie",
+    "key": "1bf05a8f"
+   }
+  ],
+  "joinKey": "28fed91c"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #154 표현",
+  "items": [
+   {
+    "text": "너 지금 몇 시야?",
+    "voice": "female",
+    "key": "e7ee045f"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #168",
+  "items": [
+   {
+    "text": "내 말은 그게 아니잖아!",
+    "voice": "male",
+    "who": "tiger",
+    "key": "778a2939"
+   },
+   {
+    "text": "그럼 무슨 뜻인데?",
+    "voice": "female",
+    "who": "magpie",
+    "key": "0e2279a1"
+   },
+   {
+    "text": "끝까지 들어봐.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "e5913c33"
+   }
+  ],
+  "joinKey": "5842ce81"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #168 표현",
+  "items": [
+   {
+    "text": "내 말은 그게 아니잖아!",
+    "voice": "female",
+    "key": "b8702668"
+   },
+   {
+    "text": "끝까지 들어봐.",
+    "voice": "female",
+    "key": "6078392c"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #179",
+  "items": [
+   {
+    "text": "아까는 내가 너무 예민했어.",
+    "voice": "female",
+    "who": "magpie",
+    "key": "82e482d7"
+   },
+   {
+    "text": "나도 미안해.",
+    "voice": "male",
+    "who": "tiger",
+    "key": "c5435e7e"
+   },
+   {
+    "text": "치킨 시킬까?",
+    "voice": "female",
+    "who": "magpie",
+    "key": "4af8d51c"
+   },
+   {
+    "text": "콜!",
+    "voice": "male",
+    "who": "tiger",
+    "key": "a09121c3"
+   }
+  ],
+  "joinKey": "8ce57247"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #179 표현",
+  "items": [
+   {
+    "text": "내가 너무 예민했어.",
+    "voice": "female",
+    "key": "668f526b"
+   },
+   {
+    "text": "콜!",
+    "voice": "female",
+    "key": "d13dbf28"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #185",
+  "items": [
+   {
+    "text": "어디로 모실까요?",
+    "voice": "male",
+    "who": "driver",
+    "key": "0ff7bfb9"
+   },
+   {
+    "text": "서울역이요. 저 앞 사거리에서 세워주세요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "722f5db8"
+   }
+  ],
+  "joinKey": "14663c8a"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #185 표현",
+  "items": [
+   {
+    "text": "어디로 모실까요?",
+    "voice": "female",
+    "key": "6c777550"
+   },
+   {
+    "text": "세워주세요.",
+    "voice": "female",
+    "key": "c2a09715"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #197",
+  "items": [
+   {
+    "text": "어? 반대편이네!",
+    "voice": "male",
+    "who": "tiger",
+    "key": "c44bb19c"
+   },
+   {
+    "text": "다음 역에서 내려서 건너가자.",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "42640a36"
+   },
+   {
+    "text": "아, 망했다…",
+    "voice": "male",
+    "who": "tiger",
+    "key": "68597393"
+   }
+  ],
+  "joinKey": "e26ac62d"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #197 표현",
+  "items": [
+   {
+    "text": "반대편이네!",
+    "voice": "female",
+    "key": "78eaefec"
+   },
+   {
+    "text": "망했다…",
+    "voice": "female",
+    "key": "ea191ce4"
+   },
+   {
+    "text": "어? 반대 방향이야!",
+    "voice": "female",
+    "key": "a00529f7"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #208",
+  "items": [
+   {
+    "text": "지하철에 가방을 두고 내렸어요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "7cc8e050"
+   },
+   {
+    "text": "몇 호선, 몇 시쯤 내리셨어요?",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "164a84f4"
+   },
+   {
+    "text": "2호선, 3시쯤이요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "df93a182"
+   }
+  ],
+  "joinKey": "a9211fc6"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #208 표현",
+  "items": [
+   {
+    "text": "가방을 두고 내렸어요.",
+    "voice": "female",
+    "key": "e36319c6"
+   },
+   {
+    "text": "분실물 센터",
+    "voice": "female",
+    "key": "e111e6ef"
+   },
+   {
+    "text": "어떤 가방이에요?",
+    "voice": "female",
+    "key": "ea4b8d33"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #214",
+  "items": [
+   {
+    "text": "어디가 불편하세요?",
+    "voice": "female",
+    "who": "doctor",
+    "key": "45803432"
+   },
+   {
+    "text": "목이 칼칼하고 으슬으슬 몸살 기운이 있어요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "49ef292c"
+   },
+   {
+    "text": "열도 좀 있네요.",
+    "voice": "female",
+    "who": "doctor",
+    "key": "6f3214ab"
+   }
+  ],
+  "joinKey": "a2d30f07"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #214 표현",
+  "items": [
+   {
+    "text": "목이 칼칼해요.",
+    "voice": "female",
+    "key": "01879d28"
+   },
+   {
+    "text": "으슬으슬 몸살 기운이 있어요.",
+    "voice": "female",
+    "key": "9f0939e5"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #226",
+  "items": [
+   {
+    "text": "어금니가 시려요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "7eb841ab"
+   },
+   {
+    "text": "찬 거 드실 때 그래요?",
+    "voice": "female",
+    "who": "doctor",
+    "key": "5a7f343c"
+   },
+   {
+    "text": "네. 그리고 발목도 삐끗했어요.",
+    "voice": "female",
+    "who": "otter",
+    "key": "9144e7eb"
+   }
+  ],
+  "joinKey": "f42d2068"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #226 표현",
+  "items": [
+   {
+    "text": "이가 시려요.",
+    "voice": "female",
+    "key": "6d336813"
+   },
+   {
+    "text": "발목을 삐끗했어요.",
+    "voice": "female",
+    "key": "ba1398af"
+   },
+   {
+    "text": "어디가 아파요?",
+    "voice": "female",
+    "key": "f74c2c4a"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #238",
+  "items": [
+   {
+    "text": "식후 30분에 하루 세 번 드세요.",
+    "voice": "female",
+    "who": "doctor",
+    "key": "a8d5672b"
+   },
+   {
+    "text": "졸린 약이에요?",
+    "voice": "female",
+    "who": "otter",
+    "key": "d3ea2a5d"
+   },
+   {
+    "text": "네, 운전은 조심하세요.",
+    "voice": "female",
+    "who": "doctor",
+    "key": "342ef71b"
+   }
+  ],
+  "joinKey": "387e80ad"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #238 표현",
+  "items": [
+   {
+    "text": "하루 세 번 드세요.",
+    "voice": "female",
+    "key": "4d3c2b7b"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #243",
+  "items": [
+   {
+    "text": "어머, 얘 몇 살이에요? 너무 순하고 예쁘다!",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "cb6d74e2"
+   },
+   {
+    "text": "세 살이에요. 이름은 콩이에요.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "cf11ab66"
+   },
+   {
+    "text": "콩아, 안녕~",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "ea62c601"
+   }
+  ],
+  "joinKey": "4e35267d"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #243 표현",
+  "items": [
+   {
+    "text": "얘 몇 살이에요?",
+    "voice": "female",
+    "key": "7c6bcf99"
+   },
+   {
+    "text": "너무 순하다!",
+    "voice": "female",
+    "key": "b127ada6"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #256",
+  "items": [
+   {
+    "text": "우리 집 냥이가 꾹꾹이를 해줬어요.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "255d4ae5"
+   },
+   {
+    "text": "와, 완전 행복했겠다!",
+    "voice": "female",
+    "who": "rabbit",
+    "key": "c0ed53a2"
+   },
+   {
+    "text": "이제 츄르 줄 시간!",
+    "voice": "female",
+    "who": "shiba",
+    "key": "1d36fbde"
+   }
+  ],
+  "joinKey": "b27b3209"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #256 표현",
+  "items": [
+   {
+    "text": "냥이",
+    "voice": "female",
+    "key": "39d782ee"
+   },
+   {
+    "text": "집사",
+    "voice": "female",
+    "key": "b6ee9532"
+   },
+   {
+    "text": "냥이가 꾹꾹이를 해줬어요.",
+    "voice": "female",
+    "key": "8688045e"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #269",
+  "items": [
+   {
+    "text": "예방접종 맞히러 왔어요.",
+    "voice": "female",
+    "who": "shiba",
+    "key": "4374f94e"
+   },
+   {
+    "text": "보호자분 성함이 어떻게 되세요?",
+    "voice": "female",
+    "who": "doctor",
+    "key": "ff6cfb68"
+   }
+  ],
+  "joinKey": "18524a71"
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #275",
+  "items": [
+   {
+    "text": "오늘 회식은 법카로 쏜다!",
+    "voice": "female",
+    "who": "bear",
+    "key": "071fde86"
+   },
+   {
+    "text": "와, 부장님 최고!",
+    "voice": "male",
+    "who": "tiger",
+    "key": "1a3d4c46"
+   },
+   {
+    "text": "원샷!",
+    "voice": "female",
+    "who": "bear",
+    "key": "e2190fcd"
+   },
+   {
+    "text": "적당히 마셔요~",
+    "voice": "male",
+    "who": "tiger",
+    "key": "28ef7d10"
+   }
+  ],
+  "joinKey": "e7a21e0c"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #275 표현",
+  "items": [
+   {
+    "text": "법카",
+    "voice": "female",
+    "key": "1db2691e"
+   },
+   {
+    "text": "쏜다!",
+    "voice": "female",
+    "key": "db966e12"
+   },
+   {
+    "text": "오늘은 내가 쏜다!",
+    "voice": "female",
+    "key": "71a4786c"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #288",
+  "items": [
+   {
+    "text": "죄송한데 이 부분 한 번만 다시 확인해 주실 수 있을까요?",
+    "voice": "male",
+    "who": "tiger",
+    "key": "351ac27b"
+   },
+   {
+    "text": "아, 네. 바로 볼게요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "c67abe35"
+   }
+  ],
+  "joinKey": "3c24b72c"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #288 표현",
+  "items": [
+   {
+    "text": "다시 확인해 주실 수 있을까요?",
+    "voice": "female",
+    "key": "e01b3945"
+   },
+   {
+    "text": "이거 오늘까지 가능해요?",
+    "voice": "female",
+    "key": "5aa291d1"
+   }
+  ]
+ },
+ {
+  "part": "B",
+  "title": "상황 회화 #299",
+  "items": [
+   {
+    "text": "먼저 들어가 보겠습니다!",
+    "voice": "male",
+    "who": "tiger",
+    "key": "190cd302"
+   },
+   {
+    "text": "네, 수고했어요. 주말 잘 보내요.",
+    "voice": "female",
+    "who": "bear",
+    "key": "ca1b02ad"
+   },
+   {
+    "text": "월요일에 뵙겠습니다!",
+    "voice": "male",
+    "who": "tiger",
+    "key": "8465acf3"
+   }
+  ],
+  "joinKey": "1b4bbf00"
+ },
+ {
+  "part": "C",
+  "title": "상황 회화 #299 표현",
+  "items": [
+   {
+    "text": "먼저 들어가 보겠습니다!",
+    "voice": "female",
+    "key": "2e69e3ef"
+   },
+   {
+    "text": "수고했어요.",
+    "voice": "female",
+    "key": "e49809b1"
+   },
+   {
+    "text": "수고했어요!",
+    "voice": "female",
+    "key": "dd97feac"
+   }
+  ]
+ },
+ {
+  "part": "D",
+  "title": "eps-1",
+  "items": [
+   {
+    "text": "마스크를 쓰세요.",
+    "voice": "female",
+    "key": "49940b9b"
+   },
+   {
+    "text": "불이 났어요! 나가세요!",
+    "voice": "female",
+    "key": "35aba111"
+   },
+   {
+    "text": "내일은 날씨가 좋아요. 맑아요.",
+    "voice": "female",
+    "key": "aec12415"
+   },
+   {
+    "text": "지금 세 시 삼십 분이에요.",
+    "voice": "female",
+    "key": "5aa79498"
+   },
+   {
+    "text": "이 사과는 얼마예요? 삼천 원이에요.",
+    "voice": "female",
+    "key": "e9aa5ff2"
+   },
+   {
+    "text": "열이 나요. 감기에 걸렸어요.",
+    "voice": "female",
+    "key": "c8453833"
+   },
+   {
+    "text": "오늘은 일이 없어요. 쉬세요.",
+    "voice": "female",
+    "key": "62b7cb8d"
+   },
+   {
+    "text": "비빔밥은 맛있어요. 그런데 좀 매워요.",
+    "voice": "female",
+    "key": "7713a1c9"
+   },
+   {
+    "text": "안녕하세요? 저는 새 직원이에요.",
+    "voice": "female",
+    "key": "10cc8b9e"
+   },
+   {
+    "text": "저는 커피를 마실게요. 친구는 차를 마실 거예요.",
+    "voice": "female",
+    "key": "37c53d89"
+   },
+   {
+    "text": "은행에 가요. 돈을 보내요.",
+    "voice": "female",
+    "key": "54ca0d98"
+   },
+   {
+    "text": "포장해 주세요. 집에서 먹을 거예요.",
+    "voice": "female",
+    "key": "e8bcc0c4"
+   },
+   {
+    "text": "지금 열두 시예요. 점심시간이에요.",
+    "voice": "female",
+    "key": "6e5a9bed"
+   },
+   {
+    "text": "수업은 아홉 시에 시작해요.",
+    "voice": "female",
+    "key": "65b9064e"
+   },
+   {
+    "text": "저 상자를 옮겨 주세요.",
+    "voice": "female",
+    "key": "010067f6"
+   },
+   {
+    "text": "사고가 났어요! 빨리 오세요!",
+    "voice": "female",
+    "key": "0227cb7b"
+   },
+   {
+    "text": "기숙사에서 담배를 피우지 마세요.",
+    "voice": "female",
+    "key": "27814f7e"
+   }
+  ]
+ },
+ {
+  "part": "D",
+  "title": "eps-2",
+  "items": [
+   {
+    "text": "오랜만이에요. 잘 지냈어요?",
+    "voice": "female",
+    "key": "85d64ed6"
+   },
+   {
+    "text": "죄송합니다. 전화를 잘못 걸었어요.",
+    "voice": "female",
+    "key": "280e3dae"
+   },
+   {
+    "text": "이 버스는 시청에 가요?",
+    "voice": "female",
+    "key": "52a7cdfd"
+   },
+   {
+    "text": "밤 열한 시에 문을 닫아요.",
+    "voice": "female",
+    "key": "e7970678"
+   },
+   {
+    "text": "계산해 주세요. 얼마예요?",
+    "voice": "female",
+    "key": "10d4e4f4"
+   },
+   {
+    "text": "우리는 사월에 한국에 갔어요.",
+    "voice": "female",
+    "key": "7473f08a"
+   },
+   {
+    "text": "미안해요. 내일은 약속이 있어요.",
+    "voice": "female",
+    "key": "711ab009"
+   },
+   {
+    "text": "구급차를 불러 주세요.",
+    "voice": "female",
+    "key": "27a8a3f2"
+   },
+   {
+    "text": "이가 아파요. 치과에 가요.",
+    "voice": "female",
+    "key": "c2ac4bbd"
+   },
+   {
+    "text": "이 모자는 만 원이에요. 저 모자는 이만 원이에요.",
+    "voice": "female",
+    "key": "2a710937"
+   },
+   {
+    "text": "우유 하나에 이천 원이에요.",
+    "voice": "female",
+    "key": "4f4a0f4b"
+   },
+   {
+    "text": "여기에 들어가지 마세요.",
+    "voice": "female",
+    "key": "064eafab"
+   },
+   {
+    "text": "사장님이 부르세요. 사무실로 가세요.",
+    "voice": "female",
+    "key": "ccdef45c"
+   },
+   {
+    "text": "불을 끄세요.",
+    "voice": "female",
+    "key": "a266296f"
+   },
+   {
+    "text": "할머니는 올해 칠십 살이에요.",
+    "voice": "female",
+    "key": "21c405aa"
+   },
+   {
+    "text": "수고했어요. 퇴근하세요.",
+    "voice": "female",
+    "key": "d7498f81"
+   },
+   {
+    "text": "자기 전에 약을 드세요.",
+    "voice": "female",
+    "key": "05f4e8f4"
+   },
+   {
+    "text": "생일 축하해요! 이 선물을 받으세요.",
+    "voice": "female",
+    "key": "619aa725"
+   },
+   {
+    "text": "사장님, 오늘 못 가요. 아파요.",
+    "voice": "female",
+    "key": "93d4fcf7"
+   },
+   {
+    "text": "오늘은 일이 많아요.",
+    "voice": "female",
+    "key": "f98ecb59"
+   }
+  ]
+ },
+ {
+  "part": "D",
+  "title": "eps-3",
+  "items": [
+   {
+    "text": "한 시간 후에 전화할게요.",
+    "voice": "female",
+    "key": "3559ce01"
+   },
+   {
+    "text": "사장님, 도와주세요.",
+    "voice": "female",
+    "key": "682c734e"
+   },
+   {
+    "text": "밥 먹기 전에 손을 씻으세요.",
+    "voice": "female",
+    "key": "62f5df04"
+   },
+   {
+    "text": "이름이 뭐예요? 제 이름은 마리아예요.",
+    "voice": "female",
+    "key": "38cd6a80"
+   },
+   {
+    "text": "이번 주 일요일에도 일해요.",
+    "voice": "female",
+    "key": "c4f877bf"
+   },
+   {
+    "text": "방에 친구가 오면 안 돼요.",
+    "voice": "female",
+    "key": "64823088"
+   },
+   {
+    "text": "전화번호가 뭐예요? 공일공 일이삼사 오육칠팔이에요.",
+    "voice": "female",
+    "key": "f7f6f627"
+   },
+   {
+    "text": "오늘은 십이월 십삼 일이에요.",
+    "voice": "female",
+    "key": "9171d42d"
+   },
+   {
+    "text": "제 생일은 오월 오 일이에요.",
+    "voice": "female",
+    "key": "24630c78"
+   },
+   {
+    "text": "안녕히 주무세요. 내일 만나요.",
+    "voice": "female",
+    "key": "c8394a8c"
+   },
+   {
+    "text": "겨울에는 눈이 많이 와요. 아주 추워요.",
+    "voice": "female",
+    "key": "c34826a5"
+   },
+   {
+    "text": "아버지는 지금 고향에 계세요.",
+    "voice": "female",
+    "key": "f72787de"
+   },
+   {
+    "text": "일이 끝났어요. 집에 가요.",
+    "voice": "female",
+    "key": "1af6e7d9"
+   },
+   {
+    "text": "점심시간이 끝났어요. 일하세요.",
+    "voice": "female",
+    "key": "2162d2b2"
+   },
+   {
+    "text": "왼쪽으로 가세요. 우체국이 있어요.",
+    "voice": "female",
+    "key": "5df1b657"
+   },
+   {
+    "text": "역 앞에서 만나요. 늦지 마세요.",
+    "voice": "female",
+    "key": "3449901e"
+   },
+   {
+    "text": "이해 못 했어요. 다시 말해 주세요.",
+    "voice": "female",
+    "key": "027d086a"
+   },
+   {
+    "text": "월급은 통장에 들어와요.",
+    "voice": "female",
+    "key": "bc1fb204"
+   },
+   {
+    "text": "상자를 여기에 놓으세요.",
+    "voice": "female",
+    "key": "ca9fbab9"
+   }
+  ]
+ },
+ {
+  "part": "D",
+  "title": "eps-4",
+  "items": [
+   {
+    "text": "저는 공장에서 일해요. 회사원이에요.",
+    "voice": "female",
+    "key": "55499c59"
+   },
+   {
+    "text": "좋아요! 몇 시에 만날까요?",
+    "voice": "female",
+    "key": "c0f1477b"
+   },
+   {
+    "text": "내일은 일찍 오세요.",
+    "voice": "female",
+    "key": "61a2d78e"
+   },
+   {
+    "text": "잠깐만요. 지금 회의 중이에요.",
+    "voice": "female",
+    "key": "d1aca65e"
+   },
+   {
+    "text": "내일은 휴일이에요.",
+    "voice": "female",
+    "key": "41b107a9"
+   },
+   {
+    "text": "오늘은 너무 더워요.",
+    "voice": "female",
+    "key": "afa4aa97"
+   },
+   {
+    "text": "숟가락이 없어요. 하나 더 주세요.",
+    "voice": "female",
+    "key": "1f4cd069"
+   },
+   {
+    "text": "이거 어떻게 해요?",
+    "voice": "female",
+    "key": "2582727d"
+   },
+   {
+    "text": "공항까지 한 시간 걸려요.",
+    "voice": "female",
+    "key": "1d5b6dbf"
+   },
+   {
+    "text": "저는 고기를 못 먹어요. 야채만 주세요.",
+    "voice": "female",
+    "key": "7f0c1969"
+   },
+   {
+    "text": "소리가 안 들려요. 다시 말해 주세요.",
+    "voice": "female",
+    "key": "3d92ed9d"
+   },
+   {
+    "text": "점심에 라면을 먹었어요.",
+    "voice": "female",
+    "key": "b9cee110"
+   },
+   {
+    "text": "화장실은 어디예요?",
+    "voice": "female",
+    "key": "853861c1"
+   },
+   {
+    "text": "죄송해요. 그 바지는 없어요.",
+    "voice": "female",
+    "key": "60e849fa"
+   },
+   {
+    "text": "병원은 어디예요?",
+    "voice": "female",
+    "key": "12c03aa7"
+   },
+   {
+    "text": "창문을 열어 주세요.",
+    "voice": "female",
+    "key": "4d4d12e0"
+   },
+   {
+    "text": "약은 하루에 세 번 드세요.",
+    "voice": "female",
+    "key": "995cf274"
+   },
+   {
+    "text": "점심시간은 열두 시예요.",
+    "voice": "female",
+    "key": "165ae0c3"
+   },
+   {
+    "text": "세탁기는 이 층에 있어요.",
+    "voice": "female",
+    "key": "84d5fbe5"
+   }
+  ]
+ },
+ {
+  "part": "D",
+  "title": "eps-5",
+  "items": [
+   {
+    "text": "내일 아침 여덟 시까지 오세요.",
+    "voice": "female",
+    "key": "0bec99d0"
+   },
+   {
+    "text": "이 가방은 오만 원이에요.",
+    "voice": "female",
+    "key": "05284dda"
+   },
+   {
+    "text": "미안해요. 늦었어요.",
+    "voice": "female",
+    "key": "520a46db"
+   },
+   {
+    "text": "몇 시에 퇴근해요? 저녁 여섯 시에 해요.",
+    "voice": "female",
+    "key": "08929509"
+   },
+   {
+    "text": "월급날은 이십오 일이에요.",
+    "voice": "female",
+    "key": "c481786f"
+   },
+   {
+    "text": "왜 늦었어요? 버스가 늦게 왔어요.",
+    "voice": "female",
+    "key": "dc43d4ce"
+   },
+   {
+    "text": "출근 시간은 아침 여덟 시예요.",
+    "voice": "female",
+    "key": "9b64c4c0"
+   },
+   {
+    "text": "기차표 한 장 주세요. 부산까지요.",
+    "voice": "female",
+    "key": "45dd0292"
+   },
+   {
+    "text": "늦으면 안 돼요.",
+    "voice": "female",
+    "key": "4a8282cd"
+   },
+   {
+    "text": "다음 주 월요일은 휴일이에요.",
+    "voice": "female",
+    "key": "f4b628e9"
+   },
+   {
+    "text": "천천히 하세요.",
+    "voice": "female",
+    "key": "a231d115"
+   },
+   {
+    "text": "다음 주 월요일에 만나요.",
+    "voice": "female",
+    "key": "967dc341"
+   },
+   {
+    "text": "토요일에도 일해요?",
+    "voice": "female",
+    "key": "75d95306"
+   },
+   {
+    "text": "내일 저녁에 같이 밥 먹을래요?",
+    "voice": "female",
+    "key": "03ea32fa"
+   },
+   {
+    "text": "빨간색 티셔츠 있어요? 큰 사이즈로 주세요.",
+    "voice": "female",
+    "key": "f7fcf05d"
+   },
+   {
+    "text": "어디가 아파요? 허리가 아파요.",
+    "voice": "female",
+    "key": "08f07484"
+   },
+   {
+    "text": "똑바로 가세요. 그리고 오른쪽으로 가세요.",
+    "voice": "female",
+    "key": "15163c37"
+   },
+   {
+    "text": "월급을 받았어요.",
+    "voice": "female",
+    "key": "12fa2c7b"
+   },
+   {
+    "text": "처음 뵙겠습니다. 잘 부탁드립니다.",
+    "voice": "female",
+    "key": "92006e45"
+   },
+   {
+    "text": "여기 앉으세요.",
+    "voice": "female",
+    "key": "fc12dac2"
+   }
+  ]
+ },
+ {
+  "part": "D",
+  "title": "topik1-1",
+  "items": [
+   {
+    "text": "버스 정류장은 은행 옆에 있어요.",
+    "voice": "female",
+    "key": "96f7c704"
+   },
+   {
+    "text": "빨리 오세요.",
+    "voice": "female",
+    "key": "417a8d77"
+   },
+   {
+    "text": "저는 자전거로 회사에 가요.",
+    "voice": "female",
+    "key": "55acbc6b"
+   },
+   {
+    "text": "안녕하세요? 저는 민수예요. 만나서 반갑습니다.",
+    "voice": "female",
+    "key": "effacc77"
+   },
+   {
+    "text": "택시를 타세요. 아주 멀어요.",
+    "voice": "female",
+    "key": "34344e16"
+   },
+   {
+    "text": "손을 다쳤어요. 피가 나요.",
+    "voice": "female",
+    "key": "2dacc1e1"
+   },
+   {
+    "text": "이 식당은 열 시에 문을 열어요.",
+    "voice": "female",
+    "key": "d0479047"
+   },
+   {
+    "text": "한국어를 조금 해요. 천천히 말해 주세요.",
+    "voice": "female",
+    "key": "5d5b85a0"
+   },
+   {
+    "text": "병원에서 주사를 맞았어요.",
+    "voice": "female",
+    "key": "228b25fe"
+   },
+   {
+    "text": "회의는 오후 두 시예요.",
+    "voice": "female",
+    "key": "fb38063b"
+   },
+   {
+    "text": "지금 바빠요. 나중에 다시 전화할게요.",
+    "voice": "female",
+    "key": "d06f3878"
+   },
+   {
+    "text": "오빠는 회사원이에요. 언니는 학생이에요.",
+    "voice": "female",
+    "key": "bf016e9d"
+   },
+   {
+    "text": "어제는 일요일이었어요.",
+    "voice": "female",
+    "key": "955dfb25"
+   },
+   {
+    "text": "토요일에 우리 집에 오세요.",
+    "voice": "female",
+    "key": "e5119bec"
+   },
+   {
+    "text": "2호선을 타세요. 강남역에서 내리세요.",
+    "voice": "female",
+    "key": "1225f5a7"
+   }
+  ]
+ },
+ {
+  "part": "D",
+  "title": "topik1-2",
+  "items": [
+   {
+    "text": "너무 비싸요. 좀 싸게 주세요.",
+    "voice": "female",
+    "key": "66c5832d"
+   },
+   {
+    "text": "조심하세요. 바닥이 미끄러워요.",
+    "voice": "female",
+    "key": "8fda9676"
+   },
+   {
+    "text": "약국은 저기예요.",
+    "voice": "female",
+    "key": "65def569"
+   },
+   {
+    "text": "밤에는 조용히 하세요.",
+    "voice": "female",
+    "key": "827fc27a"
+   },
+   {
+    "text": "목이 아파요. 따뜻한 물을 마셔요.",
+    "voice": "female",
+    "key": "b7b86e69"
+   },
+   {
+    "text": "감사합니다. 잘 먹겠습니다.",
+    "voice": "female",
+    "key": "9a8d78be"
+   },
+   {
+    "text": "한국의 여름은 덥고 비가 많이 와요.",
+    "voice": "female",
+    "key": "629a6b25"
+   },
+   {
+    "text": "어머니는 시장에서 일하세요.",
+    "voice": "female",
+    "key": "f2bd8c6c"
+   },
+   {
+    "text": "뜨거워요. 만지지 마세요.",
+    "voice": "female",
+    "key": "a62f0e17"
+   },
+   {
+    "text": "식당은 일 층에 있어요.",
+    "voice": "female",
+    "key": "1949a77e"
+   },
+   {
+    "text": "저는 아침 여섯 시에 일어나요.",
+    "voice": "female",
+    "key": "316f008c"
+   }
+  ]
+ },
+ {
+  "part": "D",
+  "title": "topik1-3",
+  "items": [
+   {
+    "text": "메뉴판 좀 보여 주세요.",
+    "voice": "female",
+    "key": "5f944f9b"
+   },
+   {
+    "text": "바나나 두 개 주세요. 모두 얼마예요?",
+    "voice": "female",
+    "key": "00e8232a"
+   },
+   {
+    "text": "기계 소리가 이상해요.",
+    "voice": "female",
+    "key": "f3489e14"
+   },
+   {
+    "text": "영수증 주세요.",
+    "voice": "female",
+    "key": "e372242d"
+   },
+   {
+    "text": "열 시에 쉬어요.",
+    "voice": "female",
+    "key": "490d68af"
+   },
+   {
+    "text": "맵지 않게 해 주세요.",
+    "voice": "female",
+    "key": "1321c6d6"
+   },
+   {
+    "text": "학교에서 집까지 걸어서 십 분이에요.",
+    "voice": "female",
+    "key": "0f6e78fc"
+   },
+   {
+    "text": "현금이 없어요. 카드 돼요?",
+    "voice": "female",
+    "key": "378445e0"
+   },
+   {
+    "text": "병원 예약을 했어요. 금요일 오전 열 시예요.",
+    "voice": "female",
+    "key": "352a2371"
+   },
+   {
+    "text": "여기에서 사진을 찍으면 안 돼요.",
+    "voice": "female",
+    "key": "8603d7ae"
+   }
+  ]
+ },
+ {
+  "part": "D",
+  "title": "topik1-4",
+  "items": [
+   {
+    "text": "오늘은 일찍 끝나요. 다섯 시에 퇴근해요.",
+    "voice": "female",
+    "key": "3198104a"
+   },
+   {
+    "text": "내일 회의가 있어요.",
+    "voice": "female",
+    "key": "fdc8c4ef"
+   },
+   {
+    "text": "배고파요. 밥 먹으러 가요.",
+    "voice": "female",
+    "key": "9c39ae85"
+   },
+   {
+    "text": "일할 때 핸드폰을 쓰지 마세요.",
+    "voice": "female",
+    "key": "3b3d688f"
+   },
+   {
+    "text": "아파요? 오늘은 집에서 쉬세요.",
+    "voice": "female",
+    "key": "a812c5b9"
+   },
+   {
+    "text": "저는 인도네시아 사람이에요. 한국 사람이 아니에요.",
+    "voice": "female",
+    "key": "0ded200c"
+   },
+   {
+    "text": "신발 가게는 어디예요? 이 층에 있어요.",
+    "voice": "female",
+    "key": "688c4dc7"
+   },
+   {
+    "text": "처음 뵙겠습니다. 잘 부탁합니다.",
+    "voice": "female",
+    "key": "6c4d7219"
+   },
+   {
+    "text": "안전화를 신으세요.",
+    "voice": "female",
+    "key": "b15d4d9d"
+   },
+   {
+    "text": "카드로 계산할게요.",
+    "voice": "female",
+    "key": "3b8dee41"
+   },
+   {
+    "text": "밥 먹고 약을 드세요.",
+    "voice": "female",
+    "key": "5a86493a"
+   },
+   {
+    "text": "바람이 많이 불어요. 조금 추워요.",
+    "voice": "female",
+    "key": "7734adef"
+   },
+   {
+    "text": "머리가 아파요. 병원에 가요.",
+    "voice": "female",
+    "key": "cedba850"
+   },
+   {
+    "text": "저는 남동생이 한 명 있어요.",
+    "voice": "female",
+    "key": "0ce1a13e"
+   },
+   {
+    "text": "점심 먹었어요? 아직 안 먹었어요.",
+    "voice": "female",
+    "key": "21e15515"
+   },
+   {
+    "text": "지하철역은 어디예요? 저기 앞에 있어요.",
+    "voice": "female",
+    "key": "dffef513"
+   },
+   {
+    "text": "주말에 뭐 해요? 친구를 만나요.",
+    "voice": "female",
+    "key": "afe3834a"
+   }
+  ]
+ },
+ {
+  "part": "D",
+  "title": "topik1-5",
+  "items": [
+   {
+    "text": "약을 먹고 쉬세요.",
+    "voice": "female",
+    "key": "3ecdd567"
+   },
+   {
+    "text": "장갑을 끼세요.",
+    "voice": "female",
+    "key": "99bd0d9f"
+   },
+   {
+    "text": "눈이 아파요.",
+    "voice": "female",
+    "key": "cb97a873"
+   },
+   {
+    "text": "저는 매일 밤 아홉 시에 자요.",
+    "voice": "female",
+    "key": "e5e13482"
+   },
+   {
+    "text": "오늘 야근해요.",
+    "voice": "female",
+    "key": "c761e19d"
+   },
+   {
+    "text": "몇 시에 시작해요? 아홉 시에 시작해요.",
+    "voice": "female",
+    "key": "3f455872"
+   },
+   {
+    "text": "배가 아파요. 약 주세요.",
+    "voice": "female",
+    "key": "5931871a"
+   },
+   {
+    "text": "사장님은 지금 안 계세요.",
+    "voice": "female",
+    "key": "65997006"
+   },
+   {
+    "text": "여기에서 가까워요? 아니요, 멀어요.",
+    "voice": "female",
+    "key": "f9dd56fc"
+   },
+   {
+    "text": "이 기계는 고장이에요.",
+    "voice": "female",
+    "key": "fe71efae"
+   },
+   {
+    "text": "무거워요. 같이 들어요.",
+    "voice": "female",
+    "key": "fe065b36"
+   },
+   {
+    "text": "기숙사는 회사 옆에 있어요.",
+    "voice": "female",
+    "key": "3d2ee02c"
+   },
+   {
+    "text": "저는 결혼했어요. 아이가 두 명 있어요.",
+    "voice": "female",
+    "key": "243613ce"
+   },
+   {
+    "text": "빨간 버튼을 누르지 마세요.",
+    "voice": "female",
+    "key": "495e420f"
+   },
+   {
+    "text": "시장에서 야채를 샀어요. 오천 원이었어요.",
+    "voice": "female",
+    "key": "6c3a4428"
+   },
+   {
+    "text": "휴가는 언제예요?",
+    "voice": "female",
+    "key": "4b01f098"
+   },
+   {
+    "text": "어제는 흐렸어요. 오늘은 맑아요.",
+    "voice": "female",
+    "key": "8ce1c922"
+   }
+  ]
+ },
+ {
+  "part": "D",
+  "title": "topik2-1",
+  "items": [
+   {
+    "text": "여자: 이번 주말에 등산 갈래요? 남자: 가고 싶은데 토요일에 회사에 가야 돼요.",
+    "voice": "female",
+    "key": "c748bde7"
+   },
+   {
+    "text": "남자: 회의 자료를 다 준비했어요? 여자: 거의 다 했는데 그래프만 남았어요.",
+    "voice": "female",
+    "key": "f5179c02"
+   },
+   {
+    "text": "여자: 이 가방 환불하고 싶은데요. 남자: 영수증 가지고 오셨어요?",
+    "voice": "female",
+    "key": "a4691af1"
+   },
+   {
+    "text": "남자: 요즘 회사 근처로 이사해서 출근 시간이 30분이나 줄었어요. 여자: 잘됐네요. 아침에 운동도 할 수 있겠어요.",
+    "voice": "female",
+    "key": "2ad31ecf"
+   },
+   {
+    "text": "여자: 다음 달부터 도서관이 밤 열 시까지 문을 엽니다. 단, 주말에는 여섯 시에 닫습니다.",
+    "voice": "female",
+    "key": "5b55c57d"
+   },
+   {
+    "text": "남자: 스마트폰을 오래 보면 눈이 쉽게 피곤해집니다. 한 시간에 한 번은 먼 곳을 보면서 눈을 쉬게 해 주세요.",
+    "voice": "female",
+    "key": "6b125210"
+   },
+   {
+    "text": "여자: 신입 사원 교육은 다음 주 월요일 아침 아홉 시에 3층 회의실에서 있습니다. 늦지 않도록 해 주세요.",
+    "voice": "female",
+    "key": "4213c1c2"
+   },
+   {
+    "text": "남자: 비 때문에 오늘 야구 경기가 취소됐습니다. 표는 홈페이지에서 환불받을 수 있습니다.",
+    "voice": "female",
+    "key": "61d104a5"
+   },
+   {
+    "text": "여자: 저는 처음에 한국어를 못해서 실수를 많이 했어요. 하지만 실수를 두려워하지 않고 계속 말했더니 실력이 많이 늘었어요.",
+    "voice": "female",
+    "key": "d084502f"
+   },
+   {
+    "text": "남자: 공장에서는 작업 전에 반드시 안전 장비를 확인해야 합니다. 안전모나 장갑이 없으면 작업을 시작하면 안 됩니다.",
+    "voice": "female",
+    "key": "3907b726"
+   }
+  ]
+ }
+]
