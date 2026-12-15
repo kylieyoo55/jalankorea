@@ -10,7 +10,7 @@ import { playLines } from '../radioPlayer';
 export default function ChoiceView({ q, onAnswer, exam, radio }: { q: Choice; onAnswer: (ok: boolean, picked: number) => void; exam?: boolean; radio?: Radio }) {
   const { lang, T, t } = useText();
   const [picked, setPicked] = useState<number | null>(null);
-  useEffect(() => { setPicked(null); if (q.audio) say(q.audio); }, [q]);
+  useEffect(() => { setPicked(null); }, [q]); // suara hanya diputar saat tombol ditekan
   const choose = (i: number) => { if (picked !== null) return; setPicked(i); setTimeout(() => onAnswer(i === q.answer, i), exam ? 350 : 0); };
   const st = (i: number) => {
     if (picked === null) return 'border-line bg-white';

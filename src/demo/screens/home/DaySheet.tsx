@@ -1,4 +1,4 @@
-// Lembar info satu hari: mulai/ulang pelajaran, ujian, atau lompat lewat ujian hari sebelumnya.
+// Lembar info satu hari: mulai/ulang pelajaran, ujian, atau (hari pertama bab) tes lompat.
 import type { Week } from '../../data/catalog';
 import type { Day } from '../../data/types';
 import { PASS, TEST_N, dayStatus, progOf } from '../../state/store';
@@ -6,10 +6,10 @@ import { B, Ch, Sheet } from '../../ui';
 import type { Go } from '../routes';
 import { useText } from '../shared';
 
-export default function DaySheet({ n, day, week, prevExists, onClose, go }: { n: number; day?: Day; week: Week; prevExists: boolean; onClose: () => void; go: Go }) {
+export default function DaySheet({ n, day, week, onClose, go }: { n: number; day?: Day; week: Week; onClose: () => void; go: Go }) {
   const { s, T, t } = useText(); const p = progOf(s);
   const st = dayStatus(s, n, !!day); const test = p.tests[n];
-  const firstOfWeek = n === week.from;
+  const firstOfWeek = n === week.from; const canSkip = firstOfWeek && n > p.start;
   return (
     <Sheet onClose={onClose}>
       <div className="flex items-start gap-3">
@@ -30,8 +30,8 @@ export default function DaySheet({ n, day, week, prevExists, onClose, go }: { n:
       {st === 'locked' && <>
         <p className="mt-4 rounded-2xl bg-cream p-4 text-sm">🔒 {T(`Lulus ujian Hari ${n - 1} (min. ${PASS}/${TEST_N}) untuk membuka hari ini.`, `Pass the Day ${n - 1} test (${PASS}/${TEST_N} or more) to unlock this day.`)}</p>
         {firstOfWeek && <B cls="mt-4" v="line" onClick={() => go({ r: 'lesson', n })}>{T('Coba pelajaran pertama bab ini', "Try this chapter's first lesson")}</B>}
-        {prevExists && <B cls="mt-3" onClick={() => go({ r: 'test', n: n - 1 })}>{T(`Lompat ke Hari ${n}: Tes Hari ${n - 1} (${TEST_N} soal)`, `Skip to Day ${n}: Day ${n - 1} test (${TEST_N} questions)`)}</B>}
-        {prevExists && <p className="mt-2 text-center text-xs text-ink-mute">{T(`Sudah paham materinya? Maksimal 3 salah, Hari ${n} langsung terbuka.`, `Already know it? Up to 3 mistakes and Day ${n} opens right away.`)}</p>}
+        {canSkip && <B cls="mt-3" onClick={() => go({ r: 'test', n, skip: true })}>{T(`⏭ Lompat ke bab ini: tes ${TEST_N} soal`, `⏭ Skip to this chapter: ${TEST_N}-question test`)}</B>}
+        {canSkip && <p className="mt-2 text-center text-xs text-ink-mute">{T(`Soal acak dari semua materi sebelum Hari ${n}. Maksimal 3 salah, bab ini langsung terbuka.`, `Random questions from everything before Day ${n}. Up to 3 mistakes and this chapter opens.`)}</p>}
         <B cls="mt-2" v="ghost" onClick={onClose}>{T('Nanti saja', 'Later')}</B>
       </>}
 

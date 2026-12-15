@@ -1,4 +1,5 @@
-// Suara: pakai file mp3 buatan sendiri (mis. dari ElevenLabs) bila ada, jika tidak memakai suara Korea di perangkat.
+// Suara: pakai file mp3 yang sudah disimpan (ElevenLabs, public/audio) bila ada, jika tidak memakai suara Korea di perangkat.
+import { audioUrl } from './audioBank';
 let audio: HTMLAudioElement | null = null;
 const MALE = /injoon|male|남자|남성|minsu|hyunsu|bongjin|gookmin|jinho/i;
 const FEMALE = /female|sunhi|heami|yuna|sora|jimin|seoyeon|여자|여성|google/i;
@@ -13,8 +14,9 @@ export function pickKoreanVoice(gender?: 'male' | 'female'): SpeechSynthesisVoic
 }
 export function speak(text: string, opt: { url?: string | null; rate?: number; onEnd?: () => void; voice?: 'male' | 'female' } = {}): boolean {
   stop();
-  if (opt.url) {
-    audio = new Audio(opt.url);
+  const url = opt.url ?? audioUrl(text, opt.voice ?? 'female');
+  if (url) {
+    audio = new Audio(url);
     audio.onended = () => opt.onEnd?.();
     audio.play().catch(() => opt.onEnd?.());
     return true;

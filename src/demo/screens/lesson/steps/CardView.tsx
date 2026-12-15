@@ -1,5 +1,4 @@
 // Kartu kata / pola tata bahasa: bunyi, arti, contoh, simpan ♥.
-import { useEffect } from 'react';
 import type { Card } from '../../../data/types';
 import { act } from '../../../state/store';
 import { AudioBtn, B, Ch, Emo, I } from '../../../ui';
@@ -7,7 +6,6 @@ import { say, useText } from '../../shared';
 
 export default function CardView({ c, onNext }: { c: Card; onNext: () => void }) {
   const { s, T, t } = useText();
-  useEffect(() => { say(c.say ?? c.ko); }, [c]);
   return (
     <>
       <div className="flex flex-1 flex-col items-center pt-4 text-center">

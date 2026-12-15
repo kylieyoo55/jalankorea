@@ -121,6 +121,12 @@ export const act = {
       ...touch(),
     });
   },
+  /** Hasil tes lompat ke Hari n (hari pertama bab). Lulus = Hari n terbuka. */
+  jumpTo: (n: number, score: number) => {
+    const p = progOf(state);
+    if (score >= PASS) set({ prog: { ...state.prog, [state.track]: { ...p, unlocked: Math.min(LAST_DAY, Math.max(p.unlocked, n)) } }, ...touch() });
+    else set({ ...touch() });
+  },
   episodeDone: (no: number) => set({ episodes: { ...state.episodes, [no]: true }, ...touch() }),
   mockResult: (id: string, sc: number, wrong: string[]) => {
     const prev = state.mocks[id];

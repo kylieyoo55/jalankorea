@@ -11,11 +11,19 @@ let off = false;
 let applying = false;
 
 /** Bagian status yang tidak ikut disimpan di server. */
+/** Tabel belum dibuat → matikan sinkron. Error lain (internet putus dll.) → coba lagi nanti. */
+const missingTable = (e: { code?: string; message?: string }) => e.code === 'PGRST205' || e.code === '42P01' || /does not exist|could not find the table/i.test(e.message ?? '');
+let retry: ReturnType<typeof setTimeout> | undefined;
+
 const strip = (s: DemoState) => { const { auth: _a, email: _e, ...rest } = s; return rest; };
 
 async function pull(c: SbClient, uid: string) {
   const { data, error } = await c.from(TABLE).select('data, updated_at').eq('user_id', uid).maybeSingle();
-  if (error) { off = true; console.warn('[sync] tabel kemajuan belum tersedia; hanya simpan di perangkat.'); return; }
+  if (error) {
+    if (missingTable(error)) { off = true; console.warn('[sync] tabel kemajuan belum tersedia; hanya simpan di perangkat.'); }
+    else { clearTimeout(retry); retry = setTimeout(() => { if (userId === uid) void pull(c, uid); }, 30000); }
+    return;
+  }
   const local = getDemo();
   const remote = data?.data as Partial<DemoState> | undefined;
   const remoteAt = data ? new Date(data.updated_at).getTime() : 0;
@@ -30,7 +38,10 @@ async function push(c: SbClient, uid: string) {
   if (off) return;
   const s = getDemo();
   const { error } = await c.from(TABLE).upsert({ user_id: uid, data: strip(s), updated_at: new Date(s.savedAt || Date.now()).toISOString() });
-  if (error) { off = true; console.warn('[sync] gagal menyimpan ke server; hanya simpan di perangkat.'); }
+  if (error) {
+    if (missingTable(error)) { off = true; console.warn('[sync] tabel kemajuan belum tersedia; hanya simpan di perangkat.'); }
+    else { clearTimeout(retry); retry = setTimeout(() => { if (userId === uid) void push(c, uid); }, 30000); }
+  }
 }
 
 /** Mulai sinkron sekali saat aplikasi dibuka. */
@@ -48,5 +59,9 @@ export function startSync() {
       clearTimeout(timer);
       timer = setTimeout(() => { if (userId) void push(c, userId); }, 2500);
     });
+    // simpan segera saat aplikasi ditutup / disembunyikan
+    const flush = () => { if (userId && !off && timer) { clearTimeout(timer); timer = undefined; void push(c, userId); } };
+    addEventListener('pagehide', flush);
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flush(); });
   }).catch(() => { /* abaikan */ });
 }

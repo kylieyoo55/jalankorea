@@ -22,7 +22,7 @@ export default function MainTabs() {
   const home = () => setRoute({ r: 'tabs' });
   switch (route.r) {
     case 'lesson': return <Lesson key={route.n} n={route.n} onExit={home} onDone={() => setRoute({ r: 'test', n: route.n })} />;
-    case 'test': return <Test key={route.n} n={route.n} onExit={home} onStudy={() => setRoute({ r: 'lesson', n: route.n })} onNextDay={(n) => setRoute({ r: 'lesson', n })} />;
+    case 'test': return <Test key={route.n + (route.skip ? 's' : '')} n={route.n} skip={route.skip} onExit={home} onStudy={() => setRoute({ r: 'lesson', n: route.n })} onNextDay={(n) => setRoute({ r: 'lesson', n })} />;
     case 'practice': return <Practice onExit={home} />;
     case 'situations': return <Situations onBack={home} go={setRoute} />;
     case 'episode': return <EpisodePlayer key={route.no} no={route.no} onExit={() => setRoute({ r: 'situations' })} />;

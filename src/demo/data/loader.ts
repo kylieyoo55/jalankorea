@@ -29,6 +29,14 @@ export function useWeekDays(track: Track, week: Week | null): Day[] | null {
   return days;
 }
 
+/** Semua hari yang ada materinya dari Hari from sampai Hari to (memuat minggu-minggu yang perlu saja). */
+export async function loadRange(track: Track, from: number, to: number): Promise<Day[]> {
+  const ws = weeksFor(track).filter((w) => w.load && w.to >= from && w.from <= to);
+  const lists = await Promise.all(ws.map((w) => loadWeek(track, w)));
+  const seen = new Set<number>();
+  return lists.flat().filter((d) => d.n >= from && d.n <= to && !seen.has(d.n) && seen.add(d.n)).sort((a, b) => a.n - b.n);
+}
+
 /** Semua yang dibutuhkan untuk pelajaran/ujian satu hari: harinya, dan hari-hari minggu ini + minggu lalu. */
 export interface DayCtx { day: Day; pool: Day[]; week: Week; chapterTest: boolean }
 export async function loadDayCtx(track: Track, n: number): Promise<DayCtx | null> {

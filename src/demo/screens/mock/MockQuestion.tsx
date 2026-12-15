@@ -1,5 +1,4 @@
 // Satu soal Tryout: bacaan atau audio (maks. 2 kali putar), lalu 4 pilihan bernomor.
-import { useEffect } from 'react';
 import type { MockQ } from '../../data/mock';
 import { say, useText } from '../shared';
 
@@ -8,7 +7,6 @@ export const MAX_PLAYS = 2;
 
 export default function MockQuestion({ q, no, picked, onPick, plays, onPlay, reveal }: { q: MockQ; no: number; picked?: number; onPick: (i: number) => void; plays: number; onPlay: () => void; reveal?: boolean }) {
   const { T, t } = useText();
-  useEffect(() => { if (q.audio && plays === 0 && !reveal) { onPlay(); say(q.audio); } }, [q.id]); // eslint-disable-line react-hooks/exhaustive-deps
   const st = (i: number) => {
     if (reveal && picked !== undefined) return i === q.answer ? 'border-mint bg-mint-soft text-mint-dark' : i === picked ? 'border-peach-dark bg-peach-soft text-peach-dark' : 'border-line bg-white opacity-60';
     return i === picked ? 'border-mint bg-mint-soft' : 'border-line bg-white';

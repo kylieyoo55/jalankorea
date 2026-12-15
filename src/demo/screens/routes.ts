@@ -2,7 +2,7 @@
 export type Route =
   | { r: 'tabs' }
   | { r: 'lesson'; n: number }
-  | { r: 'test'; n: number }
+  | { r: 'test'; n: number; skip?: boolean }
   | { r: 'practice' }
   | { r: 'situations' }
   | { r: 'episode'; no: number }

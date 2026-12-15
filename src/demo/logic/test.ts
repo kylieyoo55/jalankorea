@@ -1,7 +1,8 @@
 // Menyusun ujian harian 20 soal.
 // - Hari biasa: 10 soal dari hari ini + 10 dari hari-hari sebelumnya (minggu ini & minggu lalu).
 // - Hari pertama tanpa materi sebelumnya: 20 soal dari hari ini.
-// - Hari terakhir minggu (ujian bab): soal dari seluruh minggu + minggu lalu, minimal 4 soal mendengar.
+// - Hari terakhir minggu (ujian bab) dan tes lompat: 20 soal acak dari SEMUA hari yang sudah dipelajari
+//   (buildMixTest), minimal 4 soal mendengar.
 // - Bila ada episode Situasi Nyata 300 yang selesai, 2 soal roleplay ikut masuk.
 import { L, type Card, type Choice, type Day } from '../data/types';
 import { TEST_N } from '../state/store';
@@ -52,6 +53,18 @@ function picker(rnd: () => number) {
     return out;
   };
   return pick;
+}
+
+/** 20 soal acak dari semua hari di pool (minimal 4 soal mendengar). */
+export function buildMixTest(pool: Day[], extra: TestQ[] = [], rnd: () => number = Math.random): TestQ[] {
+  const cards = cardsOf(pool);
+  const all = pool.flatMap((d) => questionsOfDay(d, cards, rnd));
+  const pick = picker(rnd);
+  let qs: TestQ[] = [...pick(extra, Math.min(2, extra.length))];
+  qs = [...qs, ...pick(all.filter((q) => q.skill === 'listen'), 4)];
+  qs = [...qs, ...pick(all, TEST_N - qs.length)];
+  if (qs.length < TEST_N) qs = [...qs, ...pick(all, TEST_N - qs.length, false)];
+  return shuffle(qs, rnd).slice(0, TEST_N);
 }
 
 export function buildTest(day: Day, pool: Day[], chapterTest: boolean, extra: TestQ[] = [], rnd: () => number = Math.random): TestQ[] {
