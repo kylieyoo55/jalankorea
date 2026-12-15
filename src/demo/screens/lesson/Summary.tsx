@@ -19,6 +19,12 @@ export default function Summary({ day, xp, min, words, chapterTest, onTest, onHo
         <div className="mt-4 w-full divide-y divide-line rounded-2xl bg-white shadow-card">
           {rows.map(([k, v]) => <div key={k} className="flex justify-between px-5 py-3.5"><span className="text-ink-soft">{k}</span><b>{v}</b></div>)}
         </div>
+        {s.streak >= 2 && (
+          <div className="mt-3 flex w-full items-center gap-3 rounded-2xl bg-peach-soft px-4 py-2 text-left">
+            <img src="/art/pose/running-tiger.webp" alt="" draggable={false} className="anim-float h-16 select-none object-contain" />
+            <p className="font-bold text-peach-dark">{T(`${s.streak} hari beruntun! Terus lari!`, `${s.streak}-day streak! Keep running!`)}</p>
+          </div>
+        )}
         <p className="mt-4 rounded-2xl bg-lav-soft px-4 py-3 text-sm">🔒 {T(`Lulus ujian (min. ${PASS}/${TEST_N}) untuk membuka Hari ${day.n + 1}.`, `Pass the test (${PASS}/${TEST_N} or more) to unlock Day ${day.n + 1}.`)}</p>
       </div>
     </Screen>

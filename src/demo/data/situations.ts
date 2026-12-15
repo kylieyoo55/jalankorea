@@ -3,18 +3,18 @@
 // Episode tanpa `lines` tampil "Segera". Tambah episode: isi objek di EPISODES di bawah.
 import { L, type Char, type Choice, type Speaker } from './types';
 
-export interface Category { n: number; name: L; from: number; to: number; chars: Char[]; art: string }
+export interface Category { n: number; name: L; from: number; to: number; chars: Char[]; /** nama file di public/art/cat */ art: string }
 export const CATEGORIES: Category[] = [
-  { n: 1, name: L('Cinta, PDKT & putus', 'Love, crushes & breakups'), from: 1, to: 30, chars: ['otter', 'shiba'], art: '💕' },
-  { n: 2, name: L('Slang & kata gaul terbaru', 'Real slang & new words'), from: 31, to: 60, chars: ['magpie', 'rabbit'], art: '🔥' },
-  { n: 3, name: L('Pasar tradisional & ajumma', 'Traditional market vibes'), from: 61, to: 90, chars: ['shiba', 'tiger'], art: '🛒' },
-  { n: 4, name: L('Omelan sayang ala ibu Korea', 'K-mom nagging'), from: 91, to: 120, chars: ['tiger', 'bear'], art: '👩' },
-  { n: 5, name: L('Gaya sok hebat ayah Korea', 'K-dad bragging'), from: 121, to: 150, chars: ['bear', 'tiger'], art: '👨' },
-  { n: 6, name: L('Bertengkar & baikan dengan teman', 'Fights & making up'), from: 151, to: 180, chars: ['tiger', 'magpie'], art: '🤜' },
-  { n: 7, name: L('Jalan, taksi & transportasi', 'Directions, taxis & transit'), from: 181, to: 210, chars: ['rabbit', 'otter'], art: '🚕' },
-  { n: 8, name: L('Rumah sakit, apotek & darurat', 'Hospital, pharmacy & emergencies'), from: 211, to: 240, chars: ['otter', 'rabbit'], art: '🏥' },
-  { n: 9, name: L('Ngobrol soal hewan peliharaan', 'Pet owner talk'), from: 241, to: 270, chars: ['shiba', 'rabbit'], art: '🐶' },
-  { n: 10, name: L('Kantor, hoesik & membaca suasana', 'Office life, dinners & nunchi'), from: 271, to: 300, chars: ['bear', 'tiger'], art: '🍻' },
+  { n: 1, name: L('Cinta, PDKT & putus', 'Love, crushes & breakups'), from: 1, to: 30, chars: ['otter', 'shiba'], art: 'cat-love' },
+  { n: 2, name: L('Slang & kata gaul terbaru', 'Real slang & new words'), from: 31, to: 60, chars: ['magpie', 'rabbit'], art: 'cat-slang' },
+  { n: 3, name: L('Pasar tradisional & ajumma', 'Traditional market vibes'), from: 61, to: 90, chars: ['shiba', 'tiger'], art: 'cat-market' },
+  { n: 4, name: L('Omelan sayang ala ibu Korea', 'K-mom nagging'), from: 91, to: 120, chars: ['tiger', 'bear'], art: 'cat-mom-nagging' },
+  { n: 5, name: L('Gaya sok hebat ayah Korea', 'K-dad bragging'), from: 121, to: 150, chars: ['bear', 'tiger'], art: 'cat-dad-brag' },
+  { n: 6, name: L('Bertengkar & baikan dengan teman', 'Fights & making up'), from: 151, to: 180, chars: ['tiger', 'magpie'], art: 'cat-friends' },
+  { n: 7, name: L('Jalan, taksi & transportasi', 'Directions, taxis & transit'), from: 181, to: 210, chars: ['rabbit', 'otter'], art: 'cat-transport' },
+  { n: 8, name: L('Rumah sakit, apotek & darurat', 'Hospital, pharmacy & emergencies'), from: 211, to: 240, chars: ['otter', 'rabbit'], art: 'cat-medical' },
+  { n: 9, name: L('Ngobrol soal hewan peliharaan', 'Pet owner talk'), from: 241, to: 270, chars: ['shiba', 'rabbit'], art: 'cat-pets' },
+  { n: 10, name: L('Kantor, hoesik & membaca suasana', 'Office life, dinners & nunchi'), from: 271, to: 300, chars: ['bear', 'tiger'], art: 'cat-work-dinner' },
 ];
 
 /** Bagian 300 terbuka menurut hari belajar. */

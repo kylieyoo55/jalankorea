@@ -1,7 +1,7 @@
 // Tab Tinjauan: bank kata, buku kesalahan, kata favorit, dan latihan ulang.
 import { useState } from 'react';
 import { act } from '../../state/store';
-import { Art, B, Empty, I, Segments, Stat } from '../../ui';
+import { Art, B, Emo, Empty, I, Segments, Stat } from '../../ui';
 import type { Go } from '../routes';
 import { say, useText } from '../shared';
 
@@ -33,7 +33,7 @@ export default function Review({ go }: { go: Go }) {
         )) : <Empty text={T('Belum ada kesalahan. Bagus!', 'No mistakes yet. Nice!')} />)
           : list.length ? list.map(([ko, w]) => (
             <div key={ko} className="flex items-center gap-3 rounded-2xl bg-white p-3 shadow-card">
-              <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-cream text-2xl">{w.art}</span>
+              <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-cream"><Emo art={w.art} ko={ko} size={26} /></span>
               <div className="min-w-0 flex-1"><p className="kr truncate text-lg font-bold">{ko}</p><p className="truncate text-sm text-ink-soft">{t(w.m)}</p></div>
               <button onClick={() => say(ko)} aria-label={T('Dengar', 'Listen')} className="flex h-11 w-11 items-center justify-center rounded-full bg-mint-soft text-mint-dark"><I.volume cls="h-5 w-5" /></button>
               <button onClick={() => act.fav(ko)} aria-label="♥" className={`flex h-11 w-11 items-center justify-center rounded-full ${s.fav[ko] ? 'text-peach-dark' : 'text-ink-mute'}`}><I.heart fill={!!s.fav[ko]} cls="h-6 w-6" /></button>

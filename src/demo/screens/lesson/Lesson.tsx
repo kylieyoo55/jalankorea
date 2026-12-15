@@ -86,7 +86,7 @@ function LessonRun({ ctx, onExit, onDone }: Props & { ctx: DayCtx }) {
     <Screen top={top}>
       <div key={i} className="rise flex flex-1 flex-col">{body}</div>
       {fb && (
-        <Feedback ok={fb.ok} c={day.chars[0]} title={fb.ok && combo >= 3 ? T('Hebat!', 'Awesome!') : undefined} onNext={next}>
+        <Feedback ok={fb.ok} c={day.chars[0]} listen={it.kind === 'choice' && (!!it.audio || 'radio' in it)} title={fb.ok && combo >= 3 ? T('Hebat!', 'Awesome!') : undefined} onNext={next}>
           {fb.ok ? <p className="font-semibold text-mint-dark">+{combo >= 3 ? 15 : 10} XP {combo >= 3 && <span className="ml-1 text-peach-dark">🔥 {combo} Combo!</span>}</p>
             : fb.answer && <p className="mt-1 text-[15px]">{T('Jawaban: ', 'Answer: ')}<b className="kr">{fb.answer}</b></p>}
         </Feedback>

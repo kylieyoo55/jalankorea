@@ -2,21 +2,22 @@
 import type { Day } from '../../data/types';
 import type { Item } from '../../logic/lesson';
 import { isQuiz } from '../../logic/lesson';
-import { Art, B, Ch } from '../../ui';
+import { Art, B, Ch, poseSrc, sceneAct, sceneFor, sceneSrc } from '../../ui';
 import { useText } from '../shared';
 
 export default function Intro({ day, items, resumed, onStart }: { day: Day; items: Item[]; resumed: boolean; onStart: () => void }) {
   const { s, T, t } = useText();
   const hasRadio = items.some((x) => x.kind === 'radioPlay');
+  const scene = sceneFor(day); const a = sceneAct(scene);
   return (
     <>
       <div className="flex flex-1 flex-col pt-2 text-center">
         <p className="text-sm font-bold uppercase tracking-wide text-mint-dark">{T('Hari', 'Day')} {day.n}</p>
         <h1 className="mt-1 text-[24px] font-bold leading-tight">{t(day.title)}</h1>
         <p className="kr text-ink-mute">{day.ko}</p>
-        <div className="relative mt-5 flex h-56 items-end justify-center overflow-hidden rounded-[28px] bg-gradient-to-b from-[#DDF0F4] to-[#F3EEE5]">
-          <Art n={day.cover ?? 'read'} cls="absolute left-4 top-4 h-20 w-20" />
-          <div className="flex items-end -space-x-6">{day.chars.slice(0, 3).map((c) => <Ch key={c} c={c} cls="anim-float h-40" />)}</div>
+        <div className="relative mt-5 flex h-56 items-end justify-center overflow-hidden rounded-[28px] bg-gradient-to-b from-[#DDF0F4] to-[#F3EEE5] bg-cover bg-center" style={scene ? { backgroundImage: `url(${sceneSrc(scene)})` } : undefined}>
+          {!scene && <Art n={day.cover ?? 'read'} cls="absolute left-4 top-4 h-20 w-20" />}
+          <div className="flex items-end -space-x-6">{day.chars.slice(0, 3).map((c) => { const p = a && poseSrc(a, c); return p ? <img key={c} src={p} alt="" draggable={false} className="anim-float h-40 select-none object-contain" /> : <Ch key={c} c={c} cls="anim-float h-40" />; })}</div>
         </div>
         <div className="mt-4 rounded-2xl bg-white p-4 text-left shadow-card">
           <p className="text-[15px]">💬 {t(day.intro)}</p>

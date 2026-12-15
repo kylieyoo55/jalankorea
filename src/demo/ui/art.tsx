@@ -13,6 +13,6 @@ export const Ch = ({ c, cls = '', alt = '', pose }: { c: Char | string; cls?: st
 export const Art = ({ n, cls = '', alt = '' }: { n: string; cls?: string; alt?: string }) =>
   <img src={`/art/${n}.webp`} alt={alt} draggable={false} className={`select-none object-contain ${cls}`} />;
 
-/** Gambar pembicara: karakter, atau emoji untuk tokoh pendukung. */
+/** Gambar pembicara: karakter, atau tokoh pendukung (gambar 3D). */
 export const SpeakerPic = ({ who, cls = '' }: { who: Speaker; cls?: string }) =>
-  isNpc(who) ? <span className={`flex items-center justify-center rounded-full bg-white/15 text-5xl ${cls}`}>{NPC[who].art}</span> : <Ch c={who} cls={cls} />;
+  isNpc(who) ? <img src={`/art/npc/${NPC[who].pic}.webp`} alt="" draggable={false} className={`select-none object-contain ${cls}`} /> : <Ch c={who} cls={cls} />;

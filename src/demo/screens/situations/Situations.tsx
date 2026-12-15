@@ -24,7 +24,7 @@ export default function Situations({ onBack, go }: { onBack: () => void; go: Go 
         return (
           <section key={c.n} className="overflow-hidden rounded-[24px] bg-white shadow-card">
             <button onClick={() => setOpen(isOpen ? null : c.n)} aria-expanded={isOpen} className="flex w-full items-center gap-3 p-4 text-left">
-              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-cream text-2xl">{c.art}</span>
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-cream"><img src={`/art/cat/${c.art}.webp`} alt="" className="h-11 w-11 object-contain" /></span>
               <span className="min-w-0 flex-1"><b className="block leading-tight">{t(c.name)}</b><span className="text-xs text-ink-soft">#{c.from}–{c.to} · {done}/{written.length} {T('selesai', 'done')}</span></span>
               <span className="flex -space-x-3">{c.chars.map((ch) => <Ch key={ch} c={ch} cls="h-10" />)}</span>
               <I.chev cls={`h-5 w-5 shrink-0 text-ink-mute transition ${isOpen ? 'rotate-90' : ''}`} />

@@ -5,3 +5,4 @@ export * from './PhoneFrame';
 export * from './layout';
 export * from './controls';
 export * from './cards';
+export * from './pics';

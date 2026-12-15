@@ -81,7 +81,7 @@ function TestRun({ ctx, n, onExit, onStudy, onNextDay }: Props & { ctx: DayCtx }
       </>}>
         <div key={i} className="rise flex flex-1 flex-col"><ChoiceView q={q} onAnswer={(ok, pk) => { if (fb || picks.length > i) return; setPicks([...picks, pk]); if (ok) sfx.ok(); else sfx.bad(); setFb({ ok, answer: optText(q.options[q.answer], lang) }); }} /></div>
         {fb && (
-          <Feedback ok={fb.ok} c={c} title={fb.ok ? undefined : T('Salah', 'Wrong')} onNext={next} next={wrongIdx.length >= MAX_WRONG ? T('Lihat hasil', 'See result') : undefined}>
+          <Feedback ok={fb.ok} c={c} listen={!!qs[i].audio || qs[i].skill === 'listen'} title={fb.ok ? undefined : T('Salah', 'Wrong')} onNext={next} next={wrongIdx.length >= MAX_WRONG ? T('Lihat hasil', 'See result') : undefined}>
             {!fb.ok && <p className="mt-1 text-[15px]">{T('Jawaban: ', 'Answer: ')}<b className="kr">{fb.answer}</b></p>}
             {!fb.ok && <p className="mt-0.5 text-sm font-semibold text-[#B98900]">⭐ {wrongIdx.length}/{MAX_WRONG} {wrongIdx.length >= MAX_WRONG ? T('· ujian berhenti', '· test stops') : ''}</p>}
           </Feedback>

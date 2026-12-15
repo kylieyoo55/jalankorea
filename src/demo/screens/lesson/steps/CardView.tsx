@@ -2,7 +2,7 @@
 import { useEffect } from 'react';
 import type { Card } from '../../../data/types';
 import { act } from '../../../state/store';
-import { AudioBtn, B, Ch, I } from '../../../ui';
+import { AudioBtn, B, Ch, Emo, I } from '../../../ui';
 import { say, useText } from '../../shared';
 
 export default function CardView({ c, onNext }: { c: Card; onNext: () => void }) {
@@ -15,7 +15,7 @@ export default function CardView({ c, onNext }: { c: Card; onNext: () => void })
         <h1 className={`kr font-bold leading-tight ${c.ko.length > 8 ? 'text-[32px]' : 'text-[46px]'}`}>{c.ko}</h1>
         <p className="mt-1 text-lg font-medium text-ink-soft">({t(c.m)}){c.rom && <span className="ml-2 text-sm text-ink-mute">[{c.rom}]</span>}</p>
         <div className="relative mt-6 flex h-44 w-full items-center justify-center rounded-[28px] bg-white shadow-card">
-          <span className="text-[88px] leading-none" aria-hidden="true">{c.art}</span>
+          <Emo art={c.art} ko={c.ko} size={88} />
           {c.char && <Ch c={c.char} cls="anim-float absolute -bottom-3 right-2 h-24" />}
           {!c.gram && <button onClick={() => act.fav(c.ko)} aria-label="Favorit" aria-pressed={!!s.fav[c.ko]} className="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full text-peach-dark"><I.heart fill={!!s.fav[c.ko]} /></button>}
         </div>

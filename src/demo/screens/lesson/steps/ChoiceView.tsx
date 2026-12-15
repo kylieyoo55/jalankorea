@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import type { Choice, Radio } from '../../../data/types';
 import { optText } from '../../../state/text';
-import { AudioBtn, I } from '../../../ui';
+import { AudioBtn, Emo, I } from '../../../ui';
 import { say, useText } from '../../shared';
 import { playLines } from '../radioPlayer';
 
@@ -23,17 +23,17 @@ export default function ChoiceView({ q, onAnswer, exam, radio }: { q: Choice; on
       {radio && <p className="mb-2 flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-peach-dark"><span className="rounded bg-peach-dark px-1.5 py-0.5 text-white">ON AIR</span> Radio TOPIK</p>}
       <h1 className="text-center text-[20px] font-bold leading-snug">{t(q.prompt)}</h1>
       {q.ko && <p className={`kr mt-3 text-center font-bold ${q.ko.length > 10 ? 'text-[24px]' : 'text-[40px]'}`}>{q.ko}</p>}
-      {q.art && <p className="mt-3 text-center text-[64px] leading-none" aria-hidden="true">{q.art}</p>}
+      {q.art && <p className="mt-3 flex justify-center"><Emo art={q.art} ko={q.ko} size={64} /></p>}
       {q.audio && <div className="mt-5"><AudioBtn big onClick={() => say(q.audio!)} label={T('Putar suara', 'Play audio')} /></div>}
       {radio && !q.audio && <button onClick={() => playLines(radio.lines)} className="mx-auto mt-3 flex min-h-[40px] items-center gap-2 rounded-full bg-ink px-4 text-sm font-semibold text-white"><I.volume cls="h-4 w-4" />{T('Dengar lagi', 'Listen again')}</button>}
       <div className={`mt-6 ${hasArt ? 'grid grid-cols-2 gap-3' : 'space-y-3'}`}>
         {q.options.map((o, i) => hasArt ? (
           <button key={i} onClick={() => choose(i)} className={`flex aspect-square flex-col items-center justify-center gap-2 rounded-3xl border-2 ${st(i)}`}>
-            <span className="text-[56px] leading-none">{o.art}</span><span className="text-sm font-semibold">{optText(o, lang)}</span>
+            <Emo art={o.art} ko={typeof o.t === 'string' ? o.t : undefined} size={56} /><span className="text-sm font-semibold">{optText(o, lang)}</span>
           </button>
         ) : (
           <button key={i} onClick={() => choose(i)} className={`flex min-h-[60px] w-full items-center gap-3 rounded-2xl border-2 px-4 py-3 text-left text-[17px] font-semibold ${st(i)} ${typeof o.t === 'string' ? 'kr' : ''}`}>
-            {o.art && <span className="text-2xl">{o.art}</span>}<span className="flex-1">{optText(o, lang)}</span>
+            {o.art && <Emo art={o.art} ko={typeof o.t === 'string' ? o.t : undefined} size={26} />}<span className="flex-1">{optText(o, lang)}</span>
             {!exam && picked !== null && i === q.answer && <I.check cls="h-5 w-5" />}
           </button>
         ))}
