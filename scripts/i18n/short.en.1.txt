@@ -1,0 +1,300 @@
+this
+hello (polite greeting)
+nice to meet you
+not, no (it isn't)
+goodbye (said by the one leaving)
+grandmother
+no
+student, university student
+to be thankful
+sorry, regretful
+letter, writing
+excuse me
+yes
+father
+to meet
+nice to meet you
+family
+welcome
+it's okay, fine
+teacher
+okay, I understand
+Japan
+Korea
+you're welcome, no problem
+to get married
+to be doing well, to live well
+please say it again
+friend
+I don't know
+I (polite)
+please help me
+Korean (language)
+good luck at work, keep it up
+vowel
+we, us
+what
+pronunciation
+to write
+country
+to hear, to listen
+the Korean alphabet (Hangul)
+person
+to study
+name
+China
+I (casual)
+consonant
+husband
+you (casual)
+older sister (said by a male)
+that (near the listener)
+age
+when
+to be (is/am/are)
+hometown
+which one
+parents
+son
+foreigner
+what kind of
+I'm very sorry
+nationality
+nice to meet you (first time)
+older sister (said by a female)
+where
+here
+Vietnam
+younger sibling
+grandfather
+man, male
+please take care of me
+word, vocabulary
+Indonesia
+English (language)
+Thailand
+how
+to live, to stay
+Chinese (Mandarin)
+the Philippines
+who
+why
+how many (number)
+how much (price)
+mother
+this person (honorific)
+tomorrow
+season
+Thursday
+two
+four
+seven (Sino-Korean number)
+six
+thirty
+ten (Sino-Korean number)
+half
+morning; breakfast
+seven
+nine
+time(s); number
+twenty
+zero
+hour, time
+forty
+expensive
+Saturday
+one (Sino-Korean number)
+unit (machines, vehicles)
+three (Sino-Korean number)
+animal (counter for animals)
+what date, how many days
+five (Sino-Korean number)
+years old (age)
+usually
+evening
+nine (Sino-Korean number)
+night
+person (counter)
+summer
+autumn
+fifty
+one thousand
+o'clock
+eight
+afternoon (after noon)
+Tuesday
+volume (counter for books)
+year
+one
+month
+Friday
+day
+Monday
+Sunday
+six (Sino-Korean number)
+often
+Wednesday
+two (Sino-Korean number)
+cool, refreshing
+winter
+already (earlier than expected)
+late
+rain
+price
+three
+wind
+hot (weather)
+warm
+yesterday
+cheap
+this year
+won (Korean currency)
+clear, sunny
+money
+today
+now
+bottle
+weekend
+sheet (counter)
+early, early in the morning
+sometimes
+every day
+minute
+cold (weather)
+still, not yet
+rice (cooked), meal
+snack
+bulgogi
+clothes
+meat
+skirt
+egg
+to order
+gimbap
+soup
+watermelon
+tteokbokki
+salty
+discount
+bread
+to eat
+full (not hungry)
+to drink
+beef
+pork
+yellow
+banana
+fish
+apple
+to buy
+tofu
+fruit
+to sell
+to pack, to wrap (to go)
+bowl
+grapes
+kimchi
+onion
+pants, trousers
+cucumber
+tangerine
+garlic
+bibimbap
+tomato
+chili pepper
+salt
+juice
+soy sauce
+milk
+Korean stew
+tea
+black
+ice cream
+hungry
+shop, store
+beer
+spoon
+restaurant
+sweet
+to haggle
+strawberry
+not tasty
+market
+bland
+receipt
+side dishes
+please give me
+enjoy your meal
+to pay
+instant noodles
+chopsticks
+card
+supermarket
+to wear (clothes)
+to wear (shoes)
+plastic bag
+delicious
+hat, cap
+napa cabbage
+noodles (in soup)
+red
+room
+blanket
+kitchen
+to move house
+towel
+wardrobe
+to hang (laundry) to dry
+telephone
+toilet, restroom
+dormitory
+lamp, light
+door
+comfortable
+water bill
+bed
+tap water
+microwave
+to wash the dishes
+chair
+laundry
+refrigerator
+desk
+to close
+electric fan
+to turn on
+maintenance fee
+monthly rent
+mirror
+trash can
+curtain
+wifi
+neighbor
+frying pan
+internet
+washing machine
+soap
+to take a shower
+pot
+toothpaste
+electricity bill
+noisy
+shampoo
+toilet paper
+electricity
+pillow
+to make a phone call
+narrow, small (space)
+trash, garbage
+glass, cup
+to clean
+spacious, wide
+sofa
+window
+living room
+broom
+detergent
+to cook
+to throw away
+gas
+charger

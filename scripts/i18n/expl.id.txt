@@ -1,0 +1,1020 @@
+"안녕하세요" = halo, selamat (sapaan sopan). Contoh: 안녕하세요? 저는 학생이에요. (Halo! Saya pelajar.)
+"안녕히 계세요" = selamat tinggal (yang pergi). Contoh: 안녕히 계세요. 내일 또 올게요. (Selamat tinggal. Besok saya datang lagi.)
+"고맙다" = berterima kasih. Contoh: 도와줘서 고마워요. (Terima kasih sudah membantu.)
+"미안하다" = maaf, menyesal. Contoh: 늦어서 미안해요. (Maaf saya terlambat.)
+"실례합니다" = permisi. Contoh: 실례합니다. 말씀 좀 물어봐도 돼요? (Permisi. Boleh saya bertanya?)
+"만나서 반갑습니다" = senang bertemu Anda. Contoh: 만나서 반갑습니다. 잘 부탁합니다. (Senang bertemu Anda. Mohon bantuannya.)
+"네" = ya. Contoh: 네, 맞아요. (Ya, benar.)
+"어서 오세요" = selamat datang. Contoh: 어서 오세요. 여기 앉으세요. (Selamat datang. Silakan duduk di sini.)
+"알겠습니다" = baik, saya mengerti. Contoh: 네, 알겠습니다. (Ya, baik, saya mengerti.)
+"천만에요" = sama-sama, tidak masalah. Contoh: 천만에요. 별거 아니에요. (Sama-sama. Bukan apa-apa.)
+"잘 지내다" = baik-baik saja, hidup baik. Contoh: 요즘 잘 지내요? (Apa kabar akhir-akhir ini?)
+"다시 말해 주세요" = tolong ulangi. Contoh: 다시 말해 주세요. (Tolong ulangi sekali lagi.)
+"도와주세요" = tolong bantu saya. Contoh: 이것 좀 도와주세요. (Tolong bantu saya dengan ini.)
+"한국어" = bahasa Korea. Contoh: 한국어를 공부해요. (Saya belajar bahasa Korea.)
+"모음" = vokal. Contoh: 모음과 자음을 배워요. (Saya belajar vokal dan konsonan.)
+"발음" = pelafalan. Contoh: 발음이 어려워요. (Pelafalannya sulit.)
+"쓰다" = menulis. Contoh: 제 이름을 써요. (Saya menulis nama saya.)
+"듣다" = mendengar. Contoh: 잘 들어요. (Saya mendengarkan dengan baik.)
+"배우다" = belajar. Contoh: 한국어를 배워요. (Saya belajar bahasa Korea.)
+"이름" = nama. Contoh: 이름이 뭐예요? (Siapa namamu?)
+"나" = aku. Contoh: 나는 학생이에요. (Aku seorang pelajar.)
+"너" = kamu (akrab). Contoh: 너는 어디에 살아요? (Kamu tinggal di mana?)
+"그것" = itu (dekat lawan bicara). Contoh: 그것은 제 가방이에요. (Itu tas saya.)
+"나이" = umur. Contoh: 나이가 어떻게 되세요? (Berapa umur Anda?)
+"학생" = pelajar, mahasiswa. Contoh: 저는 한국어 학생이에요. (Saya pelajar bahasa Korea.)
+"사람" = orang. Contoh: 저는 인도네시아 사람이에요. (Saya orang Indonesia.)
+"이다" = adalah. Contoh: 저는 학생이에요. (Saya adalah pelajar.)
+"고향" = kampung halaman. Contoh: 제 고향은 자카르타예요. (Kampung halaman saya Jakarta.)
+"만나다" = bertemu. Contoh: 친구를 만나요. (Saya bertemu teman.)
+"아버지" = ayah. Contoh: 아버지는 회사원이에요. (Ayah saya karyawan.)
+"부모님" = orang tua. Contoh: 부모님을 사랑해요. (Saya menyayangi orang tua saya.)
+"누나" = kakak perempuan (dari laki-laki). Contoh: 누나가 한 명 있어요. (Saya punya satu kakak perempuan.)
+"언니" = kakak perempuan (dari perempuan). Contoh: 언니는 학생이에요. (Kakak perempuan saya pelajar.)
+"남편" = suami. Contoh: 남편은 한국에 있어요. (Suami saya ada di Korea.)
+"아들" = anak laki-laki. Contoh: 아들이 한 명 있어요. (Saya punya satu anak laki-laki.)
+"할아버지" = kakek. Contoh: 할아버지는 건강하세요. (Kakek saya sehat.)
+"남자" = laki-laki. Contoh: 저 남자는 제 친구예요. (Laki-laki itu teman saya.)
+"친구" = teman. Contoh: 한국 친구가 있어요. (Saya punya teman Korea.)
+"결혼하다" = menikah. Contoh: 저는 결혼했어요. (Saya sudah menikah.)
+"인도네시아" = Indonesia. Contoh: 인도네시아에서 왔어요. (Saya datang dari Indonesia.)
+"베트남" = Vietnam. Contoh: 베트남 친구가 있어요. (Saya punya teman Vietnam.)
+"태국" = Thailand. Contoh: 태국은 더워요. (Thailand itu panas.)
+"일본" = Jepang. Contoh: 일본에 가고 싶어요. (Saya ingin pergi ke Jepang.)
+"영어" = bahasa Inggris. Contoh: 영어를 조금 해요. (Saya bisa sedikit bahasa Inggris.)
+"중국어" = bahasa Mandarin. Contoh: 중국어는 어려워요. (Bahasa Mandarin itu sulit.)
+"누구" = siapa. Contoh: 이 사람은 누구예요? (Siapa orang ini?)
+"어디" = di mana. Contoh: 화장실이 어디예요? (Toilet di mana?)
+"왜" = mengapa. Contoh: 왜 안 와요? (Mengapa tidak datang?)
+"얼마" = berapa (harga). Contoh: 이거 얼마예요? (Berapa harga ini?)
+"몇" = berapa (jumlah). Contoh: 가족이 몇 명이에요? (Keluarga Anda berapa orang?)
+"어떤" = seperti apa. Contoh: 어떤 사람이에요? (Orangnya seperti apa?)
+"이분" = orang ini (hormat). Contoh: 이분은 우리 선생님이에요. (Beliau ini guru kami.)
+"둘" = dua. Contoh: 친구가 둘 있어요. (Saya punya dua teman.)
+"넷" = empat. Contoh: 의자가 넷 있어요. (Ada empat kursi.)
+"여섯" = enam. Contoh: 여섯 명이 와요. (Enam orang datang.)
+"일곱" = tujuh. Contoh: 일곱 시에 일어나요. (Saya bangun jam tujuh.)
+"아홉" = sembilan. Contoh: 아홉 시에 자요. (Saya tidur jam sembilan.)
+"스물" = dua puluh. Contoh: 저는 스물 살이에요. (Saya berumur dua puluh tahun.)
+"마흔" = empat puluh. Contoh: 아버지는 마흔 살이에요. (Ayah berumur empat puluh tahun.)
+"일" = satu (angka Sino-Korea). Contoh: 일 번 버스를 타요. (Naik bus nomor satu.)
+"삼" = tiga (angka Sino-Korea). Contoh: 삼 층이에요. (Ini lantai tiga.)
+"오" = lima (angka Sino-Korea). Contoh: 오 분 기다려요. (Saya menunggu lima menit.)
+"칠" = tujuh (angka Sino-Korea). Contoh: 칠 일이에요. (Itu tanggal tujuh.)
+"구" = sembilan (angka Sino-Korea). Contoh: 구 월이에요. (Ini bulan September.)
+"영" = nol. Contoh: 영 번이에요. (Ini nomor nol.)
+"천" = seribu. Contoh: 천 원이에요. (Harganya seribu won.)
+"시" = jam, pukul. Contoh: 지금 세 시예요. (Sekarang jam tiga.)
+"반" = setengah. Contoh: 두 시 반이에요. (Sekarang jam dua setengah.)
+"오후" = siang/sore (setelah tengah hari). Contoh: 오후 두 시에 만나요. (Kita bertemu jam dua siang.)
+"시간" = jam, waktu. Contoh: 한 시간 걸려요. (Butuh satu jam.)
+"년" = tahun. Contoh: 이천이십육 년이에요. (Ini tahun 2026.)
+"달" = bulan. Contoh: 한 달에 한 번 가요. (Saya pergi sebulan sekali.)
+"날" = hari. Contoh: 좋은 날이에요. (Hari yang bagus.)
+"며칠" = tanggal berapa, berapa hari. Contoh: 오늘은 며칠이에요? (Hari ini tanggal berapa?)
+"월요일" = hari Senin. Contoh: 월요일에 일해요. (Saya bekerja pada hari Senin.)
+"수요일" = hari Rabu. Contoh: 수요일에 시장에 가요. (Saya ke pasar hari Rabu.)
+"금요일" = hari Jumat. Contoh: 금요일은 바빠요. (Hari Jumat saya sibuk.)
+"일요일" = hari Minggu. Contoh: 일요일에 교회에 가요. (Saya ke gereja hari Minggu.)
+"여름" = musim panas. Contoh: 여름은 더워요. (Musim panas itu panas.)
+"겨울" = musim dingin. Contoh: 겨울은 추워요. (Musim dingin itu dingin.)
+"계절" = musim. Contoh: 한국은 계절이 네 개예요. (Korea punya empat musim.)
+"비" = hujan. Contoh: 비가 와요. (Hujan turun.)
+"바람" = angin. Contoh: 바람이 많이 불어요. (Anginnya kencang sekali.)
+"덥다" = panas (cuaca). Contoh: 오늘은 아주 더워요. (Hari ini panas sekali.)
+"따뜻하다" = hangat. Contoh: 봄에는 따뜻해요. (Di musim semi hangat.)
+"맑다" = cerah. Contoh: 오늘은 하늘이 맑아요. (Hari ini langit cerah.)
+"돈" = uang. Contoh: 돈이 없어요. (Saya tidak punya uang.)
+"원" = won (mata uang Korea). Contoh: 오천 원이에요. (Harganya lima ribu won.)
+"싸다" = murah. Contoh: 시장은 싸요. (Pasar itu murah.)
+"명" = orang (penghitung). Contoh: 학생이 다섯 명 있어요. (Ada lima siswa.)
+"병" = botol. Contoh: 물 한 병 주세요. (Tolong satu botol air.)
+"번" = kali; nomor. Contoh: 일주일에 두 번 가요. (Saya pergi dua kali seminggu.)
+"장" = lembar (penghitung). Contoh: 표 두 장 주세요. (Tolong dua lembar tiket.)
+"살" = tahun (umur). Contoh: 저는 서른 살이에요. (Saya berumur tiga puluh tahun.)
+"자주" = sering. Contoh: 자주 친구를 만나요. (Saya sering bertemu teman.)
+"가끔" = kadang-kadang. Contoh: 가끔 영화를 봐요. (Kadang-kadang saya nonton film.)
+"아침" = pagi; sarapan. Contoh: 아침에 운동해요. (Saya berolahraga di pagi hari.)
+"저녁" = malam (sore hari). Contoh: 저녁에 집에 가요. (Saya pulang pada malam hari.)
+"어제" = kemarin. Contoh: 어제 비가 왔어요. (Kemarin hujan turun.)
+"내일" = besok. Contoh: 내일 만나요. (Sampai bertemu besok.)
+"매일" = setiap hari. Contoh: 매일 한국어를 공부해요. (Saya belajar bahasa Korea setiap hari.)
+"늦게" = terlambat, larut. Contoh: 어제 늦게 잤어요. (Kemarin saya tidur larut.)
+"아직" = masih, belum. Contoh: 아직 안 왔어요. (Dia belum datang.)
+"밥" = nasi. Contoh: 저는 밥을 먹어요. (Saya makan nasi.)
+"불고기" = bulgogi. Contoh: 불고기가 맛있어요. (Bulgoginya enak.)
+"김밥" = gimbap. Contoh: 김밥을 사요. (Saya membeli gimbap.)
+"국" = sup. Contoh: 국이 뜨거워요. (Supnya panas.)
+"떡볶이" = tteokbokki. Contoh: 떡볶이가 많이 매워요. (Tteokbokkinya pedas sekali.)
+"빵" = roti. Contoh: 아침에 빵을 먹어요. (Saya makan roti di pagi hari.)
+"소고기" = daging sapi. Contoh: 소고기가 비싸요. (Daging sapi mahal.)
+"돼지고기" = daging babi. Contoh: 이 식당은 돼지고기가 유명해요. (Restoran ini terkenal dengan daging babinya.)
+"생선" = ikan. Contoh: 저는 생선을 좋아해요. (Saya suka ikan.)
+"두부" = tahu. Contoh: 두부가 싸요. (Tahunya murah.)
+"과일" = buah. Contoh: 과일을 좋아해요. (Saya suka buah.)
+"바나나" = pisang. Contoh: 바나나를 먹어요. (Saya makan pisang.)
+"수박" = semangka. Contoh: 여름에 수박을 먹어요. (Saya makan semangka di musim panas.)
+"포도" = anggur. Contoh: 포도가 시장에 있어요. (Ada anggur di pasar.)
+"양파" = bawang bombay. Contoh: 양파가 싸요. (Bawang bombay murah.)
+"오이" = timun. Contoh: 오이가 신선해요. (Timunnya segar.)
+"마늘" = bawang putih. Contoh: 마늘을 조금 넣어요. (Saya menambahkan sedikit bawang putih.)
+"토마토" = tomat. Contoh: 토마토를 두 개 주세요. (Tolong beri dua tomat.)
+"소금" = garam. Contoh: 소금을 넣어요. (Saya menambahkan garam.)
+"간장" = kecap asin. Contoh: 간장을 조금 넣어요. (Saya menambahkan sedikit kecap asin.)
+"우유" = susu. Contoh: 아침에 우유를 마셔요. (Saya minum susu di pagi hari.)
+"차" = teh. Contoh: 따뜻한 차를 마셔요. (Saya minum teh hangat.)
+"주스" = jus. Contoh: 오렌지 주스를 주문해요. (Saya memesan jus jeruk.)
+"맥주" = bir. Contoh: 맥주를 마셔요. (Saya minum bir.)
+"아이스크림" = es krim. Contoh: 아이스크림이 차가워요. (Es krimnya dingin.)
+"식당" = restoran. Contoh: 식당에서 점심을 먹어요. (Saya makan siang di restoran.)
+"주문하다" = memesan. Contoh: 음식을 주문해요. (Saya memesan makanan.)
+"마시다" = minum. Contoh: 물을 마셔요. (Saya minum air.)
+"맛없다" = tidak enak. Contoh: 이 국은 맛없어요. (Sup ini tidak enak.)
+"짜다" = asin. Contoh: 국이 짜요. (Supnya asin.)
+"싱겁다" = hambar. Contoh: 국이 조금 싱거워요. (Supnya agak hambar.)
+"배부르다" = kenyang. Contoh: 많이 먹어서 배불러요. (Saya kenyang karena makan banyak.)
+"주세요" = tolong beri. Contoh: 김밥 한 줄 주세요. (Tolong beri satu gulung gimbap.)
+"맛있게 드세요" = selamat menikmati. Contoh: 음식이 나왔어요. 맛있게 드세요. (Makanannya sudah datang. Selamat menikmati.)
+"계산하다" = membayar. Contoh: 카드로 계산해요. (Saya membayar dengan kartu.)
+"반찬" = lauk pendamping. Contoh: 반찬이 많아요. (Lauk pendampingnya banyak.)
+"젓가락" = sumpit. Contoh: 젓가락이 필요해요. (Saya butuh sumpit.)
+"그릇" = mangkuk. Contoh: 그릇이 작아요. (Mangkuknya kecil.)
+"마트" = supermarket. Contoh: 주말에 마트에 가요. (Saya pergi ke supermarket akhir pekan.)
+"가게" = toko. Contoh: 가게가 가까워요. (Tokonya dekat.)
+"팔다" = menjual. Contoh: 이 가게는 옷을 팔아요. (Toko ini menjual pakaian.)
+"카드" = kartu. Contoh: 카드를 써도 돼요? (Boleh pakai kartu?)
+"봉지" = kantong plastik. Contoh: 봉지 하나 주세요. (Tolong beri satu kantong plastik.)
+"옷" = pakaian. Contoh: 새 옷을 사요. (Saya membeli baju baru.)
+"치마" = rok. Contoh: 치마가 예뻐요. (Roknya cantik.)
+"모자" = topi. Contoh: 모자가 싸요. (Topinya murah.)
+"입다" = memakai (baju). Contoh: 따뜻한 옷을 입어요. (Saya memakai baju hangat.)
+"빨간색" = warna merah. Contoh: 빨간색 모자가 예뻐요. (Topi merah itu cantik.)
+"노란색" = warna kuning. Contoh: 바나나는 노란색이에요. (Pisang berwarna kuning.)
+"검은색" = warna hitam. Contoh: 검은색 신발을 신어요. (Saya memakai sepatu hitam.)
+"방" = kamar. Contoh: 제 방은 작아요. (Kamar saya kecil.)
+"부엌" = dapur. Contoh: 부엌에서 요리해요. (Saya memasak di dapur.)
+"화장실" = toilet. Contoh: 화장실이 어디예요? (Di mana toilet?)
+"기숙사" = asrama. Contoh: 저는 기숙사에서 살아요. (Saya tinggal di asrama.)
+"문" = pintu. Contoh: 문을 닫아 주세요. (Tolong tutup pintunya.)
+"침대" = tempat tidur. Contoh: 침대에서 자요. (Saya tidur di tempat tidur.)
+"의자" = kursi. Contoh: 의자에 앉아요. (Saya duduk di kursi.)
+"냉장고" = kulkas. Contoh: 물이 냉장고에 있어요. (Airnya ada di kulkas.)
+"선풍기" = kipas angin. Contoh: 선풍기가 시원해요. (Kipas angin ini sejuk.)
+"이불" = selimut. Contoh: 이불이 따뜻해요. (Selimutnya hangat.)
+"거울" = cermin. Contoh: 거울이 화장실에 있어요. (Cermin ada di kamar mandi.)
+"커튼" = tirai. Contoh: 커튼을 닫아요. (Saya menutup tirai.)
+"세탁기" = mesin cuci. Contoh: 세탁기가 고장 났어요. (Mesin cuci rusak.)
+"전자레인지" = microwave. Contoh: 전자레인지가 부엌에 있어요. (Microwave ada di dapur.)
+"비누" = sabun. Contoh: 비누로 손을 씻어요. (Saya mencuci tangan dengan sabun.)
+"치약" = pasta gigi. Contoh: 치약이 없어요. (Pasta gigi habis.)
+"샴푸" = sampo. Contoh: 샴푸가 없어요. (Sampo tidak ada.)
+"휴지" = tisu toilet. Contoh: 휴지 좀 주세요. (Tolong beri saya tisu toilet.)
+"냄비" = panci. Contoh: 냄비에 물을 넣어요. (Saya menuang air ke panci.)
+"컵" = gelas. Contoh: 컵이 어디 있어요? (Di mana gelasnya?)
+"청소하다" = membersihkan. Contoh: 토요일에 방을 청소해요. (Saya membersihkan kamar hari Sabtu.)
+"빨래" = cucian. Contoh: 빨래가 많아요. (Cuciannya banyak.)
+"쓰레기통" = tempat sampah. Contoh: 쓰레기통이 가득 찼어요. (Tempat sampahnya penuh.)
+"빗자루" = sapu. Contoh: 빗자루로 쓸어요. (Saya menyapu dengan sapu.)
+"세제" = deterjen. Contoh: 세제가 필요해요. (Saya butuh deterjen.)
+"버리다" = membuang. Contoh: 쓰레기를 버려요. (Saya membuang sampah.)
+"널다" = menjemur. Contoh: 빨래를 널어요. (Saya menjemur cucian.)
+"가스" = gas. Contoh: 가스를 잠가요. (Saya menutup gas.)
+"전기세" = tagihan listrik. Contoh: 전기세가 비싸요. (Tagihan listriknya mahal.)
+"월세" = sewa bulanan. Contoh: 월세가 얼마예요? (Berapa sewa bulanannya?)
+"관리비" = biaya pengelolaan. Contoh: 관리비를 매달 내요. (Saya bayar biaya pengelolaan tiap bulan.)
+"계약" = kontrak. Contoh: 집 계약을 해요. (Saya menandatangani kontrak rumah.)
+"집주인" = pemilik rumah. Contoh: 집주인이 친절해요. (Pemilik rumahnya ramah.)
+"전화하다" = menelepon. Contoh: 친구에게 전화해요. (Saya menelepon teman.)
+"인터넷" = internet. Contoh: 인터넷이 느려요. (Internetnya lambat.)
+"충전기" = pengisi daya. Contoh: 충전기를 빌려주세요. (Tolong pinjamkan pengisi daya.)
+"문자" = pesan teks. Contoh: 문자를 보내요. (Saya mengirim pesan teks.)
+"끄다" = mematikan. Contoh: 전등을 꺼요. (Saya mematikan lampu.)
+"일어나다" = bangun. Contoh: 아침 여섯 시에 일어나요. (Saya bangun jam enam pagi.)
+"자다" = tidur. Contoh: 밤에 일찍 자요. (Saya tidur cepat malam hari.)
+"요리하다" = memasak. Contoh: 주말에 요리해요. (Saya memasak di akhir pekan.)
+"이웃" = tetangga. Contoh: 이웃이 친절해요. (Tetangganya ramah.)
+"룸메이트" = teman sekamar. Contoh: 룸메이트가 두 명 있어요. (Saya punya dua teman sekamar.)
+"열쇠" = kunci. Contoh: 열쇠를 잃어버렸어요. (Saya kehilangan kunci.)
+"더럽다" = kotor. Contoh: 화장실이 더러워요. (Kamar mandinya kotor.)
+"조용하다" = tenang. Contoh: 우리 집은 조용해요. (Rumah kami tenang.)
+"좁다" = sempit. Contoh: 방이 좁아요. (Kamarnya sempit.)
+"편하다" = nyaman. Contoh: 이 의자는 편해요. (Kursi ini nyaman.)
+"닫다" = menutup. Contoh: 문을 닫아요. (Saya menutup pintu.)
+"고장 나다" = rusak. Contoh: 냉장고가 고장 났어요. (Kulkasnya rusak.)
+"지하철" = kereta bawah tanah, MRT. Contoh: 지하철이 빨라요. (Kereta bawah tanah itu cepat.)
+"기차" = kereta api. Contoh: 기차가 와요. (Kereta api datang.)
+"역" = stasiun. Contoh: 역이 어디예요? (Di mana stasiunnya?)
+"표" = tiket. Contoh: 표를 사요. (Saya membeli tiket.)
+"비행기" = pesawat. Contoh: 비행기가 커요. (Pesawatnya besar.)
+"길" = jalan. Contoh: 길이 좁아요. (Jalannya sempit.)
+"교통카드" = kartu transportasi. Contoh: 교통카드가 있어요. (Saya punya kartu transportasi.)
+"입구" = pintu masuk. Contoh: 입구에서 만나요. (Mari bertemu di pintu masuk.)
+"신호등" = lampu lalu lintas. Contoh: 신호등이 빨개요. (Lampu lalu lintasnya merah.)
+"사거리" = perempatan. Contoh: 사거리에서 오른쪽이에요. (Di perempatan belok kanan.)
+"막차" = kendaraan terakhir. Contoh: 막차가 끊겼어요. (Kendaraan terakhir sudah tidak ada.)
+"은행" = bank. Contoh: 은행에 가요. (Saya pergi ke bank.)
+"우체국" = kantor pos. Contoh: 우체국이 근처에 있어요. (Kantor pos ada di dekat sini.)
+"출입국관리사무소" = kantor imigrasi. Contoh: 출입국관리사무소에 가요. (Saya pergi ke kantor imigrasi.)
+"학교" = sekolah. Contoh: 학교가 가까워요. (Sekolahnya dekat.)
+"도서관" = perpustakaan. Contoh: 도서관은 조용해요. (Perpustakaan itu sepi.)
+"서점" = toko buku. Contoh: 서점에서 책을 사요. (Saya membeli buku di toko buku.)
+"건물" = gedung. Contoh: 건물이 높아요. (Gedungnya tinggi.)
+"대사관" = kedutaan besar. Contoh: 대사관에 가요. (Saya pergi ke kedutaan.)
+"앞" = depan. Contoh: 은행 앞이에요. (Ada di depan bank.)
+"옆" = samping. Contoh: 편의점 옆이에요. (Ada di samping minimarket.)
+"아래" = bawah. Contoh: 의자 아래에 있어요. (Ada di bawah kursi.)
+"오른쪽" = sebelah kanan. Contoh: 오른쪽으로 가요. (Pergi ke kanan.)
+"직진" = lurus. Contoh: 직진하세요. (Silakan lurus.)
+"밖" = luar. Contoh: 밖에서 기다려요. (Saya menunggu di luar.)
+"근처" = sekitar, dekat sini. Contoh: 근처에 공원이 있어요. (Ada taman di dekat sini.)
+"거기" = di situ. Contoh: 거기에서 만나요. (Mari bertemu di situ.)
+"멀다" = jauh. Contoh: 학교가 멀어요. (Sekolahnya jauh.)
+"가다" = pergi. Contoh: 학교에 가요. (Saya pergi ke sekolah.)
+"타다" = naik (kendaraan). Contoh: 택시를 타요. (Saya naik taksi.)
+"갈아타다" = berpindah kendaraan. Contoh: 시청역에서 갈아타요. (Saya pindah di Stasiun Balai Kota.)
+"출발하다" = berangkat. Contoh: 기차가 출발해요. (Kereta api berangkat.)
+"건너다" = menyeberang. Contoh: 길을 건너요. (Saya menyeberang jalan.)
+"들어가다" = masuk. Contoh: 건물에 들어가요. (Saya masuk ke gedung.)
+"올라가다" = naik, naik ke atas. Contoh: 계단으로 올라가요. (Saya naik lewat tangga.)
+"돌아가다" = pulang, kembali. Contoh: 집에 돌아가요. (Saya pulang ke rumah.)
+"지나가다" = lewat, melewati. Contoh: 은행을 지나가세요. (Silakan lewati bank.)
+"서다" = berhenti, berdiri. Contoh: 버스가 여기에 서요. (Bus berhenti di sini.)
+"운전하다" = mengemudi. Contoh: 저는 운전해요. (Saya mengemudi.)
+"길을 잃다" = tersesat. Contoh: 길을 잃었어요. (Saya tersesat.)
+"돈을 찾다" = menarik uang. Contoh: 은행에서 돈을 찾아요. (Saya menarik uang di bank.)
+"통장" = buku tabungan. Contoh: 통장을 만들어요. (Saya membuat buku tabungan.)
+"계좌" = rekening. Contoh: 계좌 번호를 써요. (Saya menulis nomor rekening.)
+"현금인출기" = mesin ATM. Contoh: 현금인출기가 저기 있어요. (Mesin ATM ada di sana.)
+"편지" = surat. Contoh: 편지를 써요. (Saya menulis surat.)
+"우표" = perangko. Contoh: 우표를 사요. (Saya membeli perangko.)
+"받다" = menerima. Contoh: 소포를 받아요. (Saya menerima paket.)
+"외국인등록증" = kartu registrasi orang asing. Contoh: 외국인등록증을 만들어요. (Saya membuat kartu registrasi orang asing.)
+"얼굴" = wajah. Contoh: 얼굴이 작아요. (Wajahnya kecil.)
+"코" = hidung. Contoh: 코가 막혀요. (Hidung saya tersumbat.)
+"귀" = telinga. Contoh: 귀가 아파요. (Telinga saya sakit.)
+"어깨" = bahu. Contoh: 어깨가 아파요. (Bahu saya sakit.)
+"팔" = lengan. Contoh: 팔을 다쳤어요. (Lengan saya terluka.)
+"다리" = kaki (tungkai). Contoh: 다리가 아파요. (Kaki saya sakit.)
+"배" = perut. Contoh: 배가 아파요. (Perut saya sakit.)
+"등" = punggung. Contoh: 등이 아파요. (Punggung saya sakit.)
+"이" = gigi. Contoh: 이가 아파요. (Gigi saya sakit.)
+"손가락" = jari tangan. Contoh: 손가락을 다쳤어요. (Jari saya terluka.)
+"열" = demam. Contoh: 열이 나요. (Saya demam.)
+"감기" = flu; pilek. Contoh: 감기에 걸렸어요. (Saya terkena flu.)
+"콧물" = ingus. Contoh: 콧물이 나요. (Hidung saya meler.)
+"환자" = pasien. Contoh: 환자가 많아요. (Pasiennya banyak.)
+"복통" = sakit perut. Contoh: 복통이 있어요. (Saya sakit perut.)
+"상처" = luka. Contoh: 상처가 아파요. (Lukanya sakit.)
+"병원" = rumah sakit. Contoh: 병원에 가요. (Saya pergi ke rumah sakit.)
+"간호사" = perawat. Contoh: 간호사가 친절해요. (Perawatnya ramah.)
+"주사" = suntikan. Contoh: 주사를 맞아요. (Saya disuntik.)
+"진료" = pemeriksaan medis. Contoh: 진료를 받아요. (Saya diperiksa dokter.)
+"처방전" = resep dokter. Contoh: 처방전이 있어요. (Saya punya resep dokter.)
+"약국" = apotek. Contoh: 약국에서 약을 사요. (Saya membeli obat di apotek.)
+"수술" = operasi. Contoh: 내일 수술을 해요. (Besok saya operasi.)
+"치과" = dokter gigi. Contoh: 치과에 가요. (Saya pergi ke dokter gigi.)
+"검사" = pemeriksaan; tes. Contoh: 피 검사를 해요. (Saya tes darah.)
+"다치다" = terluka. Contoh: 손을 다쳤어요. (Tangan saya terluka.)
+"토하다" = muntah. Contoh: 아침에 토했어요. (Saya muntah pagi tadi.)
+"건강하다" = sehat. Contoh: 할아버지는 건강해요. (Kakek saya sehat.)
+"기쁘다" = senang; gembira. Contoh: 오늘 정말 기뻐요. (Hari ini saya sangat senang.)
+"화나다" = marah. Contoh: 친구가 화났어요. (Teman saya marah.)
+"걱정하다" = khawatir. Contoh: 엄마가 걱정해요. (Ibu saya khawatir.)
+"외롭다" = kesepian. Contoh: 혼자 있으면 외로워요. (Saya kesepian kalau sendirian.)
+"심심하다" = bosan. Contoh: 집에서 심심해요. (Saya bosan di rumah.)
+"긴장하다" = gugup. Contoh: 시험 때문에 긴장해요. (Saya gugup karena ujian.)
+"즐겁다" = menyenangkan. Contoh: 여행이 즐거워요. (Perjalanannya menyenangkan.)
+"재미있다" = seru; menarik. Contoh: 한국어가 재미있어요. (Bahasa Korea itu menarik.)
+"작다" = kecil. Contoh: 제 방은 작아요. (Kamar saya kecil.)
+"적다" = sedikit. Contoh: 돈이 적어요. (Uangnya sedikit.)
+"나쁘다" = buruk; jahat. Contoh: 기분이 나빠요. (Suasana hati saya buruk.)
+"느리다" = lambat. Contoh: 인터넷이 느려요. (Internetnya lambat.)
+"쉽다" = mudah. Contoh: 이 문제는 쉬워요. (Soal ini mudah.)
+"힘들다" = berat; melelahkan. Contoh: 일이 힘들어요. (Pekerjaannya berat.)
+"짧다" = pendek. Contoh: 치마가 짧아요. (Roknya pendek.)
+"낮다" = rendah. Contoh: 의자가 낮아요. (Kursinya rendah.)
+"가볍다" = ringan. Contoh: 이 가방은 가벼워요. (Tas ini ringan.)
+"착하다" = baik hati. Contoh: 동생이 착해요. (Adik saya baik hati.)
+"강하다" = kuat. Contoh: 그 사람은 힘이 강해요. (Orang itu tenaganya kuat.)
+"바쁘다" = sibuk. Contoh: 요즘 많이 바빠요. (Akhir-akhir ini saya sangat sibuk.)
+"회사" = perusahaan. Contoh: 저는 회사에 다녀요. (Saya bekerja di perusahaan.)
+"사장님" = bos, direktur. Contoh: 사장님은 사무실에 계세요. (Bos ada di kantor.)
+"반장" = mandor, kepala regu. Contoh: 반장님이 저를 도와줘요. (Mandor membantu saya.)
+"직원" = karyawan. Contoh: 이 회사는 직원이 많아요. (Perusahaan ini punya banyak karyawan.)
+"사무실" = kantor. Contoh: 사무실은 이층에 있어요. (Kantor ada di lantai dua.)
+"일하다" = bekerja. Contoh: 저는 공장에서 일해요. (Saya bekerja di pabrik.)
+"출근하다" = berangkat kerja. Contoh: 저는 아침에 출근해요. (Saya berangkat kerja pagi hari.)
+"야근" = lembur malam. Contoh: 오늘 야근이 있어요. (Hari ini ada lembur malam.)
+"특근" = kerja hari libur. Contoh: 토요일에 특근이 있어요. (Hari Sabtu ada kerja tambahan.)
+"휴게 시간" = jam istirahat kerja. Contoh: 휴게 시간에 커피를 마셔요. (Saat jam istirahat saya minum kopi.)
+"주간" = shift siang. Contoh: 저는 이번 주에 주간 근무예요. (Minggu ini saya shift siang.)
+"지각하다" = terlambat masuk kerja. Contoh: 오늘 지각해서 죄송해요. (Maaf, hari ini saya terlambat.)
+"월급" = gaji bulanan. Contoh: 월급은 매달 받아요. (Gaji diterima setiap bulan.)
+"수당" = tunjangan. Contoh: 야근 수당을 받아요. (Saya menerima tunjangan lembur.)
+"공제" = potongan. Contoh: 월급에서 공제가 있어요. (Ada potongan dari gaji.)
+"급여명세서" = slip gaji. Contoh: 급여명세서를 확인해요. (Saya memeriksa slip gaji.)
+"시급" = upah per jam. Contoh: 이 공장은 시급이 높아요. (Upah per jam di pabrik ini tinggi.)
+"4대 보험" = 4 asuransi wajib. Contoh: 4대 보험에 가입해요. (Saya ikut 4 asuransi wajib.)
+"근로계약서" = surat kontrak kerja. Contoh: 근로계약서에 서명해요. (Saya menandatangani kontrak kerja.)
+"비자" = visa. Contoh: 비자가 필요해요. (Saya butuh visa.)
+"사업장" = tempat usaha. Contoh: 사업장 주소를 알아요? (Apakah Anda tahu alamat tempat usaha?)
+"서명하다" = menandatangani. Contoh: 여기에 서명해 주세요. (Tolong tanda tangan di sini.)
+"신청하다" = mendaftar, mengajukan. Contoh: 휴가를 신청해요. (Saya mengajukan cuti.)
+"휴일" = hari libur. Contoh: 일요일은 휴일이에요. (Hari Minggu adalah hari libur.)
+"쉬는 날" = hari istirahat. Contoh: 쉬는 날에 집에서 쉬어요. (Di hari istirahat saya beristirahat di rumah.)
+"휴가" = cuti, liburan. Contoh: 다음 주에 휴가예요. (Minggu depan saya cuti.)
+"끝나다" = selesai. Contoh: 일이 여섯 시에 끝나요. (Kerja selesai jam enam.)
+"보고하다" = melapor. Contoh: 팀장님께 보고해요. (Saya melapor kepada ketua tim.)
+"확인하다" = memeriksa. Contoh: 제품을 확인해요. (Saya memeriksa produk.)
+"이해하다" = mengerti. Contoh: 설명을 이해해요. (Saya mengerti penjelasannya.)
+"부탁하다" = meminta tolong. Contoh: 팀장님께 부탁해요. (Saya meminta tolong kepada ketua tim.)
+"회의" = rapat. Contoh: 아침에 회의가 있어요. (Pagi hari ada rapat.)
+"제품" = produk. Contoh: 이 제품은 한국에서 만들어요. (Produk ini dibuat di Korea.)
+"담당" = penanggung jawab. Contoh: 누가 이 일 담당이에요? (Siapa penanggung jawab pekerjaan ini?)
+"실수" = kesalahan. Contoh: 제가 실수했어요. (Saya membuat kesalahan.)
+"열심히" = dengan giat. Contoh: 저는 열심히 일해요. (Saya bekerja dengan giat.)
+"천천히" = pelan-pelan. Contoh: 천천히 말해 주세요. (Tolong bicara pelan-pelan.)
+"잘 모르겠어요" = saya kurang tahu. Contoh: 이것은 잘 모르겠어요. (Saya kurang tahu soal ini.)
+"사직하다" = mengundurkan diri. Contoh: 다음 달에 사직해요. (Bulan depan saya mengundurkan diri.)
+"면접" = wawancara kerja. Contoh: 내일 면접이 있어요. (Besok ada wawancara kerja.)
+"경력" = pengalaman kerja. Contoh: 저는 경력이 이 년이에요. (Pengalaman kerja saya dua tahun.)
+"선배" = senior. Contoh: 선배가 저에게 일을 알려 줘요. (Senior mengajari saya pekerjaan.)
+"고용주" = pemberi kerja. Contoh: 고용주가 공장에 왔어요. (Pemberi kerja datang ke pabrik.)
+"노동부" = Kementerian Tenaga Kerja. Contoh: 노동부에 문의해요. (Saya bertanya ke Kementerian Tenaga Kerja.)
+"안전모" = helm pengaman. Contoh: 안전모를 써요. (Saya memakai helm pengaman.)
+"안전화" = sepatu pengaman. Contoh: 안전화를 신어요. (Saya memakai sepatu pengaman.)
+"마스크" = masker. Contoh: 마스크를 써요. (Saya memakai masker.)
+"작업복" = pakaian kerja. Contoh: 작업복을 입어요. (Saya memakai pakaian kerja.)
+"안전벨트" = sabuk pengaman. Contoh: 안전벨트를 매요. (Saya memasang sabuk pengaman.)
+"보호구" = alat pelindung diri. Contoh: 보호구를 꼭 착용해요. (Alat pelindung diri harus dipakai.)
+"기계" = mesin. Contoh: 기계가 커요. (Mesinnya besar.)
+"드라이버" = obeng. Contoh: 드라이버를 주세요. (Tolong berikan obengnya.)
+"용접" = pengelasan. Contoh: 용접은 위험해요. (Mengelas itu berbahaya.)
+"나사" = sekrup. Contoh: 나사를 조여요. (Saya mengencangkan sekrup.)
+"칼" = pisau. Contoh: 칼은 위험해요. (Pisau itu berbahaya.)
+"삽" = sekop. Contoh: 삽으로 땅을 파요. (Saya menggali tanah dengan sekop.)
+"전선" = kabel listrik. Contoh: 전선을 만지지 마세요. (Jangan sentuh kabel listrik.)
+"스위치" = saklar. Contoh: 스위치를 눌러요. (Saya menekan saklar.)
+"펜치" = tang. Contoh: 펜치로 철사를 잘라요. (Saya memotong kawat dengan tang.)
+"나무" = kayu. Contoh: 나무가 무거워요. (Kayunya berat.)
+"상자" = kotak. Contoh: 상자를 옮겨요. (Saya memindahkan kotak.)
+"종이" = kertas. Contoh: 종이로 포장해요. (Saya membungkus dengan kertas.)
+"시멘트" = semen. Contoh: 시멘트가 많아요. (Semennya banyak.)
+"모래" = pasir. Contoh: 모래를 옮겨요. (Saya memindahkan pasir.)
+"옮기다" = memindahkan. Contoh: 짐을 옮겨요. (Saya memindahkan barang.)
+"자르다" = memotong. Contoh: 철사를 잘라요. (Saya memotong kawat.)
+"조립하다" = merakit. Contoh: 기계를 조립해요. (Saya merakit mesin.)
+"쌓다" = menumpuk. Contoh: 상자를 쌓아요. (Saya menumpuk kotak.)
+"당기다" = menarik. Contoh: 줄을 당겨요. (Saya menarik tali.)
+"고치다" = memperbaiki. Contoh: 기계를 고쳐요. (Saya memperbaiki mesin.)
+"싣다" = memuat. Contoh: 트럭에 짐을 실어요. (Saya memuat barang ke truk.)
+"내리다" = menurunkan. Contoh: 짐을 내려요. (Saya menurunkan barang.)
+"위험" = bahaya. Contoh: 여기는 위험해요. (Di sini berbahaya.)
+"조심" = hati-hati. Contoh: 조심! 바닥이 미끄러워요. (Hati-hati! Lantainya licin.)
+"금지" = larangan. Contoh: 사진 촬영 금지예요. (Dilarang memotret.)
+"비상구" = pintu darurat. Contoh: 비상구는 저기예요. (Pintu darurat ada di sana.)
+"안전" = keselamatan. Contoh: 안전이 제일 중요해요. (Keselamatan paling penting.)
+"사고" = kecelakaan. Contoh: 사고가 났어요. (Terjadi kecelakaan.)
+"연기" = asap. Contoh: 연기가 많이 나요. (Banyak asap keluar.)
+"119" = 119 (darurat kebakaran). Contoh: 119에 전화하세요. (Telepon 119.)
+"화재" = kebakaran. Contoh: 화재가 났어요. (Terjadi kebakaran.)
+"구급상자" = kotak P3K. Contoh: 구급상자는 사무실에 있어요. (Kotak P3K ada di kantor.)
+"떨어지다" = jatuh (dari atas). Contoh: 물건이 떨어져요. (Barangnya jatuh.)
+"뜨겁다" = panas (benda). Contoh: 기계가 뜨거워요. (Mesinnya panas.)
+"농장" = peternakan, kebun. Contoh: 농장에서 일해요. (Saya bekerja di pertanian.)
+"배" = kapal. Contoh: 배를 타고 일해요. (Saya bekerja di atas kapal.)
+"공사장" = lokasi konstruksi. Contoh: 공사장은 시끄러워요. (Lokasi konstruksi itu bising.)
+"어선" = kapal nelayan. Contoh: 어선이 바다에 있어요. (Kapal nelayan ada di laut.)
+"논" = sawah. Contoh: 논에서 일해요. (Saya bekerja di sawah.)
+"트랙터" = traktor. Contoh: 트랙터를 운전해요. (Saya mengemudikan traktor.)
+"주다" = memberi. Contoh: 친구에게 선물을 줘요. (Saya memberi hadiah kepada teman.)
+"빌리다" = meminjam. Contoh: 친구한테 우산을 빌려요. (Saya meminjam payung dari teman.)
+"아주" = sangat. Contoh: 오늘 아주 바빠요. (Hari ini saya sangat sibuk.)
+"조금" = sedikit. Contoh: 한국어를 조금 해요. (Saya bisa sedikit bahasa Korea.)
+"다시" = lagi; sekali lagi. Contoh: 다시 말해 주세요. (Tolong katakan sekali lagi.)
+"그리고" = dan; lalu. Contoh: 밥을 먹어요. 그리고 커피를 마셔요. (Saya makan nasi. Lalu minum kopi.)
+"그래서" = jadi; makanya. Contoh: 아파요. 그래서 쉬어요. (Saya sakit. Jadi saya istirahat.)
+"아이" = anak (kecil). Contoh: 아이가 학교에 가요. (Anak itu pergi ke sekolah.)
+"정말" = sungguh; benar-benar. Contoh: 정말 고마워요. (Terima kasih banyak.)
+"모두" = semua; semuanya. Contoh: 모두 열심히 일해요. (Semuanya bekerja keras.)
+"물어보다" = bertanya. Contoh: 사장님께 물어봐요. (Saya bertanya kepada bos.)
+"대답하다" = menjawab. Contoh: 질문에 대답해요. (Saya menjawab pertanyaan.)
+"생각하다" = berpikir. Contoh: 가족을 생각해요. (Saya memikirkan keluarga.)
+"앉다" = duduk. Contoh: 여기에 앉으세요. (Silakan duduk di sini.)
+"울다" = menangis. Contoh: 아기가 울어요. (Bayi menangis.)
+"부르다" = memanggil; menyanyi. Contoh: 이름을 불러요. (Saya memanggil nama.)
+"우산" = payung. Contoh: 비가 와요. 우산이 필요해요. (Hujan. Saya butuh payung.)
+"죄송하다" = menyesal; maaf. Contoh: 늦어서 죄송해요. (Maaf saya terlambat.)
+"또" = lagi; juga. Contoh: 내일 또 만나요. (Besok kita bertemu lagi.)
+"거의" = hampir. Contoh: 일이 거의 끝났어요. (Pekerjaan hampir selesai.)
+"전혀" = sama sekali. Contoh: 한국어를 전혀 몰라요. (Saya sama sekali tidak tahu bahasa Korea.)
+"함께" = bersama. Contoh: 가족과 함께 살아요. (Saya tinggal bersama keluarga.)
+"계속" = terus; berkelanjutan. Contoh: 계속 일해요. (Saya terus bekerja.)
+"맞다" = benar; cocok. Contoh: 네, 맞아요. (Ya, benar.)
+"필요하다" = perlu; butuh. Contoh: 돈이 필요해요. (Saya butuh uang.)
+"늦다" = terlambat. Contoh: 회사에 늦었어요. (Saya terlambat ke kantor.)
+"예약하다" = memesan; reservasi. Contoh: 식당을 예약해요. (Saya memesan tempat di restoran.)
+"설명하다" = menjelaskan. Contoh: 방법을 설명해 주세요. (Tolong jelaskan caranya.)
+"잡다" = memegang; menangkap. Contoh: 손을 잡아요. (Saya memegang tangan.)
+"바꾸다" = mengganti; menukar. Contoh: 돈을 바꿔요. (Saya menukar uang.)
+"사진" = foto. Contoh: 사진을 찍어요. (Saya mengambil foto.)
+Setelah kata benda berakhiran vokal, penanda topik adalah 는. Saya adalah pelajar.
+Setelah kata benda berakhiran konsonan, penanda topik adalah 은. Guru adalah orang Korea.
+이것 berakhiran konsonan (ㅅ), jadi memakai 은 sebagai penanda topik. Ini adalah buku.
+어머니 berakhiran vokal, jadi memakai 는 sebagai penanda topik. Ibu saya adalah koki.
+오늘 berakhiran konsonan (ㄹ), jadi memakai 은 sebagai penanda topik. Hari ini hari Senin.
+Subjek yang berakhiran vokal memakai 가, dan 오다 tidak memakai objek (을/를). Hujan turun.
+Subjek yang berakhiran konsonan memakai 이, dan 아프다 tidak memakai objek. Mata saya sakit.
+날씨 berakhiran vokal, jadi subjeknya memakai 가. Cuacanya bagus.
+책 berakhiran konsonan, jadi subjek memakai 이 (책가 dan 책는 salah bentuk). Di sana ada buku.
+누구 berakhiran vokal, jadi subjek memakai 가. Siapa yang menjadi dokter?
+Objek yang berakhiran vokal memakai 를. Saya minum kopi.
+Objek yang berakhiran konsonan memakai 을. Saya makan nasi.
+한국어 berakhiran vokal, jadi objeknya memakai 를. Saya belajar bahasa Korea.
+만나다 memakai objek 을/를, dan 친구 berakhiran vokal sehingga 를. Saya bertemu teman.
+책 berakhiran konsonan, jadi objeknya memakai 을. Saya membaca buku.
+좋아하다 (kata kerja) memakai objek 을/를; 김치 berakhiran vokal sehingga 를. Saya suka kimchi.
+Tujuan gerak (pergi ke tempat) memakai 에; 에게 hanya untuk orang/hewan. Saya pergi ke sekolah.
+Waktu tertentu memakai 에. Saya bangun jam tujuh.
+Hari/waktu memakai 에. Hari Senin saya pergi ke kantor.
+Letak benda dengan 있어요 memakai 에. Ada komputer di atas meja.
+Tempat keberadaan dengan 있다/없다 memakai 에. Di rumah kami ada kucing.
+Tempat keberadaan dengan 있다 memakai 에. Sekarang saya ada di bank.
+Tempat berlangsungnya kegiatan (bekerja) memakai 에서. Saya bekerja di pabrik.
+Tempat melakukan kegiatan (makan) memakai 에서. Saya makan siang di restoran.
+Tempat melakukan kegiatan memakai 에서. Saya berolahraga di taman.
+Kegiatan (menonton) di suatu tempat memakai 에서. Saya menonton televisi di rumah.
+Menanyakan tempat kegiatan bekerja memakai 에서. Anda bekerja di mana?
+Tempat melakukan kegiatan (membeli) memakai 에서. Saya membeli susu di minimarket.
+Penerima berupa orang memakai 에게 (bukan 에). Saya menelepon teman.
+Penerima berupa orang memakai 한테/에게. Saya memberi hadiah kepada adik.
+Penerima berupa orang memakai 에게. Saya mengirim email kepada direktur.
+Hewan sebagai penerima memakai 에게; 에 dipakai untuk benda mati. Saya memberi makan kepada kucing.
+Orang yang dituju memakai 에게. Saya bertanya kepada guru.
+도 berarti 'juga' dan menggantikan 은/는/이/가. Teman minum kopi. Saya juga minum kopi.
+도 berarti 'juga/pun'. Kemarin hujan turun. Hari ini juga hujan.
+도 berarti 'juga'. Kakak laki-laki adalah dokter. Kakak perempuan juga dokter.
+도 menggantikan 를 untuk 'juga'. Saya belajar bahasa Korea. Saya juga belajar bahasa Inggris.
+도 menggantikan 를 untuk 'juga'. Saya suka stroberi. Saya juga suka apel.
+만 berarti 'hanya'; 물를 salah bentuk. Saya hanya minum air. Minuman lain tidak.
+만 berarti 'hanya'. Di kelas hanya ada murid. Guru tidak ada.
+만 berarti 'hanya'. Saya hanya makan sayur. Daging tidak.
+만 berarti 'hanya/cuma'. Hari ini saya bekerja hanya satu jam.
+부터 menunjukkan awal waktu ('dari'). Saya bekerja dari jam sembilan sampai jam enam.
+까지 menunjukkan batas akhir ('sampai'). Saya bekerja dari jam sembilan pagi sampai jam enam sore.
+에서 ... 까지 berarti 'dari ... sampai'. Dari rumah sampai kantor jalan kaki sepuluh menit.
+부터 menunjukkan awal; 까지 tidak cocok dengan 시작하다. Pelajaran mulai dari jam dua.
+부터 menunjukkan awal rentang waktu. Ujian bahasa Korea dari tanggal 1 sampai tanggal 5 Maret.
+와 dipakai setelah vokal ('dengan'); 과 setelah konsonan. Saya menonton film bersama teman.
+과 dipakai setelah konsonan (ㅁ). Saya pergi ke sekolah bersama guru.
+빵 berakhiran konsonan, jadi 'dan' ditulis 과. Saya membeli roti dan susu.
+사과 berakhiran vokal, jadi 'dan' ditulis 와. Ada apel dan pisang.
+하고 berarti 'dengan/dan' dan tidak berubah bentuk. Saya tinggal bersama adik.
+하고 menghubungkan dua kata benda ('dan'). Ibu dan ayah ada di kampung halaman.
+Alat transportasi memakai (으)로; setelah vokal memakai 로. Saya pergi naik bus.
+Setelah konsonan ㄹ dipakai 로 (bukan 으로). Saya pergi ke kantor naik kereta bawah tanah.
+Alat transportasi memakai 로 setelah vokal. Saya datang naik sepeda.
+Alat/cara memakai (으)로; setelah konsonan (selain ㄹ) dipakai 으로. Saya makan dengan tangan.
+Bahasa/alat memakai 로 setelah vokal. Saya berbicara dengan bahasa Korea.
+Arah memakai (으)로; 오른쪽 berakhiran konsonan ㄱ sehingga 으로. Silakan ke arah kanan.
+보다 berarti 'daripada' dan dipakai untuk perbandingan. Hari ini lebih dingin daripada kemarin.
+보다 menandai pembanding. Kereta bawah tanah lebih cepat daripada bus.
+보다 menandai pembanding. Kakak lebih tinggi daripada saya.
+Setelah konsonan dipakai 이에요. Saya adalah pelajar.
+Setelah vokal dipakai 예요. Beliau adalah dokter.
+민수 berakhiran vokal, jadi 예요. Nama saya Minsu.
+가방 berakhiran konsonan (ㅇ), jadi 이에요. Ini adalah tas.
+친구 berakhiran vokal, jadi 예요. Orang itu adalah teman saya.
+한국 berakhiran konsonan, jadi 이에요. Di sini adalah Korea.
+Bentuk negatif 'bukan' adalah N이/가 아니에요; 의사 berakhiran vokal sehingga 가. Saya bukan dokter.
+책 berakhiran konsonan, jadi N이 아니에요. Ini bukan buku.
+사람 berakhiran konsonan, jadi 이 아니에요. Saya bukan orang Korea.
+Bentuk 'bukan' yang benar adalah 아니에요 (bukan 안이에요 atau 아니예요). Saya bukan orang Korea.
+'Bukan' diungkapkan dengan 이/가 아니에요. Itu bukan payung saya.
+Karena harus membeli susu, artinya tidak ada: 없어요. 있다/없다 untuk keberadaan; 이에요/아니에요 untuk 'adalah/bukan'. Di kulkas tidak ada susu, jadi saya beli susu.
+Keluarga ada di Indonesia, jadi di Korea tidak ada: 없어요. Di Korea tidak ada keluarga. Keluarga ada di Indonesia.
+Kontras dengan '누나는 없어요', maka kakak laki-laki ada: 있어요. Saya punya satu kakak laki-laki. Kakak perempuan tidak ada.
+Benda yang dimiliki/ada ditandai 이/가 dengan 있다; 시계 berakhiran vokal sehingga 가. Saya punya jam.
+Subjek dari 없다 memakai 이/가; 에어컨 berakhiran konsonan sehingga 이. Di kantor tidak ada AC.
+Jawaban 'tidak' untuk 있어요 adalah 없어요 (bukan 안 있어요). A: Ada kamus? B: Tidak, tidak ada.
+여기 adalah kata tempat ('di sini') dan bisa diikuti 에; 이/그/저 harus diikuti kata benda. Silakan duduk di sini.
+이 ('ini') berdiri di depan kata benda; 이것/이거 adalah kata benda sendiri. Orang ini adalah teman saya.
+저기 ('di sana') adalah kata tempat; 저 harus diikuti kata benda. Toilet ada di sana.
+어디 dipakai untuk menanyakan tempat. Di mana toilet? Di sana.
+뭐 (무엇) dipakai untuk menanyakan benda atau nama. Siapa namamu? Minsu.
+누구 dipakai untuk menanyakan orang. Beliau siapa? Beliau guru kami.
+몇 dipakai untuk menanyakan jumlah/jam (몇 시). Hari ini mulai bekerja dari jam berapa? Dari jam sembilan.
+몇 + counter dipakai menanyakan jumlah. Keluarga Anda berapa orang? Empat orang.
+언제 dipakai untuk menanyakan waktu. Kapan ulang tahunmu? Tanggal 5 Mei.
+어디 + 에서 menanyakan tempat kegiatan. Anda bekerja di mana? Saya bekerja di rumah sakit.
+Benda dihitung dengan angka asli Korea + 개 (한 개). Di kulkas ada satu apel.
+Orang dihitung dengan angka asli + 명 (두 명). Di kelas ada dua murid.
+Jam memakai angka asli (세, bukan 삼) + 시. Sekarang jam tiga.
+Menit memakai angka Sino-Korea + 분 (십 분). Sekarang jam tiga lewat sepuluh menit.
+Uang memakai angka Sino-Korea + 원 (삼천 원). Apel ini harganya tiga ribu won.
+Buku dihitung dengan angka asli + 권 (세 권). Ada tiga buku.
+Minuman dalam gelas dihitung angka asli + 잔 (두 잔). Tolong dua gelas kopi.
+Hewan dihitung dengan angka asli + 마리 (네 마리). Ada empat ekor kucing.
+Usia memakai angka asli + 살 (세 살). Putri saya berusia tiga tahun.
+Hewan memakai counter 마리. Ada seekor ayam.
+Nomor lantai memakai angka Sino-Korea + 층 (삼 층). Kantornya di lantai tiga.
+마시다 + -아/어요 menjadi 마셔요 (시 + 어 → 셔). Artinya: 'Saya minum kopi setiap pagi.'
+Batang 가- berakhir vokal ㅏ, jadi 가 + 아요 melebur menjadi 가요. Artinya: 'Adik pergi ke sekolah.'
+덥다 adalah kata sifat ㅂ tidak beraturan: ㅂ berubah menjadi 우 sehingga 더워요. Artinya: 'Di musim panas benar-benar panas.'
+Vokal terakhir batang 먹- adalah ㅓ, jadi memakai -어요: 먹어요. Artinya: 'Saya makan makanan Korea.'
+오다 + 아요 melebur menjadi 와요. Artinya: 'Sekarang di luar hujan turun.'
+Batang 있- berakhir dengan vokal ㅣ (ㅓ-type), jadi memakai -어요: 있어요. Artinya: 'Perusahaan kami ada di Seoul.'
+Batang berakhir vokal (하-) memakai -ㅂ니다: 합니다. 합니까 adalah bentuk tanya. Artinya: 'Saya bekerja di pabrik.'
+Batang berakhir konsonan (읽-) memakai -습니다. -습니까 adalah kalimat tanya. Artinya: 'Para siswa membaca buku.'
+Batang berakhir vokal (타-) memakai -ㅂ니다: 탑니다. Artinya: 'Saya naik bus setiap hari.'
+Kalimat tanya sopan formal memakai -(스)ㅂ니까, dan 계시다 menjadi 계십니까. Artinya: 'Apakah guru ada di kelas?'
+춥다 berakhir konsonan, jadi memakai -습니다: 춥습니다. Artinya: 'Hari ini cuacanya dingin.'
+Untuk bertanya secara formal dengan 이다 dipakai 입니까 (입니다 adalah pernyataan). Artinya: 'Tas ini berapa harganya?'
+Batang berakhir konsonan (앉-) + -으세요 untuk permintaan sopan. Artinya: 'Bapak/Ibu guru, silakan duduk di sini.'
+Untuk orang yang dihormati dipakai kata honorifik 계시다 → 계세요. Artinya: 'Direktur sekarang ada di kantor.'
+Batang berakhir konsonan + -으세요 (honorifik). Artinya: 'Kakek membaca koran.'
+Batang berakhir vokal + -세요 (tanpa 으). Artinya: 'Ibu pergi ke pasar.'
+Batang berakhir ㄹ (살다) menghilangkan ㄹ sebelum -세요: 사세요. Artinya: 'Bapak/Ibu guru tinggal di mana?'
+Bentuk honorifik 먹다 adalah 드시다, sehingga menjadi 드세요. Artinya: 'Silakan makan yang banyak.'
+Larangan dibentuk dengan batang + -지 마세요. Artinya: 'Jangan merokok di sini.'
+Larangan: batang kata kerja + -지 마세요. Artinya: 'Jangan berbicara keras di kelas.'
+Larangan: 하다 + -지 마세요. Artinya: 'Jangan khawatir.'
+-지 마세요 harus langsung menempel pada batang kata kerja. Artinya: 'Jangan menutup pintu.'
+Larangan: batang + -지 마세요. Artinya: 'Jangan terlambat ke janji.'
+Keinginan: batang + -고 싶다; 싶다 + 어요 menjadi 싶어요. Artinya: 'Saya ingin bekerja di Korea.'
+Keinginan diri sendiri: batang + -고 싶어요. Artinya: 'Saya ingin menonton film di akhir pekan.'
+싶다 berakhir ㅣ sehingga memakai -어요: 싶어요. Artinya: 'Saya ingin belajar bahasa Korea.'
+Bentuk negatif: -고 싶지 않다, dan 않다 + 아요 menjadi 않아요. Artinya: 'Hari ini saya tidak ingin makan apa pun.'
+싶다 berakhir konsonan, jadi memakai -습니다: 싶습니다. Artinya: 'Saya ingin pulang kampung saat cuti.'
+Negasi 안 diletakkan di depan kata kerja. Artinya: 'Saya tidak makan daging.'
+Untuk 하다, 못 diletakkan sebelum 해요: 운전을 못 해요. Artinya: 'Saya tidak bisa menyetir. Saya tidak punya SIM.'
+안 + kata kerja: 안 가요 (가아요 melebur menjadi 가요). Artinya: 'Hari ini saya tidak pergi ke sekolah.'
+안 di depan kata sifat; 맵다 (ㅂ tidak beraturan) menjadi 매워요. Artinya: 'Makanan ini tidak pedas.'
+부르다 adalah 르 tidak beraturan: 부르 + 어요 → 불러요, dengan 못 di depan. Artinya: 'Tenggorokan saya sakit jadi tidak bisa menyanyi.'
+못 + kata kerja menyatakan tidak mampu; 읽- memakai -어요. Artinya: 'Karena tidak tahu bahasa Korea, saya tidak bisa membaca buku.'
+Masa lampau: 만나 + 았어요 melebur menjadi 만났어요 (ada 어제). Artinya: 'Kemarin saya bertemu teman.'
+오다 + 았어요 melebur menjadi 왔어요 (lampau, ada 지난주). Artinya: 'Minggu lalu saya datang ke Korea.'
+Vokal ㅗ pada 좋- memakai -았어요. Artinya: 'Kemarin cuacanya bagus.'
+하다 + 였어요 menjadi 했어요. Artinya: 'Kemarin saya banyak bekerja di kantor.'
+Vokal ㅏ pada 살- memakai -았어요: 살았어요. Artinya: 'Tahun lalu saya tinggal di Indonesia.'
+아프다: ㅡ hilang, jadi 아파 + ㅆ어요 → 아팠어요. Artinya: 'Minggu lalu badan saya sakit.'
+Rencana masa depan: batang berakhir vokal + -ㄹ 거예요. Artinya: 'Besok saya akan menonton film dengan teman.'
+쉬다 + -ㄹ 거예요 → 쉴 거예요. Artinya: 'Akhir pekan saya akan istirahat di rumah.'
+Batang berakhir konsonan + -을 거예요. Artinya: 'Besok malam kamu akan makan apa?'
+가다 + -ㄹ 거예요 → 갈 거예요 (masa depan). Artinya: 'Bulan depan saya akan pergi ke Korea.'
+오다 + -ㄹ 거예요 → 올 거예요. Artinya: 'Besok akan turun hujan.'
+Batang berakhir ㄹ hanya ditambah 거예요 tanpa ㄹ lagi: 살 거예요. Artinya: 'Mulai bulan depan saya akan tinggal di Seoul.'
+Alasan: 오다 + 아서 → 와서. Artinya: 'Karena hujan turun, saya di rumah.'
+아프다: ㅡ hilang lalu + 아서 → 아파서. Artinya: 'Karena perut sakit, saya minum obat.'
+-아/어서 juga menyatakan urutan perbuatan: 가다 + 아서 → 가서. Artinya: 'Saya pergi ke pasar lalu membeli apel.'
+맵다 (ㅂ tidak beraturan): ㅂ → 우 + 어서 → 매워서. Artinya: 'Karena terlalu pedas, saya tidak bisa makan.'
+Vokal ㅗ pada 좋- memakai -아서: 좋아서. Artinya: 'Karena lagu Korea bagus, saya sering mendengarkannya.'
+걸리다 + 어서 → 걸려서 (리 + 어 → 려). Artinya: 'Kemarin saya terkena flu sehingga tidak bisa pergi ke kantor.'
+Menyambung dua perbuatan: batang + -고 tanpa tambahan vokal. Artinya: 'Saya makan nasi lalu minum kopi.'
+Menyambung dua sifat: batang + -고. Artinya: 'Baju ini cantik dan murah.'
+-고 selalu menempel langsung pada batang. Artinya: 'Restoran ini makanannya enak dan harganya murah.'
+-고 menyambung perbuatan tanpa mengubah batang. Artinya: 'Hari ini saya membersihkan rumah dan juga mencuci baju.'
+Syarat: batang berakhir konsonan + -으면. Artinya: 'Kalau ada waktu, ayo pergi bersama.'
+Batang berakhir vokal + -면. Artinya: 'Kalau hujan, saya akan di rumah.'
+좋- berakhir konsonan, jadi + -으면. Artinya: 'Kalau cuacanya bagus, saya pergi ke gunung.'
+고프- berakhir vokal (ㅡ), jadi cukup -면. Artinya: 'Kalau lapar, silakan makan ini.'
+Batang berakhir vokal + -면 (르 tidak beraturan hanya muncul sebelum 아/어). Artinya: 'Kalau tidak tahu, tanyakan saja.'
+Batang berakhir ㄹ memakai -면 (bukan -으면). Artinya: 'Kalau jalannya jauh, naiklah taksi.'
+Kemampuan: -(으)ㄹ 수 있다. Artinya: 'Saya bisa berbicara bahasa Korea.'
+먹- berakhir konsonan, jadi -을 수 없다. Artinya: 'Saya tidak bisa makan makanan pedas.'
+Ketidakmampuan: batang vokal + -ㄹ 수 없다. Artinya: 'Hari ini sibuk jadi tidak bisa pergi bersama.'
+Batang berakhir konsonan + -을 수 있다. Artinya: 'Bolehkah/bisakah kita mengambil foto di sini?'
+-을 수 없어요 dengan 없다 + 어요. Artinya: 'Buku ini sulit sehingga tidak bisa dibaca.'
+부르다 berakhir vokal + -ㄹ 수 있다 → 부를 수 있어요. Artinya: 'Saya bisa menyanyikan lagu Korea.'
+Kewajiban: -아/어야 하다; 일어나 + 야 해요. Artinya: 'Besok saya harus bangun pagi.'
+Kewajiban: batang + -어야 하다. Artinya: 'Saya harus minum obat.'
+하다 + -아/어야 → 해야 해요. Artinya: 'Untuk bekerja di Korea, harus belajar bahasa Korea.'
+Vokal ㅓ pada 벗- memakai -어야 해요. Artinya: 'Di sini harus melepas sepatu.'
+오다 + 아야 → 와야 해요. Artinya: 'Harus datang ke kantor sampai jam sembilan.'
+Larangan: -(으)면 안 되다. Artinya: 'Tidak boleh mengambil foto di sini.'
+Batang berakhir konsonan + -으면 안 돼요. Artinya: 'Tidak boleh terlambat ke kantor.'
+Batang berakhir ㄹ + -면. Artinya: 'Tidak boleh berisik di perpustakaan.'
+Batang vokal + -면 안 돼요. Artinya: 'Setelah minum obat, tidak boleh minum alkohol.'
+Batang vokal + -면 안 돼요. Artinya: 'Saat bekerja tidak boleh melihat ponsel.'
+-지만 menempel langsung pada batang, menyatakan pertentangan. Artinya: 'Makanan ini pedas tetapi enak.'
+-지만 berarti 'tetapi'. Artinya: 'Saya belajar bahasa Korea tetapi masih sulit.'
+-지만 tidak pernah memakai 으/아/어. Artinya: 'Pekerjaannya berat tetapi gajinya banyak.'
+Lampau + -지만: 공부했- + 지만. Artinya: 'Kemarin saya belajar dengan rajin tetapi ujiannya sulit.'
+Ajakan: batang konsonan + -을까요?. Artinya: 'Bagaimana kalau kita makan siang bersama?'
+Batang vokal + -ㄹ까요?. Artinya: 'Bagaimana kalau kita menonton film bersama akhir pekan?'
+만나다 + -ㄹ까요? → 만날까요. Artinya: 'Di mana kita bertemu?'
+Batang berakhir ㄹ + -까요 (tanpa ㄹ tambahan). Artinya: 'Perlukah saya membuka jendela?'
+Permintaan: batang + -아/어 주세요; 하다 → 해 주세요. Artinya: 'Maaf, tolong katakan sekali lagi.'
+Vokal ㅕ/ㅓ pada 열- memakai -어 주세요. Artinya: 'Panas. Tolong bukakan pintu.'
+돕다 (ㅂ tidak beraturan) → 도와 주세요. Artinya: 'Tolong bantu saya.'
+쓰다: ㅡ hilang → 써 + 주세요. Artinya: 'Tolong tulis nama di sini.'
+Batang + -어 주세요 (vokal ㅣ memakai 어). Artinya: 'Tolong fotokan saya.'
+Sedang melakukan: kata kerja + -는 중이다. Artinya: 'Sekarang sedang rapat.'
+-는 중이다 dipakai untuk semua kata kerja; 중 berakhir konsonan jadi 이에요. Artinya: 'Saya sedang makan sekarang.'
+Kata kerja + -는 중이에요 = sedang. Artinya: 'Sekarang saya sedang belajar bahasa Korea.'
+Pola: -는 중이에요 'sedang'. Artinya: 'Ayah sekarang sedang menelepon.'
+듣다 (ㄷ tidak beraturan): ㄷ → ㄹ sebelum vokal: 들어요. Artinya: 'Saya mendengarkan musik setiap hari.'
+묻다 'bertanya' (ㄷ tidak beraturan): ㄷ → ㄹ sebelum vokal: 물어요. Artinya: 'Karena tidak tahu jalan, saya bertanya kepada orang-orang.'
+낫다 (ㅅ tidak beraturan): ㅅ hilang sebelum vokal: 나아요. Artinya: 'Kalau minum obat, flu cepat sembuh.'
+모르다 (르 tidak beraturan): 모르 + 아요 → 몰라요. Artinya: 'Saya tidak kenal orang itu.'
+고프다: ㅡ hilang, ㅗ ditambah -아서 → 고파서. Artinya: 'Karena lapar, saya makan nasi.'
+병원에 같이 가요 berarti 'pergi ke rumah sakit bersama'. 병원 = rumah sakit, 같이 = bersama.
+7시에 집에 가요 = 'pulang ke rumah pukul 7'. 회사 = kantor, 집 = rumah.
+비가 와요 = hujan turun, 우산을 가져오세요 = tolong bawa payung.
+아파요 berarti 'sakit'. 못 가요 = tidak bisa pergi.
+수업은 내일 9시예요 = pelajaran besok pukul 9. 늦지 마세요 = jangan terlambat.
+버스 정류장에 있어요 = ada di halte bus.
+식당에서 만나요 = bertemu di restoran. 저녁 = malam, 밥 = nasi/makan.
+선물이 정말 좋아요 = hadiahnya sangat bagus. 감사합니다 = terima kasih.
+지금 일해요 = sekarang sedang bekerja.
+오늘 공부해요 = hari ini belajar. 시험 = ujian.
+생일 축하해요 = selamat ulang tahun.
+돈이 없어요 = tidak punya uang; 만 원 = 10.000 won; 보내 주세요 = tolong kirimkan.
+24시간 = 24 jam, 매일 열어요 = buka setiap hari. 편의점 = minimarket.
+우유 1,500원 = susu 1.500 won. 빵 = roti.
+오늘은 쉬어요 = hari ini libur/tutup, 내일 오세요 = silakan datang besok.
+세일 50% = diskon 50 persen. 옷 가게 = toko pakaian.
+2층 = lantai 2, 화장실 = toilet.
+주차하지 마세요 = jangan parkir.
+출구 = pintu keluar, 왼쪽 = kiri.
+차 2,500원 adalah yang termurah. 커피 3,000원, 주스 3,500원.
+사과 3개 1,500원: 1.500 dibagi 3 buah = 500 won per buah.
+일요일 휴무 = hari Minggu libur. 영업시간 = jam buka.
+토요일 9시~1시 = Sabtu pukul 9 sampai pukul 1. 우체국 = kantor pos.
+병원 옆에 있어요 = ada di sebelah rumah sakit. 약국 = apotek.
+운동화 = sepatu olahraga, harganya 30,000원.
+책 2권 10,000원: dua buku 10.000 won, jadi satu buku 5.000 won.
+담배를 피우지 마세요 = jangan merokok.
+카드가 안 돼요 = kartu tidak bisa; 현금만 돼요 = hanya tunai.
+딸기 6,000원 = stroberi 6.000 won. 수박 = semangka.
+밤 10시에 문을 닫아요 = tutup pukul 10 malam.
+5번 버스는 병원에 가요 = bus nomor 5 pergi ke rumah sakit.
+다음 역 = stasiun berikutnya, 서울역 = Stasiun Seoul.
+5분 후에 와요 = datang 5 menit kemudian.
+공항 = bandara. 10번 버스를 타세요 = naiklah bus nomor 10.
+요금 = tarif; 1,500원 = 1.500 won.
+첫차 = kendaraan pertama; 아침 5시 30분 = pukul 5.30 pagi.
+내일부터 = mulai besok. 출발해요 = berangkat.
+내리는 문은 오른쪽 = pintu turun di sebelah kanan.
+은행이 있어요 = ada bank. 3번 출구 = pintu keluar nomor 3.
+전화하지 마세요 = jangan menelepon.
+물 무료 = air gratis.
+불고기 9,000원 paling mahal; 냉면 7,000원, 김밥 3,000원.
+밥 = nasi, 국 = sup, 김치 = kimchi. 점심 = makan siang.
+닭고기 = daging ayam. 오늘의 메뉴 = menu hari ini.
+따뜻한 커피 = kopi hangat/panas, 3,000원.
+한 그릇 8,000원, jadi dua mangkuk 16.000 won.
+일요일에 쉬어요 = libur pada hari Minggu.
+김밥 2줄 = kimbap 2 gulung. 라면 1개 = ramyeon 1 porsi.
+내일은 눈이 와요 = besok turun salju. 맑아요 = cerah (hari ini).
+영하 5도 = minus 5 derajat. 아주 추워요 = sangat dingin.
+흐리고 = berawan, 비가 와요 = hujan.
+30도, 많이 더워요 = sangat panas. 여름 = musim panas.
+바람이 불어요 = angin bertiup; 조금 추워요 = agak dingin.
+수요일 눈 = Rabu salju. 월요일 비 = Senin hujan, 화요일 맑음 = Selasa cerah.
+날씨가 좋아요 = cuaca bagus, 공원에 가요 = pergi ke taman.
+겨울 = musim dingin. 좋아해요 = suka.
+화요일 2시 병원 = Selasa pukul 2 ke rumah sakit. 한국어 = bahasa Korea (Senin).
+2층 회의실 = ruang rapat lantai 2. 회의 = rapat.
+12월 20일 = 20 Desember, 오후 2시 = pukul 2 siang. 예약 = janji/reservasi.
+점심 12시 = makan siang pukul 12.
+월 = Senin, 수 = Rabu, 금 = Jumat; 저녁 7시 = pukul 7 malam.
+일요일에 교회에 가요 = hari Minggu pergi ke gereja.
+은행 = bank, 시장 = pasar, 집 청소 = bersih-bersih rumah.
+휴일 = hari libur; 일하지 않아요 = tidak bekerja.
+신분증 = kartu identitas; 가져오세요 = tolong bawa.
+밤 10시부터 = mulai pukul 10 malam; 아침 6시까지 = sampai pukul 6 pagi.
+우리 집이에요 = di rumah kami. 생일 파티 = pesta ulang tahun.
+결혼식 = upacara pernikahan.
+다음 주 금요일 저녁 = Jumat minggu depan malam. 우리 집에서 = di rumah kami.
+회사 앞 식당 = restoran di depan kantor. 회식 = makan bersama rekan kerja.
+음식은 무료예요 = makanannya gratis.
+도시락 = bekal makanan. 소풍 = piknik.
+친구와 = dengan teman. 재미있었어요 = menyenangkan.
+친절했어요 = ramah. 처음 = pertama kali.
+과일을 샀어요 = membeli buah. 맛있었어요 = enak.
+지금 자요 = sekarang tidur. 힘들었어요 = melelahkan.
+한국 음식을 좋아해요 = suka makanan Korea.
+아침 6시에 일어났어요 = bangun pukul 6 pagi.
+어려웠어요 = sulit, 그렇지만 재미있었어요 = tetapi menyenangkan.
+보고 싶어요 = rindu. 가족 = keluarga.
+집에서 영화를 봤어요 = menonton film di rumah. 비가 왔어요 = hujan turun.
+사진을 찍었어요 = mengambil foto. 산 = gunung.
+이름 = nama: 김민수 (Kim Minsu).
+전화번호 = nomor telepon: 010-9876-5432.
+직업 = pekerjaan: 회사원 = karyawan perusahaan. 나이 28살 = umur 28 tahun.
+주소 = alamat: 부산시 = kota Busan.
+성별 = jenis kelamin; 여 = perempuan. 생일 3월 2일 = ulang tahun 2 Maret.
+생일: 5월 10일 = ulang tahun 10 Mei.
+기숙사 = asrama; 밤 11시에 닫아요 = ditutup pukul 11 malam.
+물이 안 나와요 = air tidak keluar, 오전 9시부터 12시까지 = pukul 9 sampai 12 pagi/siang.
+쓰레기 = sampah, 월요일 = Senin, 목요일 = Kamis.
+엘리베이터가 고장 = lift rusak; 계단을 이용하세요 = gunakan tangga.
+방에서 요리하지 마세요 = jangan masak di kamar; 주방에서 하세요 = lakukan di dapur.
+관리비 = biaya pengelolaan; 매달 = setiap bulan; 5일까지 = sampai tanggal 5.
+조용히 하세요 = tolong tenang. 밤 10시 이후 = setelah pukul 10 malam.
+방 청소 = pembersihan kamar, 오전 10시 = pukul 10 pagi.
+택배 = paket; 경비실 = pos satpam.
+문 앞에 놓았어요 = menaruhnya di depan pintu.
+30분 후에 도착해요 = tiba 30 menit kemudian. 배달 = pengantaran.
+내일 오후에 와요 = datang besok siang/sore. 집에 계세요? = apakah Anda ada di rumah?
+안전모를 쓰세요 artinya 'Pakailah helm pengaman'. 안전모 = helm pengaman, 쓰다 = memakai (di kepala).
+-지 마세요 = jangan. 기계 앞에서 전화하지 마세요 = Jangan menelepon di depan mesin.
+비상구 = pintu darurat. 물건을 놓지 마세요 = Jangan menaruh barang.
+장갑 = sarung tangan, 끼다 = memakai (di tangan). 장갑을 끼고 일하세요 = Bekerjalah dengan memakai sarung tangan.
+기계가 켜져 있어요 = mesin sedang menyala. 손을 넣지 마세요 = Jangan memasukkan tangan.
+불이 나면 = jika terjadi kebakaran. 비상구로 나가세요 = keluarlah lewat pintu darurat.
+엘리베이터를 타지 마세요 = jangan naik lift. 계단으로 가세요 = pergilah lewat tangga (계단).
+안전화 = sepatu pengaman, 신다 = memakai (di kaki).
+바닥 = lantai, 젖어 있어요 = basah. 조심하세요 = hati-hati.
+담배를 피우다 = merokok. 위험합니다 = berbahaya.
+전원을 끄세요 = matikan listrik/daya. 끄다 = mematikan.
+혼자 = sendirian, 같이 = bersama. 무거운 물건 = barang berat.
+다치다 = terluka. 빨리 = cepat. 사장님에게 말하세요 = katakan kepada bos.
+사고 = kecelakaan, 바로 = langsung, 반장님 = kepala regu/mandor.
+먼지 = debu, 마스크 = masker. 먼지가 많아요 = banyak debu.
+고장 = rusak. 쓰지 마세요 = jangan dipakai.
+소화기 = alat pemadam api (APAR). 문 옆 = di samping pintu.
+출입 금지 = dilarang masuk. 일하는 사람만 = hanya orang yang bekerja.
+뜨겁다 = panas. 만지지 마세요 = jangan menyentuh.
+소리 = suara, 크다 = keras/besar. 귀마개 = penyumbat/penutup telinga.
+치우다 = menyingkirkan/membereskan. Barang di depan 비상구 menghalangi jalan keluar.
+Di Korea, 119 adalah nomor darurat pemadam kebakaran dan ambulans. 전화하세요 = teleponlah.
+모이는 곳 = tempat berkumpul. 공장 앞 마당 = halaman depan pabrik.
+부터 = dari, 까지 = sampai. 오후 5시 = jam 5 sore.
+12시부터 1시까지 = dari jam 12 sampai jam 1, jadi 1 jam. 점심시간 = waktu makan siang.
+토요일은 일합니다 = hari Sabtu bekerja. 일요일은 쉽니다 = hari Minggu libur.
+조 = regu/shift, 낮 = siang, 밤 = malam. B조 = 밤 근무.
+야간 근무 = kerja shift malam. 밤 10시 = jam 10 malam.
+야근이 없습니다 = tidak ada lembur. 퇴근하다 = pulang kerja.
+회의 = rapat. 아침 8시 50분 = jam 8.50 pagi. 사무실 = kantor.
+휴게 시간 = waktu istirahat. 3시부터 3시 15분까지 = 15 menit.
+월요일 = Senin, 아침 = pagi. 안전 교육 = pendidikan keselamatan.
+추석 = Chuseok (hari raya panen Korea). 회사가 쉽니다 = perusahaan libur. 3일 = 3 hari.
+휴일 = hari libur. 일하지 않아요 = tidak bekerja.
+다음 주부터 = mulai minggu depan. 바뀌다 = berubah. 시작하다 = mulai.
+이번 주 = minggu ini, 다음 주 = minggu depan. 밤 근무 = kerja malam.
+26일부터 일합니다 = mulai bekerja dari tanggal 26. 25일 휴일 = tanggal 25 libur.
+늦다 = terlambat. 늦지 마세요 = jangan terlambat.
+밤 10시부터 아침 6시까지 = dari jam 10 malam sampai jam 6 pagi.
+월급날 = hari gajian, 매달 = setiap bulan. 25일 = tanggal 25.
+야근 = lembur. 더 = lebih. 돈을 더 줍니다 = memberi uang lebih.
+은행 = bank, 통장 = buku rekening. 보내다 = mengirim.
+한 시간에 만 원 = 10.000 won per jam. 시간 = jam (durasi).
+휴일 수당 = tunjangan kerja hari libur. 일하면 = jika bekerja.
+25일이 아니고 26일에 = bukan tanggal 25, tetapi tanggal 26.
+야근 시간 = waktu lembur, 2시간 = 2 jam. 수당 = tunjangan/upah tambahan.
+틀리다 = salah. 물어보다 = bertanya. 사무실에서 = di kantor.
+방 값 = biaya kamar. 10만 원 = 100.000 won. 빼다 = mengurangi/memotong.
+근로 계약서 = kontrak kerja. 하루 8시간 = 8 jam sehari.
+계약 기간 = jangka waktu kontrak. 1년 = 1 tahun.
+일주일에 5일 = 5 hari seminggu. 쉬다 = istirahat/libur.
+매달 = tiap bulan, 은행으로 = lewat bank.
+점심시간 1시간 = istirahat makan siang 1 jam. 휴게 시간 30분 = waktu istirahat tambahan 30 menit.
+쉬는 날 = hari libur. 설날 = Tahun Baru Korea, 추석 = Chuseok.
+일하는 곳 = tempat kerja. 부산 공장 = pabrik di Busan.
+시작하고 = mulai dan, 끝납니다 = selesai. 아침 9시 = jam 9 pagi.
+휴가 = cuti. 1년에 = dalam setahun. 15일 = 15 hari.
+아프다 = sakit. 먼저 = lebih dulu. 말하다 = berkata/memberi tahu.
+매주 = setiap minggu. 쉬는 날 = hari libur.
+이후 = setelah. 조용히 하세요 = tenanglah/jangan berisik.
+기숙사 = asrama. 요리하다 = memasak. 부엌 = dapur.
+청소 = bersih-bersih. 일요일에 = pada hari Minggu.
+외부 사람 = orang luar. -ㄹ 수 없습니다 = tidak bisa/tidak boleh.
+쓰레기 = sampah, 버리다 = membuang. 종류별로 나누다 = memisahkan menurut jenis.
+나갈 때 = saat keluar. 불을 끄다 = mematikan lampu.
+세탁기 = mesin cuci. 7시부터 10시까지 = dari jam 7 sampai jam 10.
+문을 잠그다 = mengunci pintu. 밤 12시 = jam 12 malam.
+술 = minuman keras, 마시다 = minum. -지 마세요 = jangan.
+2명 = 2 orang. 같이 쓰다 = memakai bersama.
+불이 날 수 있어요 = bisa terjadi kebakaran. 쓰지 마세요 = jangan dipakai.
+로비 = lobi. 만나다 = bertemu. 방에는 들어올 수 없습니다 = tidak boleh masuk kamar.
+상자 = kotak, 넣다 = memasukkan. 물건 = barang.
+일찍 = lebih awal. 7시까지 = paling lambat jam 7.
+청소하다 = membersihkan, 쓰레기를 버리다 = membuang sampah.
+천천히 = pelan-pelan. 급하지 않아요 = tidak mendesak.
+모르면 = jika tidak tahu. 물어보세요 = bertanyalah. 혼자 = sendirian.
+가져가다 = membawa pergi. 2층 = lantai 2.
+잠깐 = sebentar. 10분 후에 = 10 menit kemudian. 다시 = lagi.
+물건이 많아요 = barangnya banyak. 빨리 = cepat.
+끝나면 = jika selesai. 손을 씻다 = mencuci tangan.
+위험한 약 = bahan kimia berbahaya. 만지다 = menyentuh.
+작업 전에 = sebelum bekerja. 확인하다 = memeriksa. 문제 = masalah.
+공구 = alat kerja. 제자리 = tempat semula. 놓다 = menaruh.
+사장님 = bos/direktur. 내일 = besok. 옵니다 = datang.
+색깔별로 = menurut warna. 빨간색 = merah. 왼쪽 = kiri.
+사고 보고서 = laporan kecelakaan. 다친 곳 = bagian yang terluka. 손 = tangan.
+발 = kaki. 병원 = rumah sakit. 갔습니다 = pergi (lampau).
+어제 = kemarin. 사고가 나다 = terjadi kecelakaan. 다쳤습니다 = terluka.
+병원 = rumah sakit. 도와주다 = membantu. 회사 = perusahaan.
+응급 상자 = kotak pertolongan pertama. 사무실에 있습니다 = ada di kantor.
+다쳤어요 = terluka. 못 해요 = tidak bisa melakukan.
+피 = darah. 누르다 = menekan. 부르다 = memanggil.
+냄새가 나다 = tercium bau. 열다 = membuka. 밖으로 나가다 = keluar.
+오른쪽 = kanan. 이 문은 비상구가 아닙니다 = pintu ini bukan pintu darurat.
+화재 훈련 = latihan kebakaran. 오늘 오후 2시 = hari ini jam 2 siang.
+교육을 받다 = menerima pelatihan. -만 = hanya. 쓸 수 있습니다 = boleh/bisa memakai.
+설명서 = buku petunjuk. 쓰기 전에 = sebelum memakai.
+빨간 = merah, 초록 = hijau. 멈춤 = berhenti, 시작 = mulai.
+멈추다 = berhenti. 고치다 = memperbaiki. 혼자 = sendirian.
+작업 중 = sedang bekerja. 휴대폰 = ponsel.
+Halo? Saya Minsu. Senang bertemu dengan Anda. Nama yang disebut adalah 민수 (Minsu).
+Saya orang Indonesia. Bukan orang Korea. Jadi pembicara berasal dari Indonesia.
+Saya bekerja di pabrik. Saya karyawan perusahaan. 공장 berarti pabrik.
+Terima kasih. Selamat tinggal (kepada yang tinggal). 감사합니다 = terima kasih, 안녕히 계세요 = ucapan berpamitan.
+Maaf. Saya terlambat. 늦었어요 berarti terlambat.
+Selamat tidur. Sampai bertemu besok. 내일 berarti besok.
+Siapa namamu? Nama saya Maria. 이름이 뭐예요? adalah pertanyaan tentang nama.
+Umurmu berapa? Saya berumur dua puluh lima tahun. 스물다섯 = 25.
+Senang berkenalan (pertama kali bertemu). Mohon bantuannya. 처음 뵙겠습니다 dipakai saat bertemu pertama kali.
+Anda datang dari mana? Saya datang dari Vietnam. 베트남 = Vietnam.
+Sudah lama tidak bertemu. Apakah Anda baik-baik saja? 잘 지냈어요? menanyakan kabar.
+Selamat ulang tahun! Terimalah hadiah ini. 생일 축하해요 = selamat ulang tahun.
+Apel ini berapa harganya? Tiga ribu won. 삼천 = 3.000.
+Satu susu harganya dua ribu won. 이천 = 2.000.
+Tas ini lima puluh ribu won. 오만 = 50.000 (오 = 5, 만 = 10.000).
+Terlalu mahal. Tolong beri harga lebih murah. 싸게 = murah.
+Ada kaos warna merah? Tolong yang ukuran besar. 빨간색 = merah, 큰 = besar.
+Saya akan membayar dengan kartu. 카드 = kartu, 계산하다 = membayar.
+Saya tidak punya uang tunai. Bisa pakai kartu? 현금 = uang tunai.
+Toko sepatu di mana? Ada di lantai dua. 이 층 = lantai 2.
+Tolong beri dua pisang. Totalnya berapa? 두 개 = dua buah.
+Maaf. Celana itu tidak ada. 없어요 = tidak ada.
+Topi ini 10.000 won. Topi itu 20.000 won. Jadi topi ini lebih murah.
+Tolong berikan struk. 영수증 = struk/kuitansi.
+Apakah Anda perlu kantong plastik? Ya, tolong beri. 봉지 = kantong plastik.
+Saya membeli sayuran di pasar. Harganya lima ribu won. 야채 = sayuran.
+Selain ini, ada warna lain? 다른 색 = warna lain.
+Tolong dua porsi sup kimchi (김치찌개). 두 개 = dua.
+Tolong beri saya air. 물 = air.
+Tolong buat tidak pedas. 맵지 않게 = tidak pedas.
+Tolong dibungkus. Saya akan makan di rumah. 포장 = bungkus.
+Tolong perlihatkan daftar menu. 메뉴판 = daftar menu.
+Bibimbap enak. Tetapi agak pedas. 맛있어요 = enak, 매워요 = pedas.
+Saya akan minum kopi. Teman saya akan minum teh. 차 = teh.
+Saya lapar. Ayo pergi makan. 배고파요 = lapar.
+Selamat makan! Sungguh enak! 맛있어요 = enak.
+Tidak ada sendok. Tolong beri satu lagi. 숟가락 = sendok.
+Tolong hitungkan. Berapa totalnya? 계산 = pembayaran/tagihan.
+Saya tidak bisa makan daging. Tolong sayuran saja. 고기 = daging.
+Saya makan ramyeon saat makan siang. 점심 = makan siang, 라면 = mi instan.
+Saya haus. Mau minum jus? 목말라요 = haus, 주스 = jus.
+Restoran ini buka pukul sepuluh. 열 시 = jam 10.
+Sekarang pukul tiga lewat tiga puluh menit. 세 시 삼십 분 = 3.30.
+Pelajaran dimulai pukul sembilan. 아홉 = 9.
+Hari ini tanggal 13 Desember. 십이월 = Desember, 십삼 일 = tanggal 13.
+Besok hari Sabtu. Saya tidak pergi ke kantor. 토요일 = Sabtu.
+Ulang tahun saya tanggal 5 Mei. 오월 = Mei.
+Saya bangun pukul enam pagi. 여섯 시 = jam 6.
+Kemarin hari Minggu. Jadi hari ini Senin.
+Rapat pukul dua siang. 오후 = siang/sore, 두 시 = jam 2.
+Jam berapa pulang kerja? Saya pulang pukul enam sore. 퇴근 = pulang kerja.
+Kita bertemu hari Senin minggu depan. 다음 주 = minggu depan.
+Sekarang pukul dua belas. Waktu makan siang. 점심시간 = jam makan siang.
+Saya akan menelepon satu jam lagi. 한 시간 후 = satu jam kemudian.
+Saya tidur setiap malam pukul sembilan. 매일 = setiap hari.
+Kami pergi ke Korea pada bulan April. 사월 = April.
+Stasiun subway di mana? Ada di depan sana. 앞 = depan.
+Jalanlah lurus. Lalu belok ke kanan. 똑바로 = lurus, 오른쪽 = kanan.
+Halte bus ada di sebelah bank. 옆 = samping.
+Apakah bus ini pergi ke balai kota? 시청 = balai kota.
+Naiklah taksi. Tempatnya sangat jauh. 멀어요 = jauh.
+Perjalanan sampai bandara memakan waktu satu jam. 걸려요 = memakan waktu.
+Turunlah di stasiun berikutnya. 다음 역 = stasiun berikutnya.
+Pergilah ke kiri. Ada kantor pos. 왼쪽 = kiri, 우체국 = kantor pos.
+Dari sekolah ke rumah berjalan kaki sepuluh menit. 걸어서 = dengan berjalan kaki.
+Saya tidak tahu jalan. Tolong bantu saya. 길 = jalan, 도와주세요 = tolong bantu.
+Saya pergi ke kantor naik sepeda. 자전거 = sepeda.
+Apakah dekat dari sini? Tidak, jauh. 가까워요 = dekat, 멀어요 = jauh.
+Tolong satu tiket kereta. Sampai Busan. 부산 = Busan.
+Naiklah jalur 2. Turun di stasiun Gangnam. 강남역 = stasiun Gangnam.
+Halo? Apakah Minsu ada? 여보세요 dipakai saat menelepon.
+Bisakah kita bicara sekarang? Ya, tidak apa-apa. 통화 = bicara lewat telepon.
+Sebentar ya. Sekarang saya sedang rapat. 회의 중 = sedang rapat.
+Berapa nomor teleponnya? 010-1234-5678. 공 = 0, 일 = 1, 이 = 2, 삼 = 3, 사 = 4, 오 = 5, 육 = 6, 칠 = 7, 팔 = 8.
+Maaf. Saya salah menelepon. 잘못 걸었어요 = salah sambung.
+Sekarang saya sibuk. Nanti saya telepon lagi. 나중에 = nanti.
+Suaranya tidak terdengar. Tolong katakan lagi. 다시 = lagi.
+Saya sudah mengirim SMS. Tolong periksa. 문자 메시지 = pesan teks.
+Hari ini turun hujan. Bawalah payung. 비 = hujan, 우산 = payung.
+Hari ini terlalu panas. 더워요 = panas.
+Pada musim dingin banyak turun salju. Sangat dingin. 눈 = salju, 추워요 = dingin.
+Besok cuacanya bagus. Cerah. 맑아요 = cerah.
+Angin bertiup kencang. Agak dingin. 바람 = angin.
+Kemarin berawan. Hari ini cerah. 흐렸어요 = berawan, 맑아요 = cerah.
+Musim panas di Korea panas dan banyak hujan. 여름 = musim panas.
+Keluarga kami empat orang: ayah, ibu, adik, dan saya. 네 명 = empat orang.
+Saya punya satu adik laki-laki. 남동생 = adik laki-laki.
+Ibu saya bekerja di pasar. 어머니 = ibu, 시장 = pasar.
+Ayah saya sekarang ada di kampung halaman. 고향 = kampung halaman.
+Saya sudah menikah. Saya punya dua anak. 아이 = anak.
+Nenek tahun ini berumur tujuh puluh tahun. 칠십 = 70.
+Kakak laki-laki saya karyawan. Kakak perempuan saya pelajar. 오빠 = kakak laki-laki.
+Mau makan bersama besok malam? 저녁 = malam/sore, 같이 = bersama.
+Maaf. Besok saya ada janji. 약속 = janji.
+Datanglah ke rumah kami hari Sabtu. 우리 집 = rumah kami.
+Baik! Kita bertemu jam berapa? 몇 시 = jam berapa.
+Saya sudah membuat janji di rumah sakit. Hari Jumat pukul sepuluh pagi. 오전 = pagi.
+Mau pergi menonton film? Ya, boleh. 영화 = film.
+Kita bertemu di depan stasiun. Jangan terlambat. 늦지 마세요 = jangan terlambat.
+Akhir pekan Anda ngapain? Saya bertemu teman. 주말 = akhir pekan.
+Artinya: "Pakailah helm keselamatan." Jawaban benar: Memakai helm keselamatan. 안전모 berarti helm keselamatan dan 쓰세요 berarti pakailah.
+Artinya: "Matikan mesinnya." Jawaban benar: Mematikan mesin. 끄세요 berarti matikan.
+Artinya: "Nyalakan mesinnya." Jawaban benar: Menyalakan mesin. 켜세요 berarti nyalakan.
+Artinya: "Hati-hati. Lantainya licin." Jawaban benar: Lantainya licin. 바닥 berarti lantai dan 미끄러워요 berarti licin.
+Artinya: "Jangan masuk ke sini." Jawaban benar: Jangan masuk ke sini. 들어가지 마세요 berarti jangan masuk.
+Artinya: "Besok hari libur." Jawaban benar: Besok hari libur. 휴일 berarti hari libur.
+Artinya: "Hari ini kami lembur." Jawaban benar: Hari ini lembur malam. 야근 berarti lembur malam.
+Artinya: "Hari gajian tanggal 25." Jawaban benar: Tanggal 25. 이십오 일 berarti tanggal 25.
+Artinya: "Waktu makan siang jam dua belas." Jawaban benar: Jam 12. 열두 시 berarti jam 12.
+Artinya: "Kepala saya sakit. Saya pergi ke rumah sakit." Jawaban benar: Kepalanya sakit. 머리 berarti kepala dan 아파요 berarti sakit.
+Artinya: "Perut saya sakit. Tolong beri saya obat." Jawaban benar: Obat. 약 berarti obat dan 주세요 berarti tolong beri.
+Artinya: "Bos, tolong bantu saya." Jawaban benar: Meminta tolong kepada bos. 도와주세요 berarti tolong bantu saya.
+Artinya: "Maaf. Saya terlambat." Jawaban benar: Minta maaf karena terlambat. 죄송합니다 berarti maaf dan 늦었어요 berarti terlambat.
+Artinya: "Pekerjaan sudah selesai. Saya pulang." Jawaban benar: Pulang ke rumah. 끝났어요 berarti sudah selesai dan 집에 가요 berarti pulang.
+Artinya: "Kita istirahat jam sepuluh." Jawaban benar: Jam 10. 열 시 berarti jam 10.
+Artinya: "Silakan duduk di sini." Jawaban benar: Duduk di sini. 앉으세요 berarti silakan duduk.
+Artinya: "Minumlah banyak air." Jawaban benar: Minum banyak air. 물 berarti air dan 마시세요 berarti minumlah.
+Artinya: "Cepat kemari." Jawaban benar: Datang dengan cepat. 빨리 berarti cepat.
+Artinya: "Kerjakan pelan-pelan saja." Jawaban benar: Mengerjakan dengan pelan-pelan. 천천히 berarti pelan-pelan.
+Artinya: "Tolong lakukan sekali lagi." Jawaban benar: Tolong lakukan lagi. 다시 berarti lagi.
+Artinya: "Tunggu sebentar." Jawaban benar: Menunggu sebentar. 잠깐만 berarti sebentar dan 기다리세요 berarti tunggulah.
+Artinya: "Tangan saya terluka. Berdarah." Jawaban benar: Tangannya terluka dan berdarah. 손 berarti tangan, 다쳤어요 terluka, 피 darah.
+Artinya: "Saya demam. Saya kena flu." Jawaban benar: Demam dan terkena flu. 열이 나요 berarti demam dan 감기 berarti flu.
+Artinya: "Jangan merokok di asrama." Jawaban benar: Dilarang merokok di asrama. 기숙사 berarti asrama, 담배 rokok, 피우지 마세요 jangan merokok.
+Artinya: "Pintu ditutup jam sebelas malam." Jawaban benar: Jam 11 malam. 열한 시 berarti jam 11.
+Artinya: "Bersihkan kamarnya." Jawaban benar: Membersihkan kamar. 청소하세요 berarti bersihkan.
+Artinya: "Matikan lampunya." Jawaban benar: Mematikan lampu. 불 berarti lampu (atau api) dan 끄세요 berarti matikan.
+Artinya: "Tutup pintunya." Jawaban benar: Menutup pintu. 문 berarti pintu dan 닫으세요 berarti tutup.
+Artinya: "Tolong buka jendelanya." Jawaban benar: Tolong buka jendela. 창문 berarti jendela dan 열어 주세요 berarti tolong buka.
+Artinya: "Minum obat tiga kali sehari." Jawaban benar: Tiga kali. 하루에 berarti per hari dan 세 번 berarti tiga kali.
+Artinya: "Rumah sakit di mana?" Jawaban benar: Letak rumah sakit. 어디예요 berarti di mana.
+Artinya: "Apoteknya ada di sana." Jawaban benar: Apotek ada di sana. 약국 berarti apotek dan 저기 berarti di sana.
+Artinya: "Datanglah besok pagi sampai jam delapan." Jawaban benar: Jam 8 pagi. 여덟 시 berarti jam 8.
+Artinya: "Hari ini pekerjaannya banyak." Jawaban benar: Pekerjaan hari ini banyak. 일 berarti pekerjaan dan 많아요 berarti banyak.
+Artinya: "Hari ini tidak ada pekerjaan. Istirahatlah." Jawaban benar: Hari ini tidak ada pekerjaan, silakan istirahat. 없어요 berarti tidak ada dan 쉬세요 berarti istirahatlah.
+Artinya: "Apakah hari Sabtu juga bekerja?" Jawaban benar: Apakah bekerja pada hari Sabtu juga. 토요일 berarti hari Sabtu dan 일해요 berarti bekerja.
+Artinya: "Hari Minggu kami libur." Jawaban benar: Hari Minggu. 일요일 berarti hari Minggu dan 쉬어요 berarti istirahat/libur.
+Artinya: "Pakailah sarung tangan." Jawaban benar: Memakai sarung tangan. 장갑 berarti sarung tangan.
+Artinya: "Pakailah masker." Jawaban benar: Memakai masker. 마스크 berarti masker.
+Artinya: "Panas. Jangan disentuh." Jawaban benar: Jangan menyentuh karena panas. 뜨거워요 berarti panas dan 만지지 마세요 berarti jangan disentuh.
+Artinya: "Berat. Mari kita angkat bersama." Jawaban benar: Ini berat, mari angkat bersama. 무거워요 berarti berat dan 같이 berarti bersama.
+Artinya: "Ini bagaimana caranya?" Jawaban benar: Cara melakukan ini. 어떻게 berarti bagaimana.
+Artinya: "Saya tidak mengerti. Tolong katakan lagi." Jawaban benar: Tolong katakan lagi karena belum mengerti. 이해 못 했어요 berarti tidak mengerti.
+Artinya: "Terjadi kecelakaan! Cepat kemari!" Jawaban benar: Terjadi kecelakaan. 사고 berarti kecelakaan.
+Artinya: "Ada kebakaran! Keluarlah!" Jawaban benar: Terjadi kebakaran, harus keluar. 불이 났어요 berarti terjadi kebakaran dan 나가세요 berarti keluarlah.
+Artinya: "Tolong panggilkan ambulans." Jawaban benar: Tolong panggil ambulans. 구급차 berarti ambulans.
+Artinya: "Bos sedang tidak ada sekarang." Jawaban benar: Bos sedang tidak ada. 안 계세요 berarti tidak ada (bentuk hormat).
+Artinya: "Besok ada rapat." Jawaban benar: Besok ada rapat. 회의 berarti rapat.
+Artinya: "Saya sudah menerima gaji." Jawaban benar: Dia menerima gaji. 월급 berarti gaji bulanan dan 받았어요 berarti sudah menerima.
+Artinya: "Kenapa terlambat? Busnya datang terlambat." Jawaban benar: Busnya datang terlambat. 버스 berarti bus dan 늦게 왔어요 berarti datang terlambat.
+Artinya: "Mana yang sakit? Pinggang saya sakit." Jawaban benar: Pinggang. 허리 berarti pinggang.
+Artinya: "Gigi saya sakit. Saya pergi ke dokter gigi." Jawaban benar: Gigi. 이 berarti gigi dan 치과 berarti dokter gigi.
+Artinya: "Mata saya sakit." Jawaban benar: Mata. 눈 berarti mata.
+Artinya: "Tenggorokan saya sakit. Saya minum air hangat." Jawaban benar: Tenggorokan atau leher. 목 berarti leher/tenggorokan.
+Artinya: "Mulai jam berapa? Mulai jam sembilan." Jawaban benar: Jam 9. 아홉 시 berarti jam 9 dan 시작해요 berarti mulai.
+Artinya: "Selesai jam berapa? Selesai jam enam." Jawaban benar: Jam 6. 여섯 시 berarti jam 6 dan 끝나요 berarti selesai.
+Artinya: "Hari ini bekerja dua jam lebih lama." Jawaban benar: Dua jam. 두 시간 berarti dua jam dan 더 berarti lebih/tambah.
+Artinya: "Kapan cutinya?" Jawaban benar: Kapan waktu cuti. 휴가 berarti cuti dan 언제 berarti kapan.
+Artinya: "Toilet di mana?" Jawaban benar: Letak toilet. 화장실 berarti toilet.
+Artinya: "Kantin ada di lantai satu." Jawaban benar: Lantai 1. 일 층 berarti lantai 1.
+Artinya: "Asrama ada di sebelah perusahaan." Jawaban benar: Di sebelah perusahaan. 옆에 berarti di samping.
+Artinya: "Mesin cuci ada di lantai dua." Jawaban benar: Lantai 2. 세탁기 berarti mesin cuci dan 이 층 berarti lantai 2.
+Artinya: "Pada malam hari harap tenang." Jawaban benar: Harus tenang di malam hari. 조용히 berarti dengan tenang.
+Artinya: "Teman tidak boleh datang ke kamar." Jawaban benar: Teman tidak boleh datang ke kamar. 안 돼요 berarti tidak boleh.
+Artinya: "Tidak boleh memotret di sini." Jawaban benar: Dilarang mengambil foto di sini. 사진 berarti foto dan 안 돼요 berarti tidak boleh.
+Artinya: "Jangan pakai HP saat bekerja." Jawaban benar: Dilarang memakai HP saat bekerja. 핸드폰 berarti HP.
+Artinya: "Cuci tangan sebelum makan." Jawaban benar: Mencuci tangan sebelum makan. 전에 berarti sebelum dan 씻으세요 berarti cuci.
+Artinya: "Letakkan kotaknya di sini." Jawaban benar: Meletakkan kotak di sini. 상자 berarti kotak dan 놓으세요 berarti letakkan.
+Artinya: "Tolong pindahkan kotak itu." Jawaban benar: Tolong pindahkan kotak itu. 옮겨 주세요 berarti tolong pindahkan.
+Artinya: "Mesin ini rusak." Jawaban benar: Mesin ini rusak. 고장 berarti rusak.
+Artinya: "Suara mesinnya aneh." Jawaban benar: Suara mesin terdengar aneh. 소리 berarti suara dan 이상해요 berarti aneh.
+Artinya: "Tekan tombolnya." Jawaban benar: Menekan tombol. 버튼 berarti tombol dan 누르세요 berarti tekan.
+Artinya: "Jangan tekan tombol merah." Jawaban benar: Merah. 빨간 berarti merah.
+Artinya: "Tekan tombol hijau." Jawaban benar: Hijau. 초록색 berarti hijau.
+Artinya: "Pintu darurat ada di sana." Jawaban benar: Pintu darurat ada di sana. 비상구 berarti pintu darurat.
+Artinya: "Terima kasih atas kerja kerasnya. Silakan pulang." Jawaban benar: Bos berterima kasih atas kerja keras dan menyuruh pulang. 수고했어요 berarti terima kasih atas kerja kerasnya dan 퇴근하세요 berarti silakan pulang kerja.
+Artinya: "Jam masuk kerja adalah jam delapan pagi." Jawaban benar: Jam 8 pagi. 출근 berarti masuk kerja dan 아침 berarti pagi.
+Artinya: "Besok datanglah lebih awal." Jawaban benar: Datang lebih awal besok. 일찍 berarti lebih awal.
+Artinya: "Tidak boleh terlambat." Jawaban benar: Tidak boleh terlambat. 늦으면 berarti kalau terlambat dan 안 돼요 berarti tidak boleh.
+Artinya: "Hari ini hari gajian." Jawaban benar: Hari ini hari gajian. 월급날 berarti hari gajian.
+Artinya: "Gaji masuk ke rekening." Jawaban benar: Ke rekening bank. 통장 berarti buku rekening/rekening.
+Artinya: "Saya pergi ke bank. Saya mengirim uang." Jawaban benar: Untuk mengirim uang. 은행 berarti bank dan 돈을 보내요 berarti mengirim uang.
+Artinya: "Minum obat lalu istirahatlah." Jawaban benar: Minum obat lalu istirahat. 약을 먹고 berarti minum obat lalu dan 쉬세요 berarti istirahatlah.
+Artinya: "Setelah makan, minumlah obat." Jawaban benar: Setelah makan. 밥 먹고 berarti setelah makan.
+Artinya: "Minumlah obat sebelum tidur." Jawaban benar: Sebelum tidur. 자기 전에 berarti sebelum tidur.
+Artinya: "Sakit? Hari ini istirahatlah di rumah." Jawaban benar: Hari ini beristirahat di rumah karena sakit. 집에서 쉬세요 berarti istirahat di rumah.
+Artinya: "Bos, hari ini saya tidak bisa datang. Saya sakit." Jawaban benar: Tidak bisa datang karena sakit. 못 가요 berarti tidak bisa pergi dan 아파요 berarti sakit.
+Artinya: "Senin minggu depan adalah hari libur." Jawaban benar: Senin depan. 다음 주 berarti minggu depan dan 월요일 berarti hari Senin.
+Artinya: "Saya disuntik di rumah sakit." Jawaban benar: Dia disuntik di rumah sakit. 주사 berarti suntikan.
+Artinya: "Sudah makan siang? Belum, saya belum makan." Jawaban benar: Dia belum makan siang. 아직 안 먹었어요 berarti belum makan.
+Artinya: "Terima kasih. Saya makan ya." Jawaban benar: Berterima kasih sebelum makan. 잘 먹겠습니다 diucapkan sebelum makan.
+Artinya: "Senang berkenalan. Mohon bantuannya." Jawaban benar: Memperkenalkan diri dan memohon bantuan. 처음 뵙겠습니다 dipakai saat pertama bertemu.
+Artinya: "Halo. Saya karyawan baru." Jawaban benar: Dia adalah karyawan baru. 새 berarti baru dan 직원 berarti karyawan.
+Artinya: "Saya bisa sedikit bahasa Korea. Tolong bicara pelan-pelan." Jawaban benar: Tolong bicara pelan-pelan. 조금 berarti sedikit dan 천천히 berarti pelan-pelan.
+Artinya: "Bos memanggil. Pergilah ke kantor." Jawaban benar: Pergi ke kantor karena dipanggil bos. 부르세요 berarti memanggil dan 사무실 berarti kantor.
+Artinya: "Hari ini selesai lebih awal. Pulang kerja jam lima." Jawaban benar: Jam 5. 다섯 시 berarti jam 5 dan 퇴근 berarti pulang kerja.
+Artinya: "Minggu ini hari Minggu juga bekerja." Jawaban benar: Hari Minggu ini juga bekerja. 일요일에도 berarti hari Minggu juga.
+Artinya: "Pakailah sepatu keselamatan." Jawaban benar: Memakai sepatu keselamatan. 안전화 berarti sepatu keselamatan dan 신으세요 berarti pakailah (sepatu).
+Artinya: "Saya membeli obat di apotek." Jawaban benar: Dia membeli obat di apotek. 약국 berarti apotek, 약 obat, 사요 membeli.
+Artinya: "Waktu makan siang sudah selesai. Bekerjalah." Jawaban benar: Kembali bekerja karena istirahat sudah selesai. 끝났어요 berarti sudah selesai dan 일하세요 berarti bekerjalah.

@@ -1,0 +1,300 @@
+contract
+vacuum cleaner
+house next door
+landlord, homeowner
+text message
+to turn off
+to lock
+to wake up
+toothbrush
+to sleep
+clean
+password
+to tidy up
+roommate
+key
+dirty
+quiet, calm
+television
+mop
+broken
+subway
+around here, nearby
+train
+to enter
+letter (mail)
+community service center
+how do I get there?
+bookstore
+station
+ticket
+to transfer (vehicles)
+airplane
+post office
+last train/bus
+road, street
+building
+outside
+right side
+transportation card
+to pass, to go past
+entrance
+below, under
+traffic light
+inside
+bus
+intersection
+to depart
+bank
+embassy
+ATM
+immigration office
+school
+crosswalk
+library
+there
+taxi
+behind
+to deposit money
+park
+handling fee
+alien registration card
+front
+beside, next to
+to turn
+bankbook
+to exchange money
+straight
+to go
+to receive
+to wait
+stamp (postage)
+far
+to take (time)
+bicycle
+to ride, to get on
+between
+to stop, to stand
+bus stop
+to cross (the road)
+to go up
+department store, mall
+to walk
+to return, to go back
+transfer (change vehicles)
+to go down
+to drive
+movie theater
+to get lost
+to withdraw money
+to get off (a vehicle)
+bank account
+city hall
+to send money
+face
+surprised
+arm
+bored
+nose
+ear
+friendly
+shoulder
+stomachache
+pretty; cute
+registration
+different
+leg
+happy
+stomach, belly
+tooth
+many, a lot
+back (body)
+lonely
+eye
+worried
+finger
+hand
+nervous
+fever
+diarrhea
+fast
+flu; cold
+runny nose
+nurse
+patient
+examination; test
+easy
+long
+fun, enjoyable
+wound, injury
+hospital
+toothache
+embarrassed, shy
+head
+injection
+kind
+medical examination
+scared; scary
+cough
+doctor's prescription
+dentist
+to get hurt
+health insurance
+pharmacy
+surgery
+to vomit
+chest
+illness, disease
+busy
+to get better, to heal
+healthy
+medical check-up
+weak
+medicine
+happy; glad
+neck; throat
+angry
+waist, lower back
+short
+blood
+body
+fun; interesting
+small
+a little
+tall, high (objects)
+bad
+slow
+hard; tiring
+low
+light (weight)
+strong
+person in charge
+together
+tax
+company
+question
+boss, director
+to apply, to sign up
+to check
+foreman, team leader
+minimum wage
+to go to work
+to be absent from work
+employee
+office
+to sign
+to work
+hourly wage
+annual leave
+severance pay
+please say it once more
+allowance
+night overtime
+to report
+holiday work
+hard, diligently
+bonus
+break time at work
+worker, laborer
+contract period
+day shift
+to resign, to quit
+to be late for work
+day off
+monthly salary
+deduction
+to be on duty, to work
+employment contract
+employment center
+pay slip
+to teach
+to change workplaces
+the 4 mandatory insurances
+job interview
+to inspect, inspection
+factory
+visa
+meeting
+workplace, business
+to leave work
+shift change
+to ask for help
+holiday
+leave, vacation
+passport
+to finish
+employer
+to understand
+to get a job
+product
+mistake
+problem
+slowly
+I'm not sure
+Ministry of Employment and Labor
+work experience
+senior (colleague)
+to prepare
+safety helmet
+safety shoes
+to move (something)
+smoke
+personal protective equipment
+iron, steel
+fire
+mask
+work clothes
+box
+safety belt
+fire extinguisher
+plastic
+construction site
+ship
+machine
+switch
+screwdriver
+accident
+welding
+farm, plantation
+knife
+to lower, to unload
+screw
+shovel
+saw
+dangerous
+earplugs
+electric cable
+ladder
+pliers
+to wear (protective gear)
+wood
+rice field
+to evacuate
+safety goggles
+paper
+to cut
+tractor
+cement
+prohibition
+sand
+to push
+to slip and fall
+to assemble
+to stack, to pile up
+to be careful
+to pull
+to repair
+explosion
+no entry
+to load
+to make
+safety
+danger
+glass
+work site
+be careful
+emergency exit
+gas mask
+119 (fire emergency)
+brick
+fire (blaze)

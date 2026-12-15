@@ -1,0 +1,300 @@
+first-aid kit
+fishing boat
+to fall (from a height)
+to put down, to place
+hot (objects)
+nail
+tools
+gloves
+but
+to take off (clothes/shoes)
+late
+to give
+but; by the way
+to borrow
+really; truly
+to cry
+very
+umbrella
+soon; in a moment
+again; also
+again; once more
+guest; customer
+and; then
+the most
+surely; must
+too; very
+so; that's why
+child
+same; like
+wrong
+to call; to sing
+all; everything
+bag
+to ask
+photo
+to answer
+suddenly
+to think
+to book; reservation
+continuously
+to sit
+almost
+to regret; sorry
+to laugh; to smile
+birthday
+not at all
+correct; to fit
+to need
+to explain
+to remember
+to hold; to catch
+to change; to exchange
+more; again
+What does the sender suggest doing?
+Have lunch together
+Go shopping at the market
+Go to the hospital together
+Take the bus to school
+What time does this person go home?
+7 o'clock
+5 o'clock
+9 o'clock
+11 o'clock
+What should you bring?
+A hat
+A thick jacket
+A fan
+An umbrella
+Why can't the person go today?
+Because they are busy working
+Because it is raining
+Because they are sick
+Because they forgot
+What time is the class tomorrow?
+8 o'clock
+10 o'clock
+Where is the sender now?
+At the station
+At home
+At school
+At the bus stop
+Where will they meet?
+At the hospital
+At a restaurant
+At the bank
+At a clothing store
+How does the sender feel about the gift?
+They don't like the gift
+They want to return the gift
+They forgot the gift
+They are happy with the gift
+Why can't the person talk now?
+Because they are sleeping
+Because they are working
+Because they are eating
+Because they are studying
+What did the person do today?
+Exercised
+Studied
+Went shopping
+Watched a movie
+What is this message about?
+Saying thank you
+Saying goodbye
+Happy birthday wishes
+Happy New Year wishes
+What does the sender ask for?
+Food
+10,000 won
+Clothes
+A book
+When is this store open?
+Every day, 24 hours
+Only in the morning
+Only on Sundays
+Only at night
+How much is the milk?
+2,000 won
+1,000 won
+2,500 won
+1,500 won
+What does this sign say?
+The store is closed today, please come tomorrow
+The store is open until night
+The store is closed tomorrow
+The store moved to another place
+How big is the clothing discount at this store?
+5 percent
+15 percent
+50 percent
+100 percent
+Which floor is the restroom on?
+1st floor
+3rd floor
+5th floor
+2nd floor
+What does this sign mean?
+Free parking here
+No parking here
+Parking for guests only
+Parking open 24 hours
+Where is the exit?
+On the right
+Upstairs
+On the left
+At the back
+Which drink is the cheapest?
+Coffee
+Juice
+Tea
+They all cost the same
+How much is one apple?
+300 won
+500 won
+3,000 won
+Which day is the store closed?
+Monday
+Sunday
+Saturday
+Friday
+Until what time is the post office open on Saturday?
+Until 6 o'clock
+Until 9 o'clock
+Until midnight
+Until 1 o'clock
+Where is the pharmacy?
+Next to the hospital
+In front of the school
+Inside the bank
+Above the store
+Which item is sold for 30,000 won?
+Sneakers
+A bag
+A shirt
+How much is one book?
+10,000 won
+5,000 won
+20,000 won
+What is not allowed here?
+Eating
+Taking photos
+Smoking
+Talking
+How can you pay at this store?
+By card only
+Card or cash
+It's free
+Cash only
+How much are the strawberries?
+16,000 won
+6,000 won
+4,000 won
+What time does this store close?
+10 a.m.
+9 p.m.
+10 p.m.
+Midnight
+Which bus number goes to the hospital?
+Number 1
+Number 10
+Number 15
+Number 5
+What is the next station?
+Busan Station
+Seoul Station
+Incheon Station
+Daegu Station
+When does the Line 2 train come?
+In 2 minutes
+In 5 minutes
+In 15 minutes
+In 5 hours
+Which bus should you take to the airport?
+This bus
+Bus number 10
+Bus number 1
+A taxi
+How much is the bus fare?
+15,000 won
+What time does the first train leave?
+5:30 a.m.
+5:30 p.m.
+6 a.m.
+3:30 a.m.
+From when does the bus leave at 8 o'clock?
+From today
+From the day after tomorrow
+From last week
+From tomorrow
+On which side is the exit door?
+Left
+Front
+Right
+Back
+What is near Exit 3?
+A bank
+A hospital
+A school
+A post office
+What is not allowed on the subway?
+Sitting
+Reading
+Sleeping
+Making phone calls
+What is free?
+Water
+Kimchi stew
+Bibimbap
+Rice
+Which food is the most expensive?
+Naengmyeon
+Kimbap
+Bulgogi
+What comes in the lunch set?
+Rice, soup, and kimchi
+Noodles, bread, and milk
+Meat, coffee, and cake
+Rice, fish, and juice
+What is today's menu?
+Beef
+Fish
+Chicken
+Egg
+How much is a hot coffee?
+3,500 won
+6,500 won
+How much are two bowls of bibimbap?
+8,000 won
+18,000 won
+When is this restaurant closed?
+Every day
+How many rolls of kimbap were ordered?
+1 roll
+3 rolls
+2 rolls
+12 rolls
+What will the weather be like tomorrow?
+Sunny
+Rainy
+Windy
+Snowy
+What is the temperature today?
+Minus 5 degrees
+Plus 5 degrees
+Minus 15 degrees
+Plus 25 degrees
+Sunny and hot
+Cloudy and rainy
+Snowy
+Sunny and windy
+What is the weather like today?
+Very cold
+Very hot
+Cool
+Heavy rain
+Very hot
+Sunny and warm
+Windy and a bit cold
+What is the weather like on Wednesday?
+Snow

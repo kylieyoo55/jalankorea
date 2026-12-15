@@ -20,7 +20,7 @@ export interface TrackProg {
   /** posisi terakhir pelajaran yang belum selesai */
   resume: Record<number, number>;
 }
-export interface MockRec { first: number; best: number; tries: number; wrong: string[] }
+export interface MockRec { first: number; best: number; tries: number; wrong: string[]; /** nilai terakhir */ last?: number; /** riwayat nilai */ hist?: { d: string; sc: number }[] }
 
 export interface DemoState {
   lang: Lang; langChosen: boolean;
@@ -130,7 +130,13 @@ export const act = {
   episodeDone: (no: number) => set({ episodes: { ...state.episodes, [no]: true }, ...touch() }),
   mockResult: (id: string, sc: number, wrong: string[]) => {
     const prev = state.mocks[id];
-    set({ mocks: { ...state.mocks, [id]: { first: prev?.first ?? sc, best: Math.max(sc, prev?.best ?? 0), tries: (prev?.tries ?? 0) + 1, wrong } }, ...touch() });
+    set({ mocks: { ...state.mocks, [id]: { first: prev?.first ?? sc, best: Math.max(sc, prev?.best ?? 0), tries: (prev?.tries ?? 0) + 1, wrong, last: sc, hist: [...(prev?.hist ?? []), { d: today(), sc }].slice(-30) } }, ...touch() });
+  },
+  /** Soal Tryout yang salah sudah dijawab benar saat latihan → keluarkan dari daftar salah. */
+  mockFixWrong: (qid: string) => {
+    const m = { ...state.mocks }; let ch = false;
+    for (const [k, r] of Object.entries(m)) if (r.wrong.includes(qid)) { m[k] = { ...r, wrong: r.wrong.filter((x) => x !== qid) }; ch = true; }
+    if (ch) set({ mocks: m });
   },
   /** Hapus kemajuan belajar (profil & bahasa tetap). */
   reset: () => { const keep = { lang: state.lang, langChosen: true, auth: state.auth, email: state.email, name: state.name, avatar: state.avatar }; state = { ...initial(), ...keep }; set({}); },

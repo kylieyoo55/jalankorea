@@ -2,8 +2,9 @@
 // Mode `retry`: hanya soal yang salah terakhir kali, dengan pembahasan langsung.
 import { useEffect, useMemo, useState } from 'react';
 import { stop } from '../../../lib/speech';
-import { loadMock, mockById, score, type MockQ, type MockSpec } from '../../data/mock';
+import { MOCKS, loadMock, mockById, score, type MockKind, type MockQ, type MockSpec } from '../../data/mock';
 import { act } from '../../state/store';
+import { L } from '../../data/types';
 import { sfx } from '../../sound/sfx';
 import { B, Ch, I, Pop, Screen, scrollTop } from '../../ui';
 import { Loading, Missing } from '../Loading';
@@ -11,10 +12,18 @@ import { useText } from '../shared';
 import MockQuestion from './MockQuestion';
 import MockResult from './MockResult';
 
+/** id 'wrong:eps' = latihan semua soal salah dari semua Tryout jenis itu. */
 export default function MockExam({ id, retry, onExit }: { id: string; retry?: boolean; onExit: () => void }) {
-  const spec = mockById(id);
+  const { s } = useText();
+  const all = id.startsWith('wrong:') ? (id.slice(6) as MockKind) : null;
+  const spec = all ? { id, kind: all, n: 0, title: L('Semua soal salah', 'All mistakes'), sections: [] } as MockSpec : mockById(id);
   const [qs, setQs] = useState<MockQ[] | null>(null);
-  useEffect(() => { if (spec) loadMock(spec).then(setQs).catch(() => setQs([])); }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
+  const [only] = useState(() => (all ? [...new Set(MOCKS.filter((m) => m.kind === all).flatMap((m) => s.mocks[m.id]?.wrong ?? []))] : undefined));
+  useEffect(() => {
+    if (all) Promise.all(MOCKS.filter((m) => m.kind === all && s.mocks[m.id]?.wrong.length).map(loadMock)).then((l) => { const seen = new Set<string>(); setQs(l.flat().filter((q) => !seen.has(q.id) && seen.add(q.id))); }).catch(() => setQs([]));
+    else if (spec) loadMock(spec).then(setQs).catch(() => setQs([]));
+  }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
+  if (all && qs) return <RetryWrong spec={spec!} qs={qs} only={only} onExit={onExit} />;
   if (!spec) return <Missing onBack={onExit} />;
   if (!qs) return <Loading />;
   if (!qs.length) return <Missing onBack={onExit} />;
@@ -114,7 +123,7 @@ function RetryWrong({ spec, qs, only, onExit }: { spec: MockSpec; qs: MockQ[]; o
     <Screen top={<div className="flex min-h-[48px] items-center gap-2"><button onClick={onExit} aria-label={T('Tutup', 'Close')} className="-ml-2 flex h-11 w-11 items-center justify-center rounded-full"><I.close /></button><b className="flex-1">{T('Latih yang salah', 'Practice mistakes')}</b><span className="text-sm font-bold text-ink-mute">{i + 1}/{list.length}</span></div>}
       foot={picked !== undefined && <B onClick={() => { stop(); setPicked(undefined); setPlays(0); setI(i + 1); }}>{T('Lanjut', 'Continue')}</B>}>
       <div key={q.id} className="rise flex flex-1 flex-col">
-        <MockQuestion q={q} no={i + 1} picked={picked} reveal={picked !== undefined} plays={plays} onPlay={() => setPlays(plays + 1)} onPick={(k) => { setPicked(k); if (k === q.answer) { setOk(ok + 1); sfx.ok(); } else sfx.bad(); }} />
+        <MockQuestion q={q} no={i + 1} picked={picked} reveal={picked !== undefined} plays={plays} onPlay={() => setPlays(plays + 1)} onPick={(k) => { setPicked(k); if (k === q.answer) { setOk(ok + 1); sfx.ok(); act.mockFixWrong(q.id); } else sfx.bad(); }} />
       </div>
     </Screen>
   );
