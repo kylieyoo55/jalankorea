@@ -1,30 +1,23 @@
 // Jalan zig-zag satu minggu: tiap hari satu bulatan bergambar.
-// - Gambar: benda dari kartu hari itu (kalau ada), selain itu gambar 3D bergiliran; hari ujian bab = piala.
+// - Gambar: 7 batu yang sama di setiap bab (batu bulat → batu loncatan → piala di hari ujian bab).
 // - Terkunci = abu-abu. Hari pertama tiap bab tetap berwarna dan punya tombol "Lompat" (tes 20 soal).
 import { useState } from 'react';
 import type { Week } from '../../data/catalog';
 import { useWeekDays } from '../../data/loader';
-import type { Day } from '../../data/types';
 import { dayStatus, progOf } from '../../state/store';
-import { Ch, I, picFor } from '../../ui';
+import { Ch, I } from '../../ui';
 import type { Go } from '../routes';
 import { useText } from '../shared';
 import DaySheet from './DaySheet';
 
 const OFF = [0, 56, 84, 56, 0, -56, -84, -56];
 
-const ROTATE = [
-  'obj/food-kimbap', 'cat/cat-market', 'obj/money-transit-card', 'obj/tool-hammer', 'cat/cat-love', 'obj/food-bibimbap',
-  'obj/ppe-helmet', 'cat/cat-transport', 'obj/food-tteokbokki', 'obj/money-coins', 'cat/cat-pets', 'obj/tool-ladder',
-  'obj/food-ramen', 'cat/cat-slang', 'obj/sign-emergency-exit', 'obj/food-triangle-kimbap', 'cat/cat-friends', 'obj/tool-forklift',
-  'obj/food-kimchi', 'cat/cat-medical', 'obj/money-10000-won', 'obj/ppe-safety-vest', 'cat/cat-work-dinner', 'obj/food-banchan',
-].map((p) => `/art/${p}.webp`);
-
-/** Gambar bulatan hari n. */
-function dayPic(n: number, d: Day | undefined, isTest: boolean): string {
-  if (isTest) return '/art/trophy.webp';
-  for (const s of d?.steps ?? []) if (s.kind === 'card' && !s.gram) { const p = picFor(s.art, s.ko); if (p) return p; }
-  return ROTATE[(n * 7) % ROTATE.length];
+// Tiap bab memakai urutan batu yang sama: hari pertama = batu bulat, lalu batu loncatan Canva, hari ujian bab = piala.
+const STONES = ['stone-sprout', 'stone-book', 'stone-bear', 'stone-star', 'stone-flower'];
+function stonePic(k: number, last: boolean): string {
+  if (k === 0) return '/art/node.webp';
+  if (last) return '/art/path/stone-trophy.webp';
+  return `/art/path/${STONES[(k - 1) % STONES.length]}.webp`;
 }
 
 export default function WeekPath({ week, go }: { week: Week; go: Go }) {
@@ -49,10 +42,9 @@ export default function WeekPath({ week, go }: { week: Week; go: Go }) {
               {isCur && <span className="anim-float absolute -top-4 z-10 rounded-full bg-ink px-3 py-1 text-xs font-bold text-white">{T('MULAI', 'START')}</span>}
               <div className="relative">
                 <button onClick={() => setOpen(n)} aria-label={`${T('Hari', 'Day')} ${n}${st === 'locked' ? ` (${T('terkunci', 'locked')})` : ''}`}
-                  className={`relative flex h-[78px] w-[78px] items-center justify-center rounded-full border-b-[6px] transition active:translate-y-[3px] active:border-b-2
-                    ${gray ? 'border-[#C9C9C9] bg-[#E6E6E6] opacity-60 grayscale' : done ? 'border-mint-dark bg-mint-soft' : isCur ? 'border-peach-dark bg-white ring-4 ring-peach/60' : 'border-line bg-white'}
-                    ${isCur ? 'anim-float drop-shadow-[0_0_14px_rgba(255,178,153,.9)]' : ''}`}>
-                  <img src={dayPic(n, d, isTest)} alt="" draggable={false} className="h-[54px] w-[54px] select-none object-contain" />
+                  className={`relative flex h-[88px] w-[100px] items-center justify-center transition active:translate-y-[3px]
+                    ${gray ? 'opacity-45 grayscale' : ''} ${isCur ? 'anim-float drop-shadow-[0_0_14px_rgba(255,178,153,.95)]' : ''}`}>
+                  <img src={stonePic(k, isTest)} alt="" draggable={false} className="h-full w-full select-none object-contain" />
                   {done && <span className="absolute -right-1 -top-1 flex h-7 w-7 items-center justify-center rounded-full bg-mint text-white shadow"><I.check cls="h-4 w-4" /></span>}
                   {st === 'locked' && <span className="absolute -bottom-1 -right-1 flex h-6 w-6 items-center justify-center rounded-full bg-white text-xs shadow">🔒</span>}
                 </button>
