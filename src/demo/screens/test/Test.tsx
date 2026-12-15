@@ -1,0 +1,114 @@
+// Ujian harian 20 soal (ujian bab di hari terakhir minggu). Maks. 3 salah; salah ke-4 = berhenti.
+import { useEffect, useMemo, useState } from 'react';
+import { stop } from '../../../lib/speech';
+import { LAST_DAY, MILESTONES, weekOfDay } from '../../data/catalog';
+import { useDayCtx, type DayCtx } from '../../data/loader';
+import { episodeQs } from '../../logic/episodes';
+import { buildTest, type TestQ } from '../../logic/test';
+import { act, PASS, TEST_N } from '../../state/store';
+import { optText } from '../../state/text';
+import { sfx } from '../../sound/sfx';
+import { Art, B, Bar, Ch, Pop, Screen, scrollTop } from '../../ui';
+import Feedback from '../lesson/Feedback';
+import LessonTop from '../lesson/LessonTop';
+import ChoiceView from '../lesson/steps/ChoiceView';
+import { Loading, Missing } from '../Loading';
+import { useText } from '../shared';
+import { Certificate, Detail, Failed, Passed, Unlocked } from './Results';
+import Stars, { MAX_WRONG } from './Stars';
+
+type Phase = 'intro' | 'run' | 'confirm' | 'check' | 'result' | 'detail' | 'wrong' | 'unlock' | 'cert';
+interface Props { n: number; onExit: () => void; onStudy?: () => void; onNextDay?: (n: number) => void }
+
+export default function Test(p: Props) {
+  const { s } = useText();
+  const ctx = useDayCtx(s.track, p.n);
+  if (ctx === null) return <Loading />;
+  if (ctx === 'missing') return <Missing onBack={p.onExit} />;
+  return <TestRun ctx={ctx} {...p} />;
+}
+
+function TestRun({ ctx, n, onExit, onStudy, onNextDay }: Props & { ctx: DayCtx }) {
+  const { s, lang, T } = useText(); const day = ctx.day;
+  const [seed, setSeed] = useState(0);
+  const qs = useMemo<TestQ[]>(() => buildTest(day, ctx.pool, ctx.chapterTest, episodeQs(s.episodes, n)), [day, seed]); // eslint-disable-line react-hooks/exhaustive-deps
+  const [phase, setPhase] = useState<Phase>('intro');
+  const [i, setI] = useState(0); const [picks, setPicks] = useState<number[]>([]); const [exit, setExit] = useState(false);
+  const [fb, setFb] = useState<null | { ok: boolean; answer: string }>(null);
+  useEffect(() => { scrollTop(); }, [phase, i]);
+  useEffect(() => () => stop(), []);
+  const wrongIdx = picks.map((pk, k) => (pk !== qs[k].answer ? k : -1)).filter((k) => k >= 0);
+  const score = picks.length - wrongIdx.length; const passed = score >= PASS;
+  const early = wrongIdx.length >= MAX_WRONG;
+  const milestone = MILESTONES[n];
+  const nextReady = n < LAST_DAY && !!weekOfDay(s.track, n + 1).load;
+  const c = day.chars[0];
+
+  const restart = () => { setSeed(seed + 1); setPicks([]); setI(0); setFb(null); setPhase('run'); };
+  const finish = () => {
+    setPhase('check');
+    act.testResult(n, score);
+    wrongIdx.forEach((k) => { const q = qs[k]; act.wrong({ key: q.key, prompt: q.prompt, ko: q.ko, audio: q.audio, correct: q.options[q.answer].t, day: q.day }); });
+    picks.forEach((pk, k) => { if (pk === qs[k].answer) act.fixWrong(qs[k].key); });
+    setTimeout(() => { setPhase('result'); if (score >= PASS) sfx.win(); else sfx.lose(); }, 1400);
+  };
+  const next = () => { setFb(null); stop(); if (early) finish(); else if (i + 1 < qs.length) setI(i + 1); else setPhase('confirm'); };
+  const afterPass = () => setPhase(milestone ? 'cert' : 'unlock');
+
+  if (phase === 'intro') return (
+    <Screen top={<LessonTop onClose={onExit} v={0} right={<span />} />} foot={<B onClick={() => setPhase('run')}>{T('Mulai Ujian', 'Start Test')}</B>}>
+      <div className="flex flex-1 flex-col items-center pt-4 text-center">
+        <h1 className="text-[24px] font-bold leading-tight">{ctx.chapterTest ? T(`Ujian Bab · Minggu ${ctx.week.w}`, `Chapter Test · Week ${ctx.week.w}`) : T(`Ujian Kumulatif Hari ${n}`, `Day ${n} Cumulative Test`)}</h1>
+        <p className="text-sm text-ink-mute">({T('Tes penguasaan', 'Mastery test')})</p>
+        <Art n="guide" cls="anim-float mt-5 h-48" />
+        <div className="mt-5 w-full space-y-2 rounded-2xl bg-white p-4 text-left text-[15px] shadow-card">
+          <p>📝 {TEST_N} {T('soal', 'questions')} · {ctx.chapterTest ? T('seluruh materi minggu ini + minggu lalu', "this week's and last week's material") : T('materi hari ini + hari-hari sebelumnya', "today's and earlier material")}</p>
+          <p>⭐ {T('Tiap salah, 1 bintang jadi kuning. 4 bintang kuning = ujian berhenti.', 'Each mistake turns 1 star yellow. 4 yellow stars = the test stops.')}</p>
+          <p>✅ {T(`Lulus: ${PASS} benar atau lebih (maks. 3 salah)`, `Pass: ${PASS} or more correct (max 3 mistakes)`)}</p>
+          <p>🔓 {T(`Lulus = Hari ${n + 1} terbuka`, `Pass = Day ${n + 1} unlocked`)}</p>
+        </div>
+      </div>
+    </Screen>
+  );
+
+  if (phase === 'run' || phase === 'confirm') {
+    const q = qs[i];
+    return (
+      <Screen top={<>
+        <LessonTop onClose={() => setExit(true)} v={i / qs.length} right={<Stars n={wrongIdx.length} />} />
+        <p className="mt-1 text-center text-sm font-semibold">{T(`Tes Hari ${n}: Soal ${i + 1}/${qs.length}`, `Day ${n} Test: Q ${i + 1}/${qs.length}`)}</p>
+        <div className="mt-2 grid grid-cols-10 gap-1">{qs.map((_, k) => <span key={k} className={`flex h-6 items-center justify-center rounded-full text-[10px] font-bold ${k === i ? 'bg-mint text-white ring-2 ring-mint-line' : k < picks.length ? (picks[k] === qs[k].answer ? 'bg-mint-soft text-mint-dark' : 'bg-[#FFF3C4] text-[#B98900]') : 'border border-line text-ink-mute'}`}>{k + 1}</span>)}</div>
+      </>}>
+        <div key={i} className="rise flex flex-1 flex-col"><ChoiceView q={q} onAnswer={(ok, pk) => { if (fb || picks.length > i) return; setPicks([...picks, pk]); if (ok) sfx.ok(); else sfx.bad(); setFb({ ok, answer: optText(q.options[q.answer], lang) }); }} /></div>
+        {fb && (
+          <Feedback ok={fb.ok} c={c} title={fb.ok ? undefined : T('Salah', 'Wrong')} onNext={next} next={wrongIdx.length >= MAX_WRONG ? T('Lihat hasil', 'See result') : undefined}>
+            {!fb.ok && <p className="mt-1 text-[15px]">{T('Jawaban: ', 'Answer: ')}<b className="kr">{fb.answer}</b></p>}
+            {!fb.ok && <p className="mt-0.5 text-sm font-semibold text-[#B98900]">⭐ {wrongIdx.length}/{MAX_WRONG} {wrongIdx.length >= MAX_WRONG ? T('· ujian berhenti', '· test stops') : ''}</p>}
+          </Feedback>
+        )}
+        {phase === 'confirm' && <Pop>
+          <Ch c="tiger" pose="think" cls="mx-auto h-24" />
+          <h2 className="mt-2 text-xl font-bold">{T('Kirim jawaban Anda?', 'Submit your answers?')}</h2>
+          <p className="mt-1 text-sm text-ink-soft">{T('Semua soal sudah dijawab.', 'All questions are answered.')}</p>
+          <B cls="mt-5" onClick={finish}>{T('Kirim', 'Submit')}</B>
+        </Pop>}
+        {exit && <Pop onClose={() => setExit(false)}>
+          <h2 className="mt-2 text-xl font-bold">{T('Keluar dari ujian?', 'Leave the test?')}</h2>
+          <p className="mt-1 text-sm text-ink-soft">{T('Jawaban ujian ini tidak disimpan. Nanti ujian dimulai dari awal dengan soal baru.', 'Answers are not saved. Next time the test restarts with new questions.')}</p>
+          <B cls="mt-5" onClick={() => setExit(false)}>{T('Lanjut ujian', 'Keep going')}</B>
+          <B cls="mt-2" v="line" onClick={() => { stop(); onExit(); }}>{T('Keluar', 'Leave')}</B>
+        </Pop>}
+      </Screen>
+    );
+  }
+
+  if (phase === 'check') return (
+    <Screen><div className="flex flex-1 flex-col items-center justify-center text-center"><Ch c="tiger" pose="think" cls="anim-float h-44" /><p className="mt-4 text-lg font-semibold">{T('Sedang memeriksa...', 'Checking...')}</p><div className="mt-4 w-40"><Bar v={1} /></div></div></Screen>
+  );
+  if (phase === 'result') return passed
+    ? <Passed score={score} wrong={wrongIdx.length} c={c} nextLabel={milestone ? T('Ambil sertifikat', 'Get certificate') : T(`Buka Hari ${n + 1}`, `Unlock Day ${n + 1}`)} onNext={afterPass} onDetail={() => setPhase('detail')} />
+    : <Failed score={score} wrong={wrongIdx.length} early={early} at={picks.length} c={c} n={n} onWrong={() => setPhase('wrong')} onRetry={restart} onStudy={onStudy} />;
+  if (phase === 'detail' || phase === 'wrong') return <Detail qs={qs} picks={picks} showSkills={phase === 'detail'} passed={passed} onBack={() => setPhase('result')} onNext={afterPass} onRetry={restart} />;
+  if (phase === 'cert') return <Certificate title={milestone!} onGo={() => setPhase('unlock')} />;
+  return <Unlocked next={n + 1} ready={nextReady} onGo={() => (nextReady && onNextDay ? onNextDay(n + 1) : onExit())} />;
+}

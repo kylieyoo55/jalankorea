@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-cream font-sans text-ink antialiased; }
+.kr { font-family: 'Noto Sans KR', Poppins, system-ui, sans-serif; }
+
+/* Gerak dasar. Animasi ilustrasi (Lottie) akan menggantikan gambar diam di komponen Anim. */
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@keyframes pop { 0% { opacity: 0; transform: scale(.9); } 100% { opacity: 1; transform: none; } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes sheet { from { transform: translateY(100%); } to { transform: none; } }
+@keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+@keyframes shake { 0%, 100% { transform: none; } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+@keyframes splash-bar { from { width: 0; } to { width: 100%; } }
+
+.rise > * { animation: rise .45s cubic-bezier(.2,.8,.2,1) both; }
+.rise > :nth-child(2) { animation-delay: .05s; } .rise > :nth-child(3) { animation-delay: .1s; }
+.rise > :nth-child(4) { animation-delay: .15s; } .rise > :nth-child(5) { animation-delay: .2s; } .rise > :nth-child(6) { animation-delay: .25s; }
+.anim-pop { animation: pop .3s cubic-bezier(.2,.8,.2,1) both; }
+.anim-fade { animation: fade .2s ease both; }
+.anim-sheet { animation: sheet .3s cubic-bezier(.2,.8,.2,1) both; }
+.anim-float { animation: floaty 3s ease-in-out infinite; }
+.anim-shake { animation: shake .3s ease; }
+
+button { transition: transform .15s cubic-bezier(.2,.8,.2,1), background-color .2s, border-color .2s, color .2s; -webkit-tap-highlight-color: transparent; }
+button:active:not(:disabled) { transform: scale(.97); }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

@@ -1,0 +1,35 @@
+// Suara: pakai file mp3 buatan sendiri (mis. dari ElevenLabs) bila ada, jika tidak memakai suara Korea di perangkat.
+let audio: HTMLAudioElement | null = null;
+const MALE = /injoon|male|남자|남성|minsu|hyunsu|bongjin|gookmin|jinho/i;
+const FEMALE = /female|sunhi|heami|yuna|sora|jimin|seoyeon|여자|여성|google/i;
+/** Suara Korea di perangkat. gender: pilih suara pria/wanita bila tersedia. */
+export function pickKoreanVoice(gender?: 'male' | 'female'): SpeechSynthesisVoice | undefined {
+  if (typeof speechSynthesis === 'undefined') return undefined;
+  const v = speechSynthesis.getVoices().filter((x) => x.lang.toLowerCase().startsWith('ko'));
+  const good = (a: SpeechSynthesisVoice[]) => a.find((x) => /natural|neural|premium|enhanced|online/i.test(x.name)) ?? a[0];
+  if (gender === 'male') return good(v.filter((x) => MALE.test(x.name) && !/female/i.test(x.name)));
+  if (gender === 'female') return good(v.filter((x) => FEMALE.test(x.name) || !MALE.test(x.name))) ?? good(v);
+  return v.find((x) => /natural|neural|premium|enhanced|google/i.test(x.name)) ?? v[0];
+}
+export function speak(text: string, opt: { url?: string | null; rate?: number; onEnd?: () => void; voice?: 'male' | 'female' } = {}): boolean {
+  stop();
+  if (opt.url) {
+    audio = new Audio(opt.url);
+    audio.onended = () => opt.onEnd?.();
+    audio.play().catch(() => opt.onEnd?.());
+    return true;
+  }
+  if (typeof speechSynthesis === 'undefined') return false;
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'ko-KR'; u.rate = opt.rate ?? 0.9;
+  const v = pickKoreanVoice(opt.voice) ?? pickKoreanVoice(); if (v) u.voice = v;
+  // tidak ada suara pria di perangkat: pakai suara biasa dengan nada lebih rendah
+  if (opt.voice === 'male' && !(v && MALE.test(v.name))) u.pitch = 0.55;
+  u.onend = () => opt.onEnd?.(); u.onerror = () => opt.onEnd?.();
+  speechSynthesis.speak(u);
+  return true;
+}
+export function stop() {
+  audio?.pause(); audio = null;
+  if (typeof speechSynthesis !== 'undefined') speechSynthesis.cancel();
+}

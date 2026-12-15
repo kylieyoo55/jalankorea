@@ -1,0 +1,190 @@
+// Stage 3 · Minggu 25 (Hari 173–179): jembatan ke tingkat menengah (TOPIK II).
+// Titik mulai untuk pelajar Level 3 (sudah bisa bahasa Korea dasar).
+import { L, type Day } from '../types';
+import { gram, hearSent, info, match, order, radio, rq, sent, word } from '../make';
+
+const days: Day[] = [
+  {
+    n: 173, title: L('Latar & kontras: -는데', 'Background & contrast: -는데'), ko: '-는데', chars: ['bear', 'tiger'], scene: '🔗', cover: 'chat',
+    goal: L('Sambungkan dua kalimat dengan memberi latar atau kontras.', 'Join two sentences by giving background or contrast.'),
+    intro: L('Selamat datang di tingkat menengah! Pola pertama: -는데, yang paling sering dipakai orang Korea.', 'Welcome to intermediate! First pattern: -는데, the one Koreans use most.'),
+    steps: [
+      gram('-는데 / -(으)ㄴ데', '…, (latar/kontras) …', '…, (background/contrast) …', '회의가 있는데 자료가 없어요.', 'Ada rapat, tapi tidak ada bahannya.', 'There’s a meeting, but there are no materials.'),
+      info('Kapan -는데?', 'When to use -는데?', 'Kata kerja & 있다/없다 → -는데 (가는데, 있는데). Kata sifat → -(으)ㄴ데 (바쁜데, 좋은데). 명사 → 인데 (학생인데). Fungsinya: memberi latar sebelum permintaan/pertanyaan, atau kontras ringan.', 'Verbs & 있다/없다 → -는데 (가는데, 있는데). Adjectives → -(으)ㄴ데 (바쁜데, 좋은데). Nouns → 인데 (학생인데). Use: background before a request/question, or a mild contrast.', '📐'),
+      word('회의', 'rapat', 'meeting', '🗣️', '오후에 회의가 있어요.', 'Sore ada rapat.', 'There’s a meeting this afternoon.'),
+      word('자료', 'bahan, data', 'materials, data', '📑', '자료를 준비했어요.', 'Saya sudah menyiapkan bahannya.', 'I prepared the materials.'),
+      word('준비하다', 'menyiapkan', 'to prepare', '🧳', '발표를 준비하는데 시간이 없어요.', 'Saya menyiapkan presentasi, tapi tidak ada waktu.', 'I’m preparing a presentation but have no time.'),
+      word('발표', 'presentasi', 'presentation', '📊', '내일 발표가 있어요.', 'Besok ada presentasi.', 'There’s a presentation tomorrow.'),
+      word('복사하다', 'memfotokopi', 'to photocopy', '🖨️', '자료를 열 장 복사했는데 부족해요.', 'Saya sudah fotokopi sepuluh lembar, tapi kurang.', 'I copied ten pages, but it’s not enough.'),
+      word('부족하다', 'kurang', 'to be lacking', '📉', '시간이 부족해요.', 'Waktunya kurang.', 'There isn’t enough time.'),
+      sent('"날씨가 ( ) 산책할까요?"', '"날씨가 ( ) 산책할까요?"', ['좋은데', '좋는데', '좋아서는'], 0, '좋다 = kata sifat → -(으)ㄴ데 → 좋은데.', '좋다 is an adjective → -(으)ㄴ데 → 좋은데.'),
+      sent('"지금 비가 ( ) 우산 있어요?"', '"지금 비가 ( ) 우산 있어요?"', ['오는데', '온데', '오은데'], 0, '오다 = kata kerja → -는데 → 오는데.', '오다 is a verb → -는데 → 오는데.'),
+      order('Ada rapat, tapi bahannya tidak ada.', 'There’s a meeting, but no materials.', ['회의가', '있는데', '자료가', '없어요.']),
+      hearSent('배가 고픈데 같이 밥 먹을까요?', [['Saya lapar, mau makan bersama?', 'I’m hungry, shall we eat together?'], ['Saya kenyang, jadi tidak makan.', 'I’m full, so I won’t eat.'], ['Makanannya enak sekali.', 'The food is very good.']], 0),
+      match([['회의', 'rapat', 'meeting'], ['자료', 'bahan', 'materials'], ['발표', 'presentasi', 'presentation'], ['준비하다', 'menyiapkan', 'to prepare']]),
+      radio('Sebelum rapat', 'Before the meeting', [
+        ['bear', '범이 씨, 세 시에 회의가 있는데 자료 준비했어요?', 'Beomi, jam tiga ada rapat. Bahannya sudah disiapkan?', 'Beomi, there’s a meeting at three. Did you prepare the materials?'],
+        ['tiger', '준비했는데 프린터가 고장 났어요.', 'Sudah, tapi printernya rusak.', 'I did, but the printer is broken.'],
+        ['bear', '그럼 2층 프린터를 쓰세요.', 'Kalau begitu pakai printer di lantai 2.', 'Then use the printer on the 2nd floor.'],
+      ], [
+        rq('Apa masalah Beomi?', 'What is Beomi’s problem?', [L('printernya rusak', 'the printer is broken'), L('belum menyiapkan bahan', 'he didn’t prepare'), L('rapatnya batal', 'the meeting is cancelled')], 0),
+        rq('Rapatnya jam berapa?', 'What time is the meeting?', ['3:00', '2:00', '1:00'], 0),
+      ]),
+    ],
+  },
+  {
+    n: 174, title: L('Alasan & saran: -(으)니까', 'Reason & advice: -(으)니까'), ko: '-(으)니까', chars: ['shiba', 'tiger'], scene: '☔', cover: 'guide',
+    goal: L('Beri alasan sebelum menyarankan atau meminta sesuatu.', 'Give a reason before suggesting or asking something.'),
+    intro: L('"Karena hujan, bawa payung!" Dalam bahasa Korea pakai -(으)니까.', '"It’s raining, so take an umbrella!" In Korean, use -(으)니까.'),
+    steps: [
+      gram('-(으)니까', 'karena … (lalu saran/perintah)', 'since … (then advice/request)', '비가 오니까 우산을 가져가세요.', 'Karena hujan, bawalah payung.', 'It’s raining, so take an umbrella.'),
+      info('-(으)니까 vs -아서', '-(으)니까 vs -아서', 'Kalimat kedua berupa perintah/ajakan (-세요, -(으)ㅂ시다, -(으)ㄹ까요) → harus -(으)니까, bukan -아서. 늦었으니까 택시를 탑시다 ✓ / 늦어서 택시를 탑시다 ✗.', 'If the second clause is a request/suggestion (-세요, -(으)ㅂ시다, -(으)ㄹ까요) → use -(으)니까, not -아서. 늦었으니까 택시를 탑시다 ✓ / 늦어서 택시를 탑시다 ✗.', '⚖️'),
+      word('우산', 'payung', 'umbrella', '☂️', '우산을 가져가세요.', 'Bawalah payung.', 'Take an umbrella.'),
+      word('미끄럽다', 'licin', 'slippery', '🧊', '길이 미끄러우니까 조심하세요.', 'Jalannya licin, jadi hati-hati.', 'The road is slippery, so be careful.'),
+      word('조심하다', 'berhati-hati', 'to be careful', '⚠️', '조심하세요!', 'Hati-hati!', 'Be careful!'),
+      word('붐비다', 'ramai, penuh sesak', 'to be crowded', '👥', '주말에는 붐비니까 평일에 가요.', 'Akhir pekan ramai, jadi pergi hari biasa saja.', 'Weekends are crowded, so let’s go on a weekday.'),
+      sent('"시간이 ( ) 택시를 탑시다."', '"시간이 ( ) 택시를 탑시다."', ['없으니까', '없어서', '없는데서'], 0, 'Kalimat kedua ajakan (탑시다) → -(으)니까.', 'The second clause is a suggestion (탑시다) → -(으)니까.'),
+      sent('"길이 ( ) 천천히 가세요."', '"길이 ( ) 천천히 가세요."', ['미끄러우니까', '미끄럽니까', '미끄러워서요'], 0),
+      order('Karena hujan, bawalah payung.', 'It’s raining, so take an umbrella.', ['비가', '오니까', '우산을', '가져가세요.']),
+      hearSent('사람이 많으니까 다음에 와요.', [['Ramai sekali, jadi datang lain kali saja.', 'It’s crowded, so come next time.'], ['Orangnya sedikit, ayo masuk.', 'Few people, let’s go in.'], ['Saya datang karena ramai.', 'I came because it’s busy.']], 0),
+      match([['우산', 'payung', 'umbrella'], ['미끄럽다', 'licin', 'slippery'], ['조심하다', 'hati-hati', 'be careful'], ['붐비다', 'ramai', 'crowded']]),
+      radio('Hujan di pagi hari', 'Rain in the morning', [
+        ['shiba', '범이 씨, 밖에 비가 많이 오니까 우산 가져가세요.', 'Beomi, di luar hujan deras, jadi bawa payung.', 'Beomi, it’s pouring outside, so take an umbrella.'],
+        ['tiger', '고마워요. 그런데 길이 미끄러울 것 같아요.', 'Terima kasih. Tapi jalannya sepertinya licin.', 'Thanks. But the road might be slippery.'],
+        ['shiba', '네, 그러니까 천천히 가세요.', 'Ya, makanya pelan-pelan saja.', 'Yes, so go slowly.'],
+      ], [
+        rq('Siru menyuruh Beomi membawa apa?', 'What does Siru tell Beomi to take?', [{ t: '우산', art: '☂️' }, { t: '자료', art: '📑' }, { t: '장갑', art: '🧤' }], 0),
+        rq('Kenapa harus pelan-pelan?', 'Why go slowly?', [L('jalannya licin', 'the road is slippery'), L('jalannya ramai', 'the road is crowded'), L('masih pagi', 'it’s early')], 0),
+      ]),
+    ],
+  },
+  {
+    n: 175, title: L('Sebab resmi: -기 때문에', 'Formal cause: -기 때문에'), ko: '-기 때문에', chars: ['bear', 'shiba'], scene: '🚦', cover: 'read',
+    goal: L('Jelaskan sebab dengan gaya resmi, seperti di soal TOPIK II.', 'Explain causes in a formal style, as in TOPIK II questions.'),
+    intro: L('Di berita dan soal ujian, sebab sering ditulis dengan -기 때문에.', 'In news and exam questions, causes are often written with -기 때문에.'),
+    steps: [
+      gram('-기 때문에', 'karena … (resmi, kuat)', 'because … (formal, strong)', '길이 막히기 때문에 지하철을 타요.', 'Karena jalan macet, saya naik kereta bawah tanah.', 'Because the roads are jammed, I take the subway.'),
+      gram('N 때문에', 'karena N', 'because of N', '감기 때문에 회사에 못 갔어요.', 'Karena flu, saya tidak bisa ke kantor.', 'I couldn’t go to work because of a cold.'),
+      word('교통', 'lalu lintas', 'traffic', '🚦', '출근 시간에는 교통이 복잡해요.', 'Jam berangkat kerja lalu lintasnya padat.', 'Traffic is heavy at rush hour.'),
+      word('막히다', 'macet, tersumbat', 'to be jammed', '🚗', '길이 많이 막혀요.', 'Jalannya macet sekali.', 'The road is really jammed.'),
+      word('지각하다', 'terlambat (masuk kerja/sekolah)', 'to be late (for work/school)', '⏰', '버스 때문에 지각했어요.', 'Saya terlambat karena bus.', 'I was late because of the bus.'),
+      word('사고', 'kecelakaan', 'accident', '💥', '사고 때문에 길이 막혀요.', 'Karena kecelakaan, jalannya macet.', 'The road is jammed because of an accident.'),
+      sent('"사고 ( ) 늦었어요."', '"사고 ( ) 늦었어요."', ['때문에', '기 때문에', '니까'], 0, 'Setelah kata benda pakai N 때문에.', 'After a noun use N 때문에.'),
+      sent('"내일 시험이 ( ) 오늘은 일찍 자요."', '"내일 시험이 ( ) 오늘은 일찍 자요."', ['있기 때문에', '있는 때문에', '있기 때문'], 0),
+      order('Karena macet, saya terlambat.', 'I was late because of the traffic jam.', ['길이', '막혔기', '때문에', '지각했어요.']),
+      hearSent('비 때문에 경기가 취소됐어요.', [['Pertandingannya dibatalkan karena hujan.', 'The game was cancelled because of the rain.'], ['Hujan berhenti karena pertandingan.', 'The rain stopped because of the game.'], ['Pertandingannya mulai saat hujan.', 'The game started in the rain.']], 0),
+      match([['교통', 'lalu lintas', 'traffic'], ['막히다', 'macet', 'jammed'], ['지각하다', 'terlambat', 'be late'], ['사고', 'kecelakaan', 'accident']]),
+      radio('Berita lalu lintas', 'Traffic news', [
+        ['shiba', '오늘 아침 고속도로에서 사고가 났기 때문에 길이 많이 막히고 있습니다.', 'Karena ada kecelakaan di tol pagi ini, jalanan sangat macet.', 'Because of an accident on the highway this morning, traffic is very heavy.'],
+        ['shiba', '출근하시는 분들은 지하철을 이용하시기 바랍니다.', 'Bagi yang berangkat kerja, mohon gunakan kereta bawah tanah.', 'Commuters are advised to use the subway.'],
+        ['bear', '아, 오늘은 지하철을 타야겠어요.', 'Wah, hari ini saya harus naik kereta.', 'Oh, I’d better take the subway today.'],
+      ], [
+        rq('Kenapa jalanan macet?', 'Why is the traffic heavy?', [L('ada kecelakaan', 'there was an accident'), L('hujan deras', 'heavy rain'), L('ada konser', 'a concert')], 0),
+        rq('Apa saran berita itu?', 'What does the news advise?', [L('naik kereta bawah tanah', 'take the subway'), L('naik taksi', 'take a taxi'), L('tinggal di rumah', 'stay home')], 0),
+      ]),
+    ],
+  },
+  {
+    n: 176, title: L('Dugaan: -(으)ㄴ/는 것 같다', 'Guessing: -(으)ㄴ/는 것 같다'), ko: '-는 것 같다', chars: ['tiger', 'bear'], scene: '🤔', cover: 'guide',
+    goal: L('Menduga keadaan orang lain dengan sopan.', 'Make polite guesses about others.'),
+    intro: L('Orang Korea jarang bicara terlalu pasti. "Sepertinya…" = -는 것 같아요.', 'Koreans rarely sound too certain. "It seems…" = -는 것 같아요.'),
+    steps: [
+      gram('-(으)ㄴ/는 것 같다', 'sepertinya …', 'it seems …', '민수 씨가 피곤한 것 같아요.', 'Minsu sepertinya capek.', 'Minsu seems tired.'),
+      info('Bentuk waktu', 'Tense forms', 'Sekarang: 가는 것 같아요 (kata kerja), 바쁜 것 같아요 (kata sifat). Lampau: 간 것 같아요. Akan datang: 갈 것 같아요 / 비가 올 것 같아요.', 'Present: 가는 것 같아요 (verb), 바쁜 것 같아요 (adjective). Past: 간 것 같아요. Future: 갈 것 같아요 / 비가 올 것 같아요.', '📐'),
+      word('피곤하다', 'capek', 'tired', '😩', '요즘 너무 피곤해요.', 'Akhir-akhir ini saya capek sekali.', 'I’m so tired these days.'),
+      word('감기', 'flu, pilek', 'a cold', '🤧', '감기에 걸린 것 같아요.', 'Sepertinya saya kena flu.', 'I think I’ve caught a cold.'),
+      word('표정', 'raut wajah', 'facial expression', '🙂', '표정이 안 좋은 것 같아요.', 'Raut wajahnya sepertinya tidak baik.', 'Their face doesn’t look good.'),
+      word('걱정되다', 'khawatir', 'to be worried', '😟', '시험 결과가 걱정돼요.', 'Saya khawatir dengan hasil ujian.', 'I’m worried about the test results.'),
+      sent('Langit gelap: "비가 ( )."', 'Dark sky: "비가 ( )."', ['올 것 같아요', '온 것 같아요', '오는 것 같았어요'], 0, 'Dugaan tentang masa depan → -(으)ㄹ 것 같다.', 'A guess about the future → -(으)ㄹ 것 같다.'),
+      sent('"민수 씨가 지금 ( )." (sedang sibuk)', '"민수 씨가 지금 ( )." (busy now)', ['바쁜 것 같아요', '바쁘는 것 같아요', '바빠 것 같아요'], 0),
+      order('Sepertinya saya kena flu.', 'I think I’ve caught a cold.', ['감기에', '걸린', '것', '같아요.']),
+      hearSent('밖에 사람이 많은 것 같아요.', [['Sepertinya di luar banyak orang.', 'There seem to be many people outside.'], ['Di luar tidak ada orang.', 'There’s no one outside.'], ['Saya suka banyak orang.', 'I like crowds.']], 0),
+      match([['피곤하다', 'capek', 'tired'], ['감기', 'flu', 'a cold'], ['표정', 'raut wajah', 'expression'], ['걱정되다', 'khawatir', 'worried']]),
+      radio('Teman yang lesu', 'A tired friend', [
+        ['bear', '범이 씨, 표정이 안 좋은 것 같아요. 괜찮아요?', 'Beomi, wajahmu sepertinya kurang baik. Tidak apa-apa?', 'Beomi, you don’t look well. Are you OK?'],
+        ['tiger', '어제 늦게 자서 좀 피곤해요. 감기에도 걸린 것 같아요.', 'Kemarin tidur larut, jadi agak capek. Sepertinya juga kena flu.', 'I slept late, so I’m a bit tired. I think I caught a cold too.'],
+        ['bear', '그럼 오늘은 일찍 퇴근하세요.', 'Kalau begitu hari ini pulang kerja lebih awal saja.', 'Then leave work early today.'],
+      ], [
+        rq('Kenapa Beomi capek?', 'Why is Beomi tired?', [L('tidur larut kemarin', 'he slept late'), L('kerja lembur', 'overtime'), L('olahraga', 'exercise')], 0),
+        rq('Apa saran Gomdol?', 'What does Gomdol suggest?', [L('pulang kerja lebih awal', 'leave work early'), L('minum kopi', 'drink coffee'), L('ke rumah sakit sekarang', 'go to hospital now')], 0),
+      ]),
+    ],
+  },
+  {
+    n: 177, title: L('Perubahan keadaan: -게 되다', 'Things turning out: -게 되다'), ko: '-게 되다', chars: ['shiba', 'tiger'], scene: '🔄', cover: 'plan',
+    goal: L('Ceritakan perubahan yang terjadi bukan karena kemauan sendiri.', 'Talk about changes that happened, not by your own choice.'),
+    intro: L('"Saya jadi pindah ke Busan." Perubahan seperti ini pakai -게 되다.', '"I ended up moving to Busan." Changes like this use -게 되다.'),
+    steps: [
+      gram('-게 되다', 'jadi …, akhirnya …', 'come to …, end up …', '다음 달에 부산으로 이사하게 됐어요.', 'Bulan depan saya jadi pindah ke Busan.', 'I’ll be moving to Busan next month.'),
+      word('이사하다', 'pindah rumah', 'to move house', '🚚', '회사 근처로 이사했어요.', 'Saya pindah ke dekat kantor.', 'I moved near the office.'),
+      word('취직하다', 'mendapat pekerjaan', 'to get a job', '💼', '한국 회사에 취직하게 됐어요.', 'Saya jadi bekerja di perusahaan Korea.', 'I got a job at a Korean company.'),
+      word('승진하다', 'naik jabatan', 'to be promoted', '📈', '반장으로 승진하게 됐어요.', 'Saya naik jabatan jadi ketua tim.', 'I was promoted to team leader.'),
+      word('기회', 'kesempatan', 'chance, opportunity', '🍀', '좋은 기회가 생겼어요.', 'Ada kesempatan bagus.', 'A good opportunity came up.'),
+      word('결정하다', 'memutuskan', 'to decide', '✅', '한국에 가기로 결정했어요.', 'Saya memutuskan pergi ke Korea.', 'I decided to go to Korea.'),
+      sent('"한국 음식을 자주 먹어서 김치를 ( )."', '"한국 음식을 자주 먹어서 김치를 ( )."', ['좋아하게 됐어요', '좋아하게 해요', '좋아해게 됐어요'], 0),
+      sent('"회사 일 때문에 서울에서 ( )."', '"회사 일 때문에 서울에서 ( )."', ['일하게 됐어요', '일하게 했어요', '일하기 됐어요'], 0),
+      order('Saya jadi bekerja di perusahaan Korea.', 'I got a job at a Korean company.', ['한국', '회사에', '취직하게', '됐어요.']),
+      hearSent('처음에는 매운 음식을 못 먹었는데 이제 잘 먹게 됐어요.', [['Dulu tidak bisa makan pedas, sekarang jadi bisa.', 'At first I couldn’t eat spicy food, now I can.'], ['Saya tidak pernah makan pedas.', 'I never eat spicy food.'], ['Makanan pedas tidak enak.', 'Spicy food isn’t tasty.']], 0),
+      match([['이사하다', 'pindah rumah', 'move house'], ['취직하다', 'dapat kerja', 'get a job'], ['승진하다', 'naik jabatan', 'be promoted'], ['기회', 'kesempatan', 'chance']]),
+      radio('Kabar baik', 'Good news', [
+        ['tiger', '시루 씨, 좋은 소식이 있어요. 다음 달부터 반장으로 일하게 됐어요!', 'Siru, ada kabar baik. Mulai bulan depan saya jadi ketua tim!', 'Siru, good news! From next month I’ll work as team leader!'],
+        ['shiba', '와, 축하해요! 그럼 부서도 바뀌어요?', 'Wah, selamat! Jadi bagiannya juga berubah?', 'Wow, congrats! Does your department change too?'],
+        ['tiger', '네, 그래서 공장 근처로 이사하게 됐어요.', 'Ya, makanya saya jadi pindah ke dekat pabrik.', 'Yes, so I’ll be moving near the factory.'],
+      ], [
+        rq('Apa kabar baik Beomi?', 'What is Beomi’s good news?', [L('jadi ketua tim', 'he’s becoming team leader'), L('dapat cuti', 'he got leave'), L('menikah', 'getting married')], 0),
+        rq('Beomi akan pindah ke mana?', 'Where will Beomi move?', [L('dekat pabrik', 'near the factory'), L('ke Busan', 'to Busan'), L('ke Indonesia', 'to Indonesia')], 0),
+      ]),
+    ],
+  },
+  {
+    n: 178, title: L('Pengalaman: -아/어 보다 · -(으)ㄴ 적이 있다', 'Experience: -아/어 보다 · -(으)ㄴ 적이 있다'), ko: '경험 말하기', chars: ['rabbit', 'tiger'], scene: '🧳', cover: 'scooter',
+    goal: L('Bertanya dan bercerita tentang pengalaman.', 'Ask and talk about experiences.'),
+    intro: L('"Pernah makan sundae?" Ayo bicara tentang pengalaman!', '"Have you ever tried sundae?" Let’s talk about experiences!'),
+    steps: [
+      gram('-아/어 보다', 'mencoba …', 'try …', '이 옷을 입어 보세요.', 'Cobalah pakai baju ini.', 'Try this on.'),
+      gram('-아/어 본 적이 있다', 'pernah (mencoba) …', 'have (ever) tried …', '한국 음식을 먹어 본 적이 있어요?', 'Pernah makan makanan Korea?', 'Have you ever had Korean food?'),
+      word('경험', 'pengalaman', 'experience', '🎒', '좋은 경험이었어요.', 'Itu pengalaman yang bagus.', 'It was a good experience.'),
+      word('여행', 'perjalanan, wisata', 'trip, travel', '✈️', '제주도 여행을 가 봤어요.', 'Saya pernah jalan-jalan ke Jeju.', 'I’ve been on a trip to Jeju.'),
+      word('처음', 'pertama kali', 'the first time', '1️⃣', '처음 먹어 봤어요.', 'Baru pertama kali mencoba.', 'It’s my first time trying it.'),
+      word('도전하다', 'menantang diri, mencoba hal baru', 'to take on a challenge', '🧗', '새로운 일에 도전해 보고 싶어요.', 'Saya ingin mencoba pekerjaan baru.', 'I want to take on new work.'),
+      sent('A: 김치를 먹어 본 적이 있어요?  B: 네, ( )', 'A: 김치를 먹어 본 적이 있어요?  B: 네, ( )', ['먹어 봤어요', '먹어 봐요', '먹을 거예요'], 0),
+      sent('Toko baju: "이 신발 한번 ( )."', 'Shoe shop: "이 신발 한번 ( )."', ['신어 보세요', '신어 봤어요', '신은 적이 있어요'], 0),
+      order('Pernah ke Jeju?', 'Have you been to Jeju?', ['제주도에', '가', '본', '적이', '있어요?']),
+      hearSent('아직 한 번도 스키를 타 본 적이 없어요.', [['Saya belum pernah main ski sama sekali.', 'I’ve never skied even once.'], ['Saya sering main ski.', 'I ski often.'], ['Saya mau main ski besok.', 'I’ll ski tomorrow.']], 0),
+      match([['경험', 'pengalaman', 'experience'], ['여행', 'perjalanan', 'trip'], ['처음', 'pertama kali', 'first time'], ['도전하다', 'mencoba hal baru', 'take on a challenge']]),
+      radio('Pernah ke Jeju?', 'Been to Jeju?', [
+        ['rabbit', '범이 씨, 제주도에 가 본 적이 있어요?', 'Beomi, pernah ke Jeju?', 'Beomi, have you been to Jeju?'],
+        ['tiger', '아니요, 아직 없어요. 토리 씨는요?', 'Belum. Kalau Tori?', 'No, not yet. How about you, Tori?'],
+        ['rabbit', '작년에 처음 가 봤는데 바다가 정말 예뻤어요.', 'Tahun lalu pertama kali ke sana, lautnya cantik sekali.', 'I went for the first time last year. The sea was so pretty.'],
+        ['tiger', '저도 이번 휴가 때 꼭 가 볼게요!', 'Liburan ini saya pasti mau coba ke sana!', 'I’ll definitely go this holiday!'],
+      ], [
+        rq('Siapa yang pernah ke Jeju?', 'Who has been to Jeju?', [L('Tori', 'Tori'), L('Beomi', 'Beomi'), L('keduanya', 'both')], 0),
+        rq('Apa kata Tori tentang Jeju?', 'What does Tori say about Jeju?', [L('lautnya cantik', 'the sea was pretty'), L('mahal sekali', 'very expensive'), L('ramai sekali', 'very crowded')], 0),
+      ]),
+    ],
+  },
+  {
+    n: 179, title: L('Ulasan minggu 25 & ujian bab', 'Week 25 review & chapter test'), ko: '중급 1주 차 정리', chars: ['tiger', 'bear', 'shiba', 'rabbit'], scene: '🏅', cover: 'trophy',
+    goal: L('Ulang enam pola menengah minggu ini, lalu lulus ujian bab.', 'Review this week’s six intermediate patterns, then pass the chapter test.'),
+    intro: L('Pola menengah pertama selesai! Ayo ulang dan uji dirimu.', 'Your first intermediate patterns are done! Let’s review and test yourself.'),
+    steps: [
+      info('Ringkasan minggu 25', 'Week 25 summary', '-는데 = latar/kontras · -(으)니까 = alasan + saran/perintah · -기 때문에 / N 때문에 = sebab resmi · -(으)ㄴ/는 것 같다 = dugaan · -게 되다 = jadi/akhirnya · -아/어 보다, -(으)ㄴ 적이 있다 = mencoba, pernah', '-는데 = background/contrast · -(으)니까 = reason + advice/request · -기 때문에 / N 때문에 = formal cause · -(으)ㄴ/는 것 같다 = guessing · -게 되다 = end up · -아/어 보다, -(으)ㄴ 적이 있다 = try, have ever', '📝'),
+      sent('"늦었( ) 빨리 가세요."', '"늦었( ) 빨리 가세요."', ['으니까', '어서', '기 때문에서'], 0),
+      sent('"교통사고 ( ) 길이 막혀요."', '"교통사고 ( ) 길이 막혀요."', ['때문에', '니까', '는데'], 0),
+      sent('"한국에서 3년 동안 ( )."', '"한국에서 3년 동안 ( )."', ['일하게 됐어요', '일해 보세요', '일한 것 같아요'], 0),
+      order('Sepertinya akan hujan.', 'It looks like it will rain.', ['비가', '올', '것', '같아요.']),
+      hearSent('회의가 있는데 같이 갈래요?', [['Ada rapat, mau ikut bersama?', 'There’s a meeting, want to come along?'], ['Rapatnya sudah selesai.', 'The meeting is over.'], ['Saya tidak suka rapat.', 'I don’t like meetings.']], 0),
+      match([['-는데', 'latar/kontras', 'background'], ['-(으)니까', 'karena (+saran)', 'since (+advice)'], ['-게 되다', 'jadi/akhirnya', 'end up'], ['-아/어 보다', 'mencoba', 'try']]),
+      radio('Wawancara singkat', 'A short interview', [
+        ['shiba', '한국에 처음 왔을 때 어땠어요?', 'Bagaimana saat pertama kali datang ke Korea?', 'What was it like when you first came to Korea?'],
+        ['tiger', '말을 잘 못했기 때문에 힘들었어요.', 'Sulit karena saya belum lancar bicara.', 'It was hard because I couldn’t speak well.'],
+        ['tiger', '그런데 매일 공부해서 이제 반장으로 일하게 됐어요.', 'Tapi karena belajar tiap hari, sekarang saya jadi ketua tim.', 'But I studied every day, and now I’ve become team leader.'],
+      ], [
+        rq('Kenapa awalnya sulit?', 'Why was it hard at first?', [L('belum lancar bahasa Korea', 'couldn’t speak Korean well'), L('tidak ada teman', 'no friends'), L('cuacanya dingin', 'it was cold')], 0),
+        rq('Sekarang Beomi menjadi apa?', 'What is Beomi now?', [{ t: '반장', art: '🦺' }, { t: '사장님', art: '👔' }, { t: '학생', art: '🎒' }], 0),
+      ]),
+    ],
+  },
+];
+
+export default days;

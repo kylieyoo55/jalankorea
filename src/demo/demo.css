@@ -1,0 +1,3 @@
+@keyframes confetti { to { transform: translateY(900px) rotate(720deg); opacity: 0; } }
+@keyframes wave { from { transform: scaleY(.4); } to { transform: scaleY(1); } }
+#demo-scroll > * { min-height: 100%; }
