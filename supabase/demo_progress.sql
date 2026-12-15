@@ -22,3 +22,6 @@ create policy "jk_demo_progress_insert_own" on public.jk_demo_progress
 drop policy if exists "jk_demo_progress_update_own" on public.jk_demo_progress;
 create policy "jk_demo_progress_update_own" on public.jk_demo_progress
   for update using (auth.uid() = user_id) with check (auth.uid() = user_id);
+
+-- Izin untuk pengguna yang login (RLS di atas tetap membatasi ke baris sendiri). Tamu (anon) tidak diberi izin.
+grant select, insert, update on public.jk_demo_progress to authenticated;
