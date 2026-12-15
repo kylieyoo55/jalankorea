@@ -1,0 +1,160 @@
+"선배" = senior (colleague). Example: 선배가 저에게 일을 알려 줘요. (My senior teaches me the work.)
+"고용주" = employer. Example: 고용주가 공장에 왔어요. (The employer came to the factory.)
+"노동부" = Ministry of Employment and Labor. Example: 노동부에 문의해요. (I ask the Ministry of Labor.)
+"안전모" = safety helmet. Example: 안전모를 써요. (I wear a safety helmet.)
+"안전화" = safety shoes. Example: 안전화를 신어요. (I wear safety shoes.)
+"마스크" = mask. Example: 마스크를 써요. (I wear a mask.)
+"작업복" = work clothes. Example: 작업복을 입어요. (I wear work clothes.)
+"안전벨트" = safety belt. Example: 안전벨트를 매요. (I fasten the safety belt.)
+"보호구" = protective equipment. Example: 보호구를 꼭 착용해요. (Protective equipment must be worn.)
+"기계" = machine. Example: 기계가 커요. (The machine is big.)
+"드라이버" = screwdriver. Example: 드라이버를 주세요. (Please give me the screwdriver.)
+"용접" = welding. Example: 용접은 위험해요. (Welding is dangerous.)
+"나사" = screw. Example: 나사를 조여요. (I tighten the screw.)
+"칼" = knife. Example: 칼은 위험해요. (Knives are dangerous.)
+"삽" = shovel. Example: 삽으로 땅을 파요. (I dig the ground with a shovel.)
+"전선" = electric wire. Example: 전선을 만지지 마세요. (Don't touch the electric wires.)
+"스위치" = switch. Example: 스위치를 눌러요. (I press the switch.)
+"펜치" = pliers. Example: 펜치로 철사를 잘라요. (I cut the wire with pliers.)
+"나무" = wood, tree. Example: 나무가 무거워요. (The wood is heavy.)
+"상자" = box. Example: 상자를 옮겨요. (I move the box.)
+"종이" = paper. Example: 종이로 포장해요. (I wrap it with paper.)
+"시멘트" = cement. Example: 시멘트가 많아요. (There's a lot of cement.)
+"모래" = sand. Example: 모래를 옮겨요. (I move the sand.)
+"옮기다" = to move (something). Example: 짐을 옮겨요. (I move the load.)
+"자르다" = to cut. Example: 철사를 잘라요. (I cut the wire.)
+"조립하다" = to assemble. Example: 기계를 조립해요. (I assemble the machine.)
+"쌓다" = to stack. Example: 상자를 쌓아요. (I stack the boxes.)
+"당기다" = to pull. Example: 줄을 당겨요. (I pull the rope.)
+"고치다" = to repair. Example: 기계를 고쳐요. (I repair the machine.)
+"싣다" = to load. Example: 트럭에 짐을 실어요. (I load the goods onto the truck.)
+"내리다" = to unload, to take down. Example: 짐을 내려요. (I unload the goods.)
+"위험" = danger. Example: 여기는 위험해요. (It's dangerous here.)
+"조심" = caution. Example: 조심! 바닥이 미끄러워요. (Careful! The floor is slippery.)
+"금지" = prohibition. Example: 사진 촬영 금지예요. (No photography.)
+"비상구" = emergency exit. Example: 비상구는 저기예요. (The emergency exit is over there.)
+"안전" = safety. Example: 안전이 제일 중요해요. (Safety is the most important.)
+"사고" = accident. Example: 사고가 났어요. (An accident happened.)
+"연기" = smoke. Example: 연기가 많이 나요. (There's a lot of smoke.)
+"119" = 119 (fire emergency number). Example: 119에 전화하세요. (Call 119.)
+"화재" = fire (blaze). Example: 화재가 났어요. (A fire broke out.)
+"구급상자" = first-aid kit. Example: 구급상자는 사무실에 있어요. (The first-aid kit is in the office.)
+"떨어지다" = to fall (from a height). Example: 물건이 떨어져요. (Things are falling.)
+"뜨겁다" = hot (objects). Example: 기계가 뜨거워요. (The machine is hot.)
+"농장" = farm. Example: 농장에서 일해요. (I work on a farm.)
+"배" = ship, boat. Example: 배를 타고 일해요. (I work on a boat.)
+"공사장" = construction site. Example: 공사장은 시끄러워요. (The construction site is noisy.)
+"어선" = fishing boat. Example: 어선이 바다에 있어요. (The fishing boat is at sea.)
+"논" = rice paddy. Example: 논에서 일해요. (I work in the rice paddy.)
+"트랙터" = tractor. Example: 트랙터를 운전해요. (I drive a tractor.)
+"주다" = to give. Example: 친구에게 선물을 줘요. (I give a present to a friend.)
+"빌리다" = to borrow. Example: 친구한테 우산을 빌려요. (I borrow an umbrella from a friend.)
+"아주" = very. Example: 오늘 아주 바빠요. (I'm very busy today.)
+"조금" = a little. Example: 한국어를 조금 해요. (I speak a little Korean.)
+"다시" = again. Example: 다시 말해 주세요. (Please say it again.)
+"그리고" = and; and then. Example: 밥을 먹어요. 그리고 커피를 마셔요. (I eat. Then I drink coffee.)
+"그래서" = so, therefore. Example: 아파요. 그래서 쉬어요. (I'm sick. So I rest.)
+"아이" = child. Example: 아이가 학교에 가요. (The child goes to school.)
+"정말" = really. Example: 정말 고마워요. (Thank you so much.)
+"모두" = all, everyone. Example: 모두 열심히 일해요. (Everyone works hard.)
+"물어보다" = to ask. Example: 사장님께 물어봐요. (I ask the boss.)
+"대답하다" = to answer. Example: 질문에 대답해요. (I answer the question.)
+"생각하다" = to think. Example: 가족을 생각해요. (I think about my family.)
+"앉다" = to sit. Example: 여기에 앉으세요. (Please sit here.)
+"울다" = to cry. Example: 아기가 울어요. (The baby is crying.)
+"부르다" = to call; to sing. Example: 이름을 불러요. (I call the name.)
+"우산" = umbrella. Example: 비가 와요. 우산이 필요해요. (It's raining. I need an umbrella.)
+"죄송하다" = to be sorry (polite). Example: 늦어서 죄송해요. (I'm sorry I'm late.)
+"또" = again; also. Example: 내일 또 만나요. (See you again tomorrow.)
+"거의" = almost. Example: 일이 거의 끝났어요. (The work is almost finished.)
+"전혀" = not at all. Example: 한국어를 전혀 몰라요. (I don't know Korean at all.)
+"함께" = together. Example: 가족과 함께 살아요. (I live together with my family.)
+"계속" = continuously. Example: 계속 일해요. (I keep working.)
+"맞다" = to be correct; to fit. Example: 네, 맞아요. (Yes, that's right.)
+"필요하다" = to need. Example: 돈이 필요해요. (I need money.)
+"늦다" = to be late. Example: 회사에 늦었어요. (I was late for work.)
+"예약하다" = to book, to reserve. Example: 식당을 예약해요. (I book a table at a restaurant.)
+"설명하다" = to explain. Example: 방법을 설명해 주세요. (Please explain how.)
+"잡다" = to hold; to catch. Example: 손을 잡아요. (I hold hands.)
+"바꾸다" = to change, to exchange. Example: 돈을 바꿔요. (I exchange money.)
+"사진" = photo. Example: 사진을 찍어요. (I take a photo.)
+After a noun ending in a vowel, the topic marker is 는. I am a student.
+After a noun ending in a consonant, the topic marker is 은. The teacher is Korean.
+이것 ends in a consonant (ㅅ), so it takes the topic marker 은. This is a book.
+어머니 ends in a vowel, so it takes the topic marker 는. My mother is a cook.
+오늘 ends in a consonant (ㄹ), so it takes the topic marker 은. Today is Monday.
+A subject ending in a vowel takes 가, and 오다 takes no object (을/를). It's raining.
+A subject ending in a consonant takes 이, and 아프다 takes no object. My eyes hurt.
+날씨 ends in a vowel, so the subject takes 가. The weather is nice.
+책 ends in a consonant, so the subject takes 이 (책가 and 책는 are wrong). There is a book over there.
+누구 ends in a vowel, so the subject takes 가. Who is the doctor?
+An object ending in a vowel takes 를. I drink coffee.
+An object ending in a consonant takes 을. I eat rice.
+한국어 ends in a vowel, so the object takes 를. I study Korean.
+만나다 takes an object with 을/를, and 친구 ends in a vowel, so 를. I meet a friend.
+책 ends in a consonant, so the object takes 을. I read a book.
+좋아하다 (a verb) takes an object with 을/를; 김치 ends in a vowel, so 를. I like kimchi.
+A destination of movement (going to a place) takes 에; 에게 is only for people/animals. I go to school.
+A specific time takes 에. I get up at seven.
+Days/times take 에. On Monday I go to the office.
+The location of things with 있어요 takes 에. There is a computer on the desk.
+The place where something exists with 있다/없다 takes 에. There is a cat at our house.
+The place of existence with 있다 takes 에. I am at the bank now.
+The place where an activity (working) happens takes 에서. I work at a factory.
+The place of an activity (eating) takes 에서. I have lunch at a restaurant.
+The place of an activity takes 에서. I exercise at the park.
+An activity (watching) in a place takes 에서. I watch TV at home.
+Asking where someone works uses 에서. Where do you work?
+The place of an activity (buying) takes 에서. I buy milk at the convenience store.
+A person as the receiver takes 에게 (not 에). I call a friend.
+A person as the receiver takes 한테/에게. I give a present to my younger sibling.
+A person as the receiver takes 에게. I send an email to the director.
+An animal as the receiver takes 에게; 에 is used for objects. I give food to the cat.
+The person being addressed takes 에게. I ask the teacher.
+도 means 'also' and replaces 은/는/이/가. My friend drinks coffee. I also drink coffee.
+도 means 'also/too'. It rained yesterday. It's raining today too.
+도 means 'also'. My older brother is a doctor. My older sister is also a doctor.
+도 replaces 를 to mean 'also'. I study Korean. I also study English.
+도 replaces 를 to mean 'also'. I like strawberries. I also like apples.
+만 means 'only'; 물를 is wrong. I only drink water. No other drinks.
+만 means 'only'. Only students are in the classroom. The teacher isn't there.
+만 means 'only'. I only eat vegetables. Not meat.
+만 means 'only/just'. Today I worked only one hour.
+부터 marks a starting time ('from'). I work from nine to six.
+까지 marks an end point ('until'). I work from 9 a.m. until 6 p.m.
+에서 ... 까지 means 'from ... to'. It's a ten-minute walk from home to the office.
+부터 marks the start; 까지 doesn't fit with 시작하다. Class starts at two.
+부터 marks the start of a time range. The Korean exam is from March 1 to March 5.
+와 is used after a vowel ('with'); 과 after a consonant. I watch a movie with a friend.
+과 is used after a consonant (ㅁ). I go to school with the teacher.
+빵 ends in a consonant, so 'and' is 과. I buy bread and milk.
+사과 ends in a vowel, so 'and' is 와. There are apples and bananas.
+하고 means 'with/and' and never changes form. I live with my younger sibling.
+하고 links two nouns ('and'). Mom and Dad are in my hometown.
+Means of transport take (으)로; after a vowel use 로. I go by bus.
+After the consonant ㄹ, use 로 (not 으로). I go to the office by subway.
+Means of transport take 로 after a vowel. I came by bicycle.
+Tools/means take (으)로; after a consonant (other than ㄹ) use 으로. I eat with my hands.
+Languages/tools take 로 after a vowel. I speak in Korean.
+Direction takes (으)로; 오른쪽 ends in the consonant ㄱ, so 으로. Please go to the right.
+보다 means 'than' and is used for comparisons. Today is colder than yesterday.
+보다 marks what is being compared. The subway is faster than the bus.
+보다 marks what is being compared. My older sibling is taller than me.
+After a consonant, use 이에요. I am a student.
+After a vowel, use 예요. That person is a doctor.
+민수 ends in a vowel, so 예요. My name is Minsu.
+가방 ends in a consonant (ㅇ), so 이에요. This is a bag.
+친구 ends in a vowel, so 예요. That person is my friend.
+한국 ends in a consonant, so 이에요. This is Korea.
+The negative 'is not' is N이/가 아니에요; 의사 ends in a vowel, so 가. I am not a doctor.
+책 ends in a consonant, so N이 아니에요. This is not a book.
+사람 ends in a consonant, so 이 아니에요. I am not Korean.
+The correct form of 'is not' is 아니에요 (not 안이에요 or 아니예요). I am not Korean.
+'Is not' is expressed with 이/가 아니에요. That is not my umbrella.
+Since they have to buy milk, there is none: 없어요. 있다/없다 are for existence; 이에요/아니에요 mean 'is/is not'. There's no milk in the fridge, so I buy milk.
+The family is in Indonesia, so there is none in Korea: 없어요. I have no family in Korea. My family is in Indonesia.
+It contrasts with '누나는 없어요', so the older brother exists: 있어요. I have one older brother. I don't have an older sister.
+What someone has takes 이/가 with 있다; 시계 ends in a vowel, so 가. I have a watch.
+The subject of 없다 takes 이/가; 에어컨 ends in a consonant, so 이. There's no air conditioner in the office.
+The 'no' answer to 있어요 is 없어요 (not 안 있어요). A: Do you have a dictionary? B: No, I don't.
+여기 is a place word ('here') and can be followed by 에; 이/그/저 must be followed by a noun. Please sit here.

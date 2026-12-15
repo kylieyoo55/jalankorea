@@ -1,0 +1,317 @@
+Listen. What is the warning?
+The floor is slippery
+The floor is hot
+The machine is broken
+The door is open
+Listen. What is prohibited?
+Don't eat here
+Don't sit here
+Don't come in here
+Don't talk here
+Listen. What does the person say?
+Tomorrow is overtime
+Tomorrow is a day off
+Tomorrow is payday
+Going to the hospital tomorrow
+Today is a day off
+Night overtime today
+Today is payday
+Going home early today
+Listen. What date is payday?
+The 15th
+The 5th
+The 20th
+Listen. What time is the lunch break?
+1 o'clock
+2 o'clock
+Listen. Why is the person going to the hospital?
+Stomachache
+Headache
+Leg injury
+Toothache
+Listen. What is being asked for?
+Leave
+Medicine
+Asking the boss for help
+Apologizing to the boss
+Asking the boss for salary
+Thanking the boss
+Thanking for the help
+Apologizing for being late
+Saying goodbye before going home
+Asking for a day off
+Listen. What will they do?
+Overtime
+Listen. What time is the break?
+Stand over there
+Sit here
+Go into the room
+Eat a lot of rice
+Go to bed early
+Drink a lot of water
+Come quickly
+Go slowly
+Wait over there
+Do it slowly
+Do it quickly
+Listen. What is the request?
+Please stop
+Please wait
+Please close the door
+Please do it again
+Go now
+Go inside
+Wait a moment
+Feeling dizzy
+Their hand is injured and bleeding
+Listen. What is the problem?
+Toothache
+Hand injury
+Very hungry
+Fever and a cold
+No eating in the dormitory
+No sleeping in the dormitory
+No smoking in the dormitory
+No showering in the dormitory
+Listen. What time does the door close?
+11 p.m.
+Painting the room
+Closing the room
+Selling the room
+Locking the machine
+Please open the window
+Please close the window
+Please open the door
+Please turn off the light
+Listen. How many times a day should you take the medicine?
+Once
+Twice
+Three times
+Four times
+Listen. What is being asked?
+The hospital's opening hours
+Where the hospital is
+The price of the medicine
+The doctor's name
+Listen. What is said about the pharmacy?
+The pharmacy is already closed
+The pharmacy is over there
+The pharmacy is in the hospital
+There is no pharmacy
+Listen. What time must you come tomorrow?
+There is no work today
+There is a lot of work today
+No work today, please rest
+Must work overtime today
+Lots of work today
+Whether Sunday is a day off
+Whether payday is Friday
+Whether there is work on Saturday too
+Whether there is a meeting on Monday
+Listen. Which day is the day off?
+Wearing a mask
+Don't touch it because it's cold
+Don't touch it because it's hot
+Don't go in because it's dark
+Don't eat it because it's spoiled
+This is heavy, let's lift it together
+This is light, lift it yourself
+This is hot, don't touch it
+This is broken, just throw it away
+The price of this item
+Where this item is
+Who owns this item
+How to do this
+Please speak louder, I can't hear
+Please give me medicine
+Please say it again, I didn't understand
+There was an accident
+The machine is turned off
+It's break time
+There was a car accident
+The power went out
+The holiday starts
+There is a fire, you must get out
+Please call the boss
+Please call an ambulance
+Please call a friend
+Please call a taxi
+The boss is eating
+The boss is in a meeting
+The boss just arrived
+The boss is not here
+Tomorrow is a day off
+Tomorrow is payday
+There is no work tomorrow
+There is a meeting tomorrow
+They receive their salary
+They ask for their salary
+They pay the salary
+They lose their salary
+Listen. Why are they late?
+They overslept
+They are sick
+The bus came late
+They forgot the way
+Listen. Which body part hurts?
+Lower back
+Stomach
+Ear
+Tooth
+Nose
+Back
+Throat or neck
+Listen. What time does work start?
+Listen. What time does work end?
+5 o'clock
+Listen. How many extra hours of work today?
+Two hours
+One hour
+Three hours
+Four hours
+Where to take leave
+How many days of leave
+Who is on leave
+When the leave is
+Where the cafeteria is
+Where the dormitory is
+Where the pharmacy is
+Where the restroom is
+Listen. Which floor is the cafeteria on?
+Listen. Where is the dormitory?
+In front of the station
+Behind the store
+Inside the hospital
+Next to the company
+Listen. Which floor is the washing machine on?
+Listen. What is the rule?
+You may be noisy at night
+You must work at night
+You must go out at night
+You must be quiet at night
+Friends may stay overnight
+Friends must come
+The room must be cleaned
+Friends may not come to the room
+No eating here
+No sleeping here
+No taking photos here
+No eating while working
+No talking during breaks
+No using phones while working
+No wearing helmets
+Wash hands before eating
+Wash hands after eating
+Wash the dishes
+Wash clothes
+Lift the box
+Put the box here
+Open the box
+Please open that box
+Please move that box
+Please buy that box
+Please sell that box
+This machine is new
+This machine is broken
+This machine is clean
+This machine is heavy
+The machine is very clean
+The machine was just bought
+The machine is making a strange noise
+The machine is already turned off
+Pull the lever
+Press the button
+Listen. Which color button must not be pressed?
+Green
+Red
+Blue
+Yellow
+Listen. Which color button must be pressed?
+White
+The emergency exit is over there
+The restroom is over there
+The cafeteria is over there
+The office is over there
+The boss tells them to work overtime
+The boss scolds the workers
+The boss tells them to come tomorrow morning
+The boss thanks them for their hard work and tells them to go home
+Listen. What time does work start?
+Come late tomorrow
+Come early tomorrow
+Don't come tomorrow
+Go home early today
+You may not go home
+You may not eat
+You must not be late
+You must not get sick
+Today is a day off
+Today is an overtime day
+Today is payday
+Today is a meeting day
+Listen. Where does the salary go?
+Into the wallet
+Into an envelope
+Into the bag
+Listen. Why did they go to the bank?
+To buy medicine
+To have lunch
+To send money
+To see a doctor
+Take medicine, then rest
+Eat, then work
+Go home, then work overtime
+Shower, then sleep
+Listen. When should you take the medicine?
+Before meals
+After meals
+Before sleeping
+When waking up
+In the morning
+Going to the bank today
+Coming home late today
+Resting at home today because they are sick
+Can't come because they are sick
+Can't come because it's a day off
+Will be late
+Asking for more salary
+Listen. When is the day off?
+This Monday
+This Sunday
+They got an injection at the hospital
+They took medicine at the pharmacy
+They met the boss
+They went back to the dormitory
+They already had lunch
+They don't like eating
+They are sick
+They haven't had lunch yet
+Saying thanks before eating
+Asking for medicine
+Saying goodbye
+Introducing themselves and asking for guidance
+Refusing the work
+They are a new employee
+They are the boss
+They are a doctor
+They are a teacher
+Please speak slowly
+Please speak louder
+Please speak English
+Please be quiet
+Going back to the dormitory
+Going to the office because the boss called
+Going to the pharmacy
+4 o'clock
+This Sunday is a day off
+This Saturday is a day off
+Next Sunday is a day off
+They work this Sunday too
+Wearing safety shoes
+They sell medicine at the hospital
+They met the doctor
+They took medicine in the dormitory
+They bought medicine at the pharmacy
+Going to lunch
+Going back to work because the break is over
+Taking a nap

@@ -1,0 +1,1020 @@
+"안녕하세요" = hello (polite greeting). Example: 안녕하세요? 저는 학생이에요. (Hello! I'm a student.)
+"안녕히 계세요" = goodbye (said by the one leaving). Example: 안녕히 계세요. 내일 또 올게요. (Goodbye. I'll come again tomorrow.)
+"고맙다" = to be thankful. Example: 도와줘서 고마워요. (Thank you for helping.)
+"미안하다" = to be sorry. Example: 늦어서 미안해요. (Sorry I'm late.)
+"실례합니다" = excuse me. Example: 실례합니다. 말씀 좀 물어봐도 돼요? (Excuse me. May I ask something?)
+"만나서 반갑습니다" = nice to meet you. Example: 만나서 반갑습니다. 잘 부탁합니다. (Nice to meet you. I look forward to working with you.)
+"네" = yes. Example: 네, 맞아요. (Yes, that's right.)
+"어서 오세요" = welcome. Example: 어서 오세요. 여기 앉으세요. (Welcome. Please sit here.)
+"알겠습니다" = OK, I understand. Example: 네, 알겠습니다. (Yes, I understand.)
+"천만에요" = you're welcome. Example: 천만에요. 별거 아니에요. (You're welcome. It's nothing.)
+"잘 지내다" = to be doing well. Example: 요즘 잘 지내요? (How have you been lately?)
+"다시 말해 주세요" = please say it again. Example: 다시 말해 주세요. (Please say it once more.)
+"도와주세요" = please help me. Example: 이것 좀 도와주세요. (Please help me with this.)
+"한국어" = Korean language. Example: 한국어를 공부해요. (I study Korean.)
+"모음" = vowel. Example: 모음과 자음을 배워요. (I learn vowels and consonants.)
+"발음" = pronunciation. Example: 발음이 어려워요. (The pronunciation is difficult.)
+"쓰다" = to write. Example: 제 이름을 써요. (I write my name.)
+"듣다" = to listen, to hear. Example: 잘 들어요. (I listen carefully.)
+"배우다" = to learn. Example: 한국어를 배워요. (I learn Korean.)
+"이름" = name. Example: 이름이 뭐예요? (What is your name?)
+"나" = I, me (casual). Example: 나는 학생이에요. (I am a student.)
+"너" = you (casual). Example: 너는 어디에 살아요? (Where do you live?)
+"그것" = that (near the listener). Example: 그것은 제 가방이에요. (That is my bag.)
+"나이" = age. Example: 나이가 어떻게 되세요? (How old are you?)
+"학생" = student. Example: 저는 한국어 학생이에요. (I am a Korean-language student.)
+"사람" = person. Example: 저는 인도네시아 사람이에요. (I am Indonesian.)
+"이다" = to be. Example: 저는 학생이에요. (I am a student.)
+"고향" = hometown. Example: 제 고향은 자카르타예요. (My hometown is Jakarta.)
+"만나다" = to meet. Example: 친구를 만나요. (I meet a friend.)
+"아버지" = father. Example: 아버지는 회사원이에요. (My father is an office worker.)
+"부모님" = parents. Example: 부모님을 사랑해요. (I love my parents.)
+"누나" = older sister (said by a male). Example: 누나가 한 명 있어요. (I have one older sister.)
+"언니" = older sister (said by a female). Example: 언니는 학생이에요. (My older sister is a student.)
+"남편" = husband. Example: 남편은 한국에 있어요. (My husband is in Korea.)
+"아들" = son. Example: 아들이 한 명 있어요. (I have one son.)
+"할아버지" = grandfather. Example: 할아버지는 건강하세요. (My grandfather is healthy.)
+"남자" = man. Example: 저 남자는 제 친구예요. (That man is my friend.)
+"친구" = friend. Example: 한국 친구가 있어요. (I have a Korean friend.)
+"결혼하다" = to marry. Example: 저는 결혼했어요. (I am married.)
+"인도네시아" = Indonesia. Example: 인도네시아에서 왔어요. (I came from Indonesia.)
+"베트남" = Vietnam. Example: 베트남 친구가 있어요. (I have a Vietnamese friend.)
+"태국" = Thailand. Example: 태국은 더워요. (Thailand is hot.)
+"일본" = Japan. Example: 일본에 가고 싶어요. (I want to go to Japan.)
+"영어" = English. Example: 영어를 조금 해요. (I speak a little English.)
+"중국어" = Chinese (Mandarin). Example: 중국어는 어려워요. (Chinese is difficult.)
+"누구" = who. Example: 이 사람은 누구예요? (Who is this person?)
+"어디" = where. Example: 화장실이 어디예요? (Where is the restroom?)
+"왜" = why. Example: 왜 안 와요? (Why aren't you coming?)
+"얼마" = how much (price). Example: 이거 얼마예요? (How much is this?)
+"몇" = how many. Example: 가족이 몇 명이에요? (How many people are in your family?)
+"어떤" = what kind of. Example: 어떤 사람이에요? (What kind of person are they?)
+"이분" = this person (polite). Example: 이분은 우리 선생님이에요. (This is our teacher.)
+"둘" = two. Example: 친구가 둘 있어요. (I have two friends.)
+"넷" = four. Example: 의자가 넷 있어요. (There are four chairs.)
+"여섯" = six. Example: 여섯 명이 와요. (Six people are coming.)
+"일곱" = seven. Example: 일곱 시에 일어나요. (I get up at seven.)
+"아홉" = nine. Example: 아홉 시에 자요. (I go to bed at nine.)
+"스물" = twenty. Example: 저는 스물 살이에요. (I am twenty years old.)
+"마흔" = forty. Example: 아버지는 마흔 살이에요. (My father is forty years old.)
+"일" = one (Sino-Korean number). Example: 일 번 버스를 타요. (I take bus number one.)
+"삼" = three (Sino-Korean number). Example: 삼 층이에요. (It's the third floor.)
+"오" = five (Sino-Korean number). Example: 오 분 기다려요. (I wait five minutes.)
+"칠" = seven (Sino-Korean number). Example: 칠 일이에요. (It's the seventh.)
+"구" = nine (Sino-Korean number). Example: 구 월이에요. (It's September.)
+"영" = zero. Example: 영 번이에요. (It's number zero.)
+"천" = one thousand. Example: 천 원이에요. (It's one thousand won.)
+"시" = o'clock, hour. Example: 지금 세 시예요. (It's three o'clock now.)
+"반" = half. Example: 두 시 반이에요. (It's half past two.)
+"오후" = afternoon, p.m. Example: 오후 두 시에 만나요. (Let's meet at 2 p.m.)
+"시간" = hour, time. Example: 한 시간 걸려요. (It takes one hour.)
+"년" = year. Example: 이천이십육 년이에요. (It's the year 2026.)
+"달" = month. Example: 한 달에 한 번 가요. (I go once a month.)
+"날" = day. Example: 좋은 날이에요. (It's a nice day.)
+"며칠" = what date; how many days. Example: 오늘은 며칠이에요? (What's the date today?)
+"월요일" = Monday. Example: 월요일에 일해요. (I work on Monday.)
+"수요일" = Wednesday. Example: 수요일에 시장에 가요. (I go to the market on Wednesday.)
+"금요일" = Friday. Example: 금요일은 바빠요. (I'm busy on Friday.)
+"일요일" = Sunday. Example: 일요일에 교회에 가요. (I go to church on Sunday.)
+"여름" = summer. Example: 여름은 더워요. (Summer is hot.)
+"겨울" = winter. Example: 겨울은 추워요. (Winter is cold.)
+"계절" = season. Example: 한국은 계절이 네 개예요. (Korea has four seasons.)
+"비" = rain. Example: 비가 와요. (It's raining.)
+"바람" = wind. Example: 바람이 많이 불어요. (The wind is very strong.)
+"덥다" = hot (weather). Example: 오늘은 아주 더워요. (It's very hot today.)
+"따뜻하다" = warm. Example: 봄에는 따뜻해요. (It's warm in spring.)
+"맑다" = clear, sunny. Example: 오늘은 하늘이 맑아요. (The sky is clear today.)
+"돈" = money. Example: 돈이 없어요. (I don't have money.)
+"원" = won (Korean currency). Example: 오천 원이에요. (It's five thousand won.)
+"싸다" = cheap. Example: 시장은 싸요. (The market is cheap.)
+"명" = people (counter). Example: 학생이 다섯 명 있어요. (There are five students.)
+"병" = bottle. Example: 물 한 병 주세요. (One bottle of water, please.)
+"번" = time(s); number. Example: 일주일에 두 번 가요. (I go twice a week.)
+"장" = sheet (counter). Example: 표 두 장 주세요. (Two tickets, please.)
+"살" = years old. Example: 저는 서른 살이에요. (I am thirty years old.)
+"자주" = often. Example: 자주 친구를 만나요. (I often meet friends.)
+"가끔" = sometimes. Example: 가끔 영화를 봐요. (I sometimes watch movies.)
+"아침" = morning; breakfast. Example: 아침에 운동해요. (I exercise in the morning.)
+"저녁" = evening; dinner. Example: 저녁에 집에 가요. (I go home in the evening.)
+"어제" = yesterday. Example: 어제 비가 왔어요. (It rained yesterday.)
+"내일" = tomorrow. Example: 내일 만나요. (See you tomorrow.)
+"매일" = every day. Example: 매일 한국어를 공부해요. (I study Korean every day.)
+"늦게" = late. Example: 어제 늦게 잤어요. (I went to bed late yesterday.)
+"아직" = still, not yet. Example: 아직 안 왔어요. (They haven't come yet.)
+"밥" = rice, meal. Example: 저는 밥을 먹어요. (I eat rice.)
+"불고기" = bulgogi. Example: 불고기가 맛있어요. (The bulgogi is delicious.)
+"김밥" = gimbap. Example: 김밥을 사요. (I buy gimbap.)
+"국" = soup. Example: 국이 뜨거워요. (The soup is hot.)
+"떡볶이" = tteokbokki. Example: 떡볶이가 많이 매워요. (The tteokbokki is very spicy.)
+"빵" = bread. Example: 아침에 빵을 먹어요. (I eat bread in the morning.)
+"소고기" = beef. Example: 소고기가 비싸요. (Beef is expensive.)
+"돼지고기" = pork. Example: 이 식당은 돼지고기가 유명해요. (This restaurant is famous for its pork.)
+"생선" = fish (as food). Example: 저는 생선을 좋아해요. (I like fish.)
+"두부" = tofu. Example: 두부가 싸요. (Tofu is cheap.)
+"과일" = fruit. Example: 과일을 좋아해요. (I like fruit.)
+"바나나" = banana. Example: 바나나를 먹어요. (I eat a banana.)
+"수박" = watermelon. Example: 여름에 수박을 먹어요. (I eat watermelon in summer.)
+"포도" = grapes. Example: 포도가 시장에 있어요. (There are grapes at the market.)
+"양파" = onion. Example: 양파가 싸요. (Onions are cheap.)
+"오이" = cucumber. Example: 오이가 신선해요. (The cucumber is fresh.)
+"마늘" = garlic. Example: 마늘을 조금 넣어요. (I add a little garlic.)
+"토마토" = tomato. Example: 토마토를 두 개 주세요. (Two tomatoes, please.)
+"소금" = salt. Example: 소금을 넣어요. (I add salt.)
+"간장" = soy sauce. Example: 간장을 조금 넣어요. (I add a little soy sauce.)
+"우유" = milk. Example: 아침에 우유를 마셔요. (I drink milk in the morning.)
+"차" = tea. Example: 따뜻한 차를 마셔요. (I drink warm tea.)
+"주스" = juice. Example: 오렌지 주스를 주문해요. (I order orange juice.)
+"맥주" = beer. Example: 맥주를 마셔요. (I drink beer.)
+"아이스크림" = ice cream. Example: 아이스크림이 차가워요. (The ice cream is cold.)
+"식당" = restaurant. Example: 식당에서 점심을 먹어요. (I have lunch at a restaurant.)
+"주문하다" = to order. Example: 음식을 주문해요. (I order food.)
+"마시다" = to drink. Example: 물을 마셔요. (I drink water.)
+"맛없다" = not tasty. Example: 이 국은 맛없어요. (This soup isn't tasty.)
+"짜다" = salty. Example: 국이 짜요. (The soup is salty.)
+"싱겁다" = bland. Example: 국이 조금 싱거워요. (The soup is a bit bland.)
+"배부르다" = full (after eating). Example: 많이 먹어서 배불러요. (I'm full because I ate a lot.)
+"주세요" = please give me. Example: 김밥 한 줄 주세요. (One roll of gimbap, please.)
+"맛있게 드세요" = enjoy your meal. Example: 음식이 나왔어요. 맛있게 드세요. (Your food is here. Enjoy your meal.)
+"계산하다" = to pay. Example: 카드로 계산해요. (I pay by card.)
+"반찬" = side dishes. Example: 반찬이 많아요. (There are many side dishes.)
+"젓가락" = chopsticks. Example: 젓가락이 필요해요. (I need chopsticks.)
+"그릇" = bowl. Example: 그릇이 작아요. (The bowl is small.)
+"마트" = supermarket. Example: 주말에 마트에 가요. (I go to the supermarket on the weekend.)
+"가게" = store, shop. Example: 가게가 가까워요. (The store is close.)
+"팔다" = to sell. Example: 이 가게는 옷을 팔아요. (This store sells clothes.)
+"카드" = card. Example: 카드를 써도 돼요? (Can I use a card?)
+"봉지" = plastic bag. Example: 봉지 하나 주세요. (One plastic bag, please.)
+"옷" = clothes. Example: 새 옷을 사요. (I buy new clothes.)
+"치마" = skirt. Example: 치마가 예뻐요. (The skirt is pretty.)
+"모자" = hat. Example: 모자가 싸요. (The hat is cheap.)
+"입다" = to wear (clothes). Example: 따뜻한 옷을 입어요. (I wear warm clothes.)
+"빨간색" = red. Example: 빨간색 모자가 예뻐요. (The red hat is pretty.)
+"노란색" = yellow. Example: 바나나는 노란색이에요. (Bananas are yellow.)
+"검은색" = black. Example: 검은색 신발을 신어요. (I wear black shoes.)
+"방" = room. Example: 제 방은 작아요. (My room is small.)
+"부엌" = kitchen. Example: 부엌에서 요리해요. (I cook in the kitchen.)
+"화장실" = restroom. Example: 화장실이 어디예요? (Where is the restroom?)
+"기숙사" = dormitory. Example: 저는 기숙사에서 살아요. (I live in a dormitory.)
+"문" = door. Example: 문을 닫아 주세요. (Please close the door.)
+"침대" = bed. Example: 침대에서 자요. (I sleep in the bed.)
+"의자" = chair. Example: 의자에 앉아요. (I sit on the chair.)
+"냉장고" = refrigerator. Example: 물이 냉장고에 있어요. (The water is in the refrigerator.)
+"선풍기" = electric fan. Example: 선풍기가 시원해요. (The fan is cool.)
+"이불" = blanket. Example: 이불이 따뜻해요. (The blanket is warm.)
+"거울" = mirror. Example: 거울이 화장실에 있어요. (The mirror is in the bathroom.)
+"커튼" = curtain. Example: 커튼을 닫아요. (I close the curtain.)
+"세탁기" = washing machine. Example: 세탁기가 고장 났어요. (The washing machine is broken.)
+"전자레인지" = microwave. Example: 전자레인지가 부엌에 있어요. (The microwave is in the kitchen.)
+"비누" = soap. Example: 비누로 손을 씻어요. (I wash my hands with soap.)
+"치약" = toothpaste. Example: 치약이 없어요. (There's no toothpaste.)
+"샴푸" = shampoo. Example: 샴푸가 없어요. (There's no shampoo.)
+"휴지" = toilet paper, tissue. Example: 휴지 좀 주세요. (Please give me some toilet paper.)
+"냄비" = pot. Example: 냄비에 물을 넣어요. (I pour water into the pot.)
+"컵" = cup, glass. Example: 컵이 어디 있어요? (Where is the cup?)
+"청소하다" = to clean. Example: 토요일에 방을 청소해요. (I clean my room on Saturday.)
+"빨래" = laundry. Example: 빨래가 많아요. (There's a lot of laundry.)
+"쓰레기통" = trash can. Example: 쓰레기통이 가득 찼어요. (The trash can is full.)
+"빗자루" = broom. Example: 빗자루로 쓸어요. (I sweep with a broom.)
+"세제" = detergent. Example: 세제가 필요해요. (I need detergent.)
+"버리다" = to throw away. Example: 쓰레기를 버려요. (I throw away the trash.)
+"널다" = to hang out (laundry). Example: 빨래를 널어요. (I hang out the laundry.)
+"가스" = gas. Example: 가스를 잠가요. (I turn off the gas.)
+"전기세" = electricity bill. Example: 전기세가 비싸요. (The electricity bill is expensive.)
+"월세" = monthly rent. Example: 월세가 얼마예요? (How much is the monthly rent?)
+"관리비" = maintenance fee. Example: 관리비를 매달 내요. (I pay the maintenance fee every month.)
+"계약" = contract. Example: 집 계약을 해요. (I sign a housing contract.)
+"집주인" = landlord. Example: 집주인이 친절해요. (The landlord is kind.)
+"전화하다" = to make a phone call. Example: 친구에게 전화해요. (I call a friend.)
+"인터넷" = internet. Example: 인터넷이 느려요. (The internet is slow.)
+"충전기" = charger. Example: 충전기를 빌려주세요. (Please lend me a charger.)
+"문자" = text message. Example: 문자를 보내요. (I send a text message.)
+"끄다" = to turn off. Example: 전등을 꺼요. (I turn off the light.)
+"일어나다" = to get up. Example: 아침 여섯 시에 일어나요. (I get up at six in the morning.)
+"자다" = to sleep. Example: 밤에 일찍 자요. (I go to bed early at night.)
+"요리하다" = to cook. Example: 주말에 요리해요. (I cook on the weekend.)
+"이웃" = neighbor. Example: 이웃이 친절해요. (The neighbors are kind.)
+"룸메이트" = roommate. Example: 룸메이트가 두 명 있어요. (I have two roommates.)
+"열쇠" = key. Example: 열쇠를 잃어버렸어요. (I lost my key.)
+"더럽다" = dirty. Example: 화장실이 더러워요. (The bathroom is dirty.)
+"조용하다" = quiet. Example: 우리 집은 조용해요. (Our house is quiet.)
+"좁다" = narrow, small (space). Example: 방이 좁아요. (The room is small.)
+"편하다" = comfortable. Example: 이 의자는 편해요. (This chair is comfortable.)
+"닫다" = to close. Example: 문을 닫아요. (I close the door.)
+"고장 나다" = to break down. Example: 냉장고가 고장 났어요. (The refrigerator broke down.)
+"지하철" = subway. Example: 지하철이 빨라요. (The subway is fast.)
+"기차" = train. Example: 기차가 와요. (The train is coming.)
+"역" = station. Example: 역이 어디예요? (Where is the station?)
+"표" = ticket. Example: 표를 사요. (I buy a ticket.)
+"비행기" = airplane. Example: 비행기가 커요. (The airplane is big.)
+"길" = road, way. Example: 길이 좁아요. (The road is narrow.)
+"교통카드" = transportation card. Example: 교통카드가 있어요. (I have a transportation card.)
+"입구" = entrance. Example: 입구에서 만나요. (Let's meet at the entrance.)
+"신호등" = traffic light. Example: 신호등이 빨개요. (The traffic light is red.)
+"사거리" = intersection. Example: 사거리에서 오른쪽이에요. (Turn right at the intersection.)
+"막차" = last bus/train. Example: 막차가 끊겼어요. (The last train has already gone.)
+"은행" = bank. Example: 은행에 가요. (I go to the bank.)
+"우체국" = post office. Example: 우체국이 근처에 있어요. (There's a post office nearby.)
+"출입국관리사무소" = immigration office. Example: 출입국관리사무소에 가요. (I go to the immigration office.)
+"학교" = school. Example: 학교가 가까워요. (The school is close.)
+"도서관" = library. Example: 도서관은 조용해요. (The library is quiet.)
+"서점" = bookstore. Example: 서점에서 책을 사요. (I buy a book at the bookstore.)
+"건물" = building. Example: 건물이 높아요. (The building is tall.)
+"대사관" = embassy. Example: 대사관에 가요. (I go to the embassy.)
+"앞" = front. Example: 은행 앞이에요. (It's in front of the bank.)
+"옆" = side, next to. Example: 편의점 옆이에요. (It's next to the convenience store.)
+"아래" = below, under. Example: 의자 아래에 있어요. (It's under the chair.)
+"오른쪽" = right side. Example: 오른쪽으로 가요. (Go to the right.)
+"직진" = going straight. Example: 직진하세요. (Please go straight.)
+"밖" = outside. Example: 밖에서 기다려요. (I wait outside.)
+"근처" = nearby. Example: 근처에 공원이 있어요. (There's a park nearby.)
+"거기" = there. Example: 거기에서 만나요. (Let's meet there.)
+"멀다" = far. Example: 학교가 멀어요. (The school is far.)
+"가다" = to go. Example: 학교에 가요. (I go to school.)
+"타다" = to ride, to take (a vehicle). Example: 택시를 타요. (I take a taxi.)
+"갈아타다" = to transfer (vehicles). Example: 시청역에서 갈아타요. (I transfer at City Hall Station.)
+"출발하다" = to depart. Example: 기차가 출발해요. (The train departs.)
+"건너다" = to cross. Example: 길을 건너요. (I cross the road.)
+"들어가다" = to go in. Example: 건물에 들어가요. (I go into the building.)
+"올라가다" = to go up. Example: 계단으로 올라가요. (I go up the stairs.)
+"돌아가다" = to go back. Example: 집에 돌아가요. (I go back home.)
+"지나가다" = to pass by. Example: 은행을 지나가세요. (Please go past the bank.)
+"서다" = to stop, to stand. Example: 버스가 여기에 서요. (The bus stops here.)
+"운전하다" = to drive. Example: 저는 운전해요. (I drive.)
+"길을 잃다" = to get lost. Example: 길을 잃었어요. (I got lost.)
+"돈을 찾다" = to withdraw money. Example: 은행에서 돈을 찾아요. (I withdraw money at the bank.)
+"통장" = bankbook. Example: 통장을 만들어요. (I open a bank account.)
+"계좌" = bank account. Example: 계좌 번호를 써요. (I write the account number.)
+"현금인출기" = ATM. Example: 현금인출기가 저기 있어요. (The ATM is over there.)
+"편지" = letter. Example: 편지를 써요. (I write a letter.)
+"우표" = stamp. Example: 우표를 사요. (I buy a stamp.)
+"받다" = to receive. Example: 소포를 받아요. (I receive a package.)
+"외국인등록증" = alien registration card. Example: 외국인등록증을 만들어요. (I get an alien registration card.)
+"얼굴" = face. Example: 얼굴이 작아요. (Their face is small.)
+"코" = nose. Example: 코가 막혀요. (My nose is stuffy.)
+"귀" = ear. Example: 귀가 아파요. (My ear hurts.)
+"어깨" = shoulder. Example: 어깨가 아파요. (My shoulder hurts.)
+"팔" = arm. Example: 팔을 다쳤어요. (I hurt my arm.)
+"다리" = leg. Example: 다리가 아파요. (My leg hurts.)
+"배" = stomach. Example: 배가 아파요. (My stomach hurts.)
+"등" = back. Example: 등이 아파요. (My back hurts.)
+"이" = tooth. Example: 이가 아파요. (My tooth hurts.)
+"손가락" = finger. Example: 손가락을 다쳤어요. (I hurt my finger.)
+"열" = fever. Example: 열이 나요. (I have a fever.)
+"감기" = cold, flu. Example: 감기에 걸렸어요. (I caught a cold.)
+"콧물" = runny nose. Example: 콧물이 나요. (I have a runny nose.)
+"환자" = patient. Example: 환자가 많아요. (There are many patients.)
+"복통" = stomachache. Example: 복통이 있어요. (I have a stomachache.)
+"상처" = wound. Example: 상처가 아파요. (The wound hurts.)
+"병원" = hospital. Example: 병원에 가요. (I go to the hospital.)
+"간호사" = nurse. Example: 간호사가 친절해요. (The nurse is kind.)
+"주사" = injection. Example: 주사를 맞아요. (I get an injection.)
+"진료" = medical examination. Example: 진료를 받아요. (I see the doctor.)
+"처방전" = prescription. Example: 처방전이 있어요. (I have a prescription.)
+"약국" = pharmacy. Example: 약국에서 약을 사요. (I buy medicine at the pharmacy.)
+"수술" = surgery. Example: 내일 수술을 해요. (I have surgery tomorrow.)
+"치과" = dentist. Example: 치과에 가요. (I go to the dentist.)
+"검사" = test, examination. Example: 피 검사를 해요. (I get a blood test.)
+"다치다" = to get hurt. Example: 손을 다쳤어요. (I hurt my hand.)
+"토하다" = to vomit. Example: 아침에 토했어요. (I threw up this morning.)
+"건강하다" = healthy. Example: 할아버지는 건강해요. (My grandfather is healthy.)
+"기쁘다" = glad, happy. Example: 오늘 정말 기뻐요. (I'm really happy today.)
+"화나다" = to get angry. Example: 친구가 화났어요. (My friend is angry.)
+"걱정하다" = to worry. Example: 엄마가 걱정해요. (My mom is worried.)
+"외롭다" = lonely. Example: 혼자 있으면 외로워요. (I feel lonely when I'm alone.)
+"심심하다" = bored. Example: 집에서 심심해요. (I'm bored at home.)
+"긴장하다" = to be nervous. Example: 시험 때문에 긴장해요. (I'm nervous because of the exam.)
+"즐겁다" = enjoyable, fun. Example: 여행이 즐거워요. (The trip is fun.)
+"재미있다" = interesting, fun. Example: 한국어가 재미있어요. (Korean is interesting.)
+"작다" = small. Example: 제 방은 작아요. (My room is small.)
+"적다" = few, little. Example: 돈이 적어요. (I have little money.)
+"나쁘다" = bad. Example: 기분이 나빠요. (I'm in a bad mood.)
+"느리다" = slow. Example: 인터넷이 느려요. (The internet is slow.)
+"쉽다" = easy. Example: 이 문제는 쉬워요. (This question is easy.)
+"힘들다" = hard, tiring. Example: 일이 힘들어요. (The work is hard.)
+"짧다" = short. Example: 치마가 짧아요. (The skirt is short.)
+"낮다" = low. Example: 의자가 낮아요. (The chair is low.)
+"가볍다" = light (weight). Example: 이 가방은 가벼워요. (This bag is light.)
+"착하다" = kind, good-natured. Example: 동생이 착해요. (My younger sibling is kind.)
+"강하다" = strong. Example: 그 사람은 힘이 강해요. (That person is strong.)
+"바쁘다" = busy. Example: 요즘 많이 바빠요. (I'm very busy these days.)
+"회사" = company. Example: 저는 회사에 다녀요. (I work at a company.)
+"사장님" = boss, company owner. Example: 사장님은 사무실에 계세요. (The boss is in the office.)
+"반장" = team leader, foreman. Example: 반장님이 저를 도와줘요. (The team leader helps me.)
+"직원" = employee. Example: 이 회사는 직원이 많아요. (This company has many employees.)
+"사무실" = office. Example: 사무실은 이층에 있어요. (The office is on the second floor.)
+"일하다" = to work. Example: 저는 공장에서 일해요. (I work at a factory.)
+"출근하다" = to go to work. Example: 저는 아침에 출근해요. (I go to work in the morning.)
+"야근" = night overtime. Example: 오늘 야근이 있어요. (There's night overtime today.)
+"특근" = holiday work, extra shift. Example: 토요일에 특근이 있어요. (There's an extra shift on Saturday.)
+"휴게 시간" = break time. Example: 휴게 시간에 커피를 마셔요. (I drink coffee during the break.)
+"주간" = day shift. Example: 저는 이번 주에 주간 근무예요. (I'm on the day shift this week.)
+"지각하다" = to be late (for work). Example: 오늘 지각해서 죄송해요. (Sorry I was late today.)
+"월급" = monthly salary. Example: 월급은 매달 받아요. (The salary is paid every month.)
+"수당" = allowance, extra pay. Example: 야근 수당을 받아요. (I get night overtime pay.)
+"공제" = deduction. Example: 월급에서 공제가 있어요. (There are deductions from the salary.)
+"급여명세서" = pay slip. Example: 급여명세서를 확인해요. (I check my pay slip.)
+"시급" = hourly wage. Example: 이 공장은 시급이 높아요. (This factory's hourly wage is high.)
+"4대 보험" = the 4 mandatory insurances. Example: 4대 보험에 가입해요. (I sign up for the 4 mandatory insurances.)
+"근로계약서" = employment contract. Example: 근로계약서에 서명해요. (I sign the employment contract.)
+"비자" = visa. Example: 비자가 필요해요. (I need a visa.)
+"사업장" = workplace. Example: 사업장 주소를 알아요? (Do you know the workplace address?)
+"서명하다" = to sign. Example: 여기에 서명해 주세요. (Please sign here.)
+"신청하다" = to apply. Example: 휴가를 신청해요. (I apply for leave.)
+"휴일" = holiday, day off. Example: 일요일은 휴일이에요. (Sunday is a day off.)
+"쉬는 날" = day off. Example: 쉬는 날에 집에서 쉬어요. (On my day off I rest at home.)
+"휴가" = leave, vacation. Example: 다음 주에 휴가예요. (I'm on leave next week.)
+"끝나다" = to end. Example: 일이 여섯 시에 끝나요. (Work ends at six.)
+"보고하다" = to report. Example: 팀장님께 보고해요. (I report to the team manager.)
+"확인하다" = to check. Example: 제품을 확인해요. (I check the products.)
+"이해하다" = to understand. Example: 설명을 이해해요. (I understand the explanation.)
+"부탁하다" = to ask a favor. Example: 팀장님께 부탁해요. (I ask the team manager for a favor.)
+"회의" = meeting. Example: 아침에 회의가 있어요. (There's a meeting in the morning.)
+"제품" = product. Example: 이 제품은 한국에서 만들어요. (This product is made in Korea.)
+"담당" = person in charge. Example: 누가 이 일 담당이에요? (Who is in charge of this work?)
+"실수" = mistake. Example: 제가 실수했어요. (I made a mistake.)
+"열심히" = hard, diligently. Example: 저는 열심히 일해요. (I work hard.)
+"천천히" = slowly. Example: 천천히 말해 주세요. (Please speak slowly.)
+"잘 모르겠어요" = I'm not sure. Example: 이것은 잘 모르겠어요. (I'm not sure about this.)
+"사직하다" = to resign. Example: 다음 달에 사직해요. (I'm resigning next month.)
+"면접" = job interview. Example: 내일 면접이 있어요. (I have a job interview tomorrow.)
+"경력" = work experience. Example: 저는 경력이 이 년이에요. (I have two years of work experience.)
+"선배" = senior (colleague). Example: 선배가 저에게 일을 알려 줘요. (My senior teaches me the work.)
+"고용주" = employer. Example: 고용주가 공장에 왔어요. (The employer came to the factory.)
+"노동부" = Ministry of Employment and Labor. Example: 노동부에 문의해요. (I ask the Ministry of Labor.)
+"안전모" = safety helmet. Example: 안전모를 써요. (I wear a safety helmet.)
+"안전화" = safety shoes. Example: 안전화를 신어요. (I wear safety shoes.)
+"마스크" = mask. Example: 마스크를 써요. (I wear a mask.)
+"작업복" = work clothes. Example: 작업복을 입어요. (I wear work clothes.)
+"안전벨트" = safety belt. Example: 안전벨트를 매요. (I fasten the safety belt.)
+"보호구" = protective equipment. Example: 보호구를 꼭 착용해요. (Protective equipment must be worn.)
+"기계" = machine. Example: 기계가 커요. (The machine is big.)
+"드라이버" = screwdriver. Example: 드라이버를 주세요. (Please give me the screwdriver.)
+"용접" = welding. Example: 용접은 위험해요. (Welding is dangerous.)
+"나사" = screw. Example: 나사를 조여요. (I tighten the screw.)
+"칼" = knife. Example: 칼은 위험해요. (Knives are dangerous.)
+"삽" = shovel. Example: 삽으로 땅을 파요. (I dig the ground with a shovel.)
+"전선" = electric wire. Example: 전선을 만지지 마세요. (Don't touch the electric wires.)
+"스위치" = switch. Example: 스위치를 눌러요. (I press the switch.)
+"펜치" = pliers. Example: 펜치로 철사를 잘라요. (I cut the wire with pliers.)
+"나무" = wood, tree. Example: 나무가 무거워요. (The wood is heavy.)
+"상자" = box. Example: 상자를 옮겨요. (I move the box.)
+"종이" = paper. Example: 종이로 포장해요. (I wrap it with paper.)
+"시멘트" = cement. Example: 시멘트가 많아요. (There's a lot of cement.)
+"모래" = sand. Example: 모래를 옮겨요. (I move the sand.)
+"옮기다" = to move (something). Example: 짐을 옮겨요. (I move the load.)
+"자르다" = to cut. Example: 철사를 잘라요. (I cut the wire.)
+"조립하다" = to assemble. Example: 기계를 조립해요. (I assemble the machine.)
+"쌓다" = to stack. Example: 상자를 쌓아요. (I stack the boxes.)
+"당기다" = to pull. Example: 줄을 당겨요. (I pull the rope.)
+"고치다" = to repair. Example: 기계를 고쳐요. (I repair the machine.)
+"싣다" = to load. Example: 트럭에 짐을 실어요. (I load the goods onto the truck.)
+"내리다" = to unload, to take down. Example: 짐을 내려요. (I unload the goods.)
+"위험" = danger. Example: 여기는 위험해요. (It's dangerous here.)
+"조심" = caution. Example: 조심! 바닥이 미끄러워요. (Careful! The floor is slippery.)
+"금지" = prohibition. Example: 사진 촬영 금지예요. (No photography.)
+"비상구" = emergency exit. Example: 비상구는 저기예요. (The emergency exit is over there.)
+"안전" = safety. Example: 안전이 제일 중요해요. (Safety is the most important.)
+"사고" = accident. Example: 사고가 났어요. (An accident happened.)
+"연기" = smoke. Example: 연기가 많이 나요. (There's a lot of smoke.)
+"119" = 119 (fire emergency number). Example: 119에 전화하세요. (Call 119.)
+"화재" = fire (blaze). Example: 화재가 났어요. (A fire broke out.)
+"구급상자" = first-aid kit. Example: 구급상자는 사무실에 있어요. (The first-aid kit is in the office.)
+"떨어지다" = to fall (from a height). Example: 물건이 떨어져요. (Things are falling.)
+"뜨겁다" = hot (objects). Example: 기계가 뜨거워요. (The machine is hot.)
+"농장" = farm. Example: 농장에서 일해요. (I work on a farm.)
+"배" = ship, boat. Example: 배를 타고 일해요. (I work on a boat.)
+"공사장" = construction site. Example: 공사장은 시끄러워요. (The construction site is noisy.)
+"어선" = fishing boat. Example: 어선이 바다에 있어요. (The fishing boat is at sea.)
+"논" = rice paddy. Example: 논에서 일해요. (I work in the rice paddy.)
+"트랙터" = tractor. Example: 트랙터를 운전해요. (I drive a tractor.)
+"주다" = to give. Example: 친구에게 선물을 줘요. (I give a present to a friend.)
+"빌리다" = to borrow. Example: 친구한테 우산을 빌려요. (I borrow an umbrella from a friend.)
+"아주" = very. Example: 오늘 아주 바빠요. (I'm very busy today.)
+"조금" = a little. Example: 한국어를 조금 해요. (I speak a little Korean.)
+"다시" = again. Example: 다시 말해 주세요. (Please say it again.)
+"그리고" = and; and then. Example: 밥을 먹어요. 그리고 커피를 마셔요. (I eat. Then I drink coffee.)
+"그래서" = so, therefore. Example: 아파요. 그래서 쉬어요. (I'm sick. So I rest.)
+"아이" = child. Example: 아이가 학교에 가요. (The child goes to school.)
+"정말" = really. Example: 정말 고마워요. (Thank you so much.)
+"모두" = all, everyone. Example: 모두 열심히 일해요. (Everyone works hard.)
+"물어보다" = to ask. Example: 사장님께 물어봐요. (I ask the boss.)
+"대답하다" = to answer. Example: 질문에 대답해요. (I answer the question.)
+"생각하다" = to think. Example: 가족을 생각해요. (I think about my family.)
+"앉다" = to sit. Example: 여기에 앉으세요. (Please sit here.)
+"울다" = to cry. Example: 아기가 울어요. (The baby is crying.)
+"부르다" = to call; to sing. Example: 이름을 불러요. (I call the name.)
+"우산" = umbrella. Example: 비가 와요. 우산이 필요해요. (It's raining. I need an umbrella.)
+"죄송하다" = to be sorry (polite). Example: 늦어서 죄송해요. (I'm sorry I'm late.)
+"또" = again; also. Example: 내일 또 만나요. (See you again tomorrow.)
+"거의" = almost. Example: 일이 거의 끝났어요. (The work is almost finished.)
+"전혀" = not at all. Example: 한국어를 전혀 몰라요. (I don't know Korean at all.)
+"함께" = together. Example: 가족과 함께 살아요. (I live together with my family.)
+"계속" = continuously. Example: 계속 일해요. (I keep working.)
+"맞다" = to be correct; to fit. Example: 네, 맞아요. (Yes, that's right.)
+"필요하다" = to need. Example: 돈이 필요해요. (I need money.)
+"늦다" = to be late. Example: 회사에 늦었어요. (I was late for work.)
+"예약하다" = to book, to reserve. Example: 식당을 예약해요. (I book a table at a restaurant.)
+"설명하다" = to explain. Example: 방법을 설명해 주세요. (Please explain how.)
+"잡다" = to hold; to catch. Example: 손을 잡아요. (I hold hands.)
+"바꾸다" = to change, to exchange. Example: 돈을 바꿔요. (I exchange money.)
+"사진" = photo. Example: 사진을 찍어요. (I take a photo.)
+After a noun ending in a vowel, the topic marker is 는. I am a student.
+After a noun ending in a consonant, the topic marker is 은. The teacher is Korean.
+이것 ends in a consonant (ㅅ), so it takes the topic marker 은. This is a book.
+어머니 ends in a vowel, so it takes the topic marker 는. My mother is a cook.
+오늘 ends in a consonant (ㄹ), so it takes the topic marker 은. Today is Monday.
+A subject ending in a vowel takes 가, and 오다 takes no object (을/를). It's raining.
+A subject ending in a consonant takes 이, and 아프다 takes no object. My eyes hurt.
+날씨 ends in a vowel, so the subject takes 가. The weather is nice.
+책 ends in a consonant, so the subject takes 이 (책가 and 책는 are wrong). There is a book over there.
+누구 ends in a vowel, so the subject takes 가. Who is the doctor?
+An object ending in a vowel takes 를. I drink coffee.
+An object ending in a consonant takes 을. I eat rice.
+한국어 ends in a vowel, so the object takes 를. I study Korean.
+만나다 takes an object with 을/를, and 친구 ends in a vowel, so 를. I meet a friend.
+책 ends in a consonant, so the object takes 을. I read a book.
+좋아하다 (a verb) takes an object with 을/를; 김치 ends in a vowel, so 를. I like kimchi.
+A destination of movement (going to a place) takes 에; 에게 is only for people/animals. I go to school.
+A specific time takes 에. I get up at seven.
+Days/times take 에. On Monday I go to the office.
+The location of things with 있어요 takes 에. There is a computer on the desk.
+The place where something exists with 있다/없다 takes 에. There is a cat at our house.
+The place of existence with 있다 takes 에. I am at the bank now.
+The place where an activity (working) happens takes 에서. I work at a factory.
+The place of an activity (eating) takes 에서. I have lunch at a restaurant.
+The place of an activity takes 에서. I exercise at the park.
+An activity (watching) in a place takes 에서. I watch TV at home.
+Asking where someone works uses 에서. Where do you work?
+The place of an activity (buying) takes 에서. I buy milk at the convenience store.
+A person as the receiver takes 에게 (not 에). I call a friend.
+A person as the receiver takes 한테/에게. I give a present to my younger sibling.
+A person as the receiver takes 에게. I send an email to the director.
+An animal as the receiver takes 에게; 에 is used for objects. I give food to the cat.
+The person being addressed takes 에게. I ask the teacher.
+도 means 'also' and replaces 은/는/이/가. My friend drinks coffee. I also drink coffee.
+도 means 'also/too'. It rained yesterday. It's raining today too.
+도 means 'also'. My older brother is a doctor. My older sister is also a doctor.
+도 replaces 를 to mean 'also'. I study Korean. I also study English.
+도 replaces 를 to mean 'also'. I like strawberries. I also like apples.
+만 means 'only'; 물를 is wrong. I only drink water. No other drinks.
+만 means 'only'. Only students are in the classroom. The teacher isn't there.
+만 means 'only'. I only eat vegetables. Not meat.
+만 means 'only/just'. Today I worked only one hour.
+부터 marks a starting time ('from'). I work from nine to six.
+까지 marks an end point ('until'). I work from 9 a.m. until 6 p.m.
+에서 ... 까지 means 'from ... to'. It's a ten-minute walk from home to the office.
+부터 marks the start; 까지 doesn't fit with 시작하다. Class starts at two.
+부터 marks the start of a time range. The Korean exam is from March 1 to March 5.
+와 is used after a vowel ('with'); 과 after a consonant. I watch a movie with a friend.
+과 is used after a consonant (ㅁ). I go to school with the teacher.
+빵 ends in a consonant, so 'and' is 과. I buy bread and milk.
+사과 ends in a vowel, so 'and' is 와. There are apples and bananas.
+하고 means 'with/and' and never changes form. I live with my younger sibling.
+하고 links two nouns ('and'). Mom and Dad are in my hometown.
+Means of transport take (으)로; after a vowel use 로. I go by bus.
+After the consonant ㄹ, use 로 (not 으로). I go to the office by subway.
+Means of transport take 로 after a vowel. I came by bicycle.
+Tools/means take (으)로; after a consonant (other than ㄹ) use 으로. I eat with my hands.
+Languages/tools take 로 after a vowel. I speak in Korean.
+Direction takes (으)로; 오른쪽 ends in the consonant ㄱ, so 으로. Please go to the right.
+보다 means 'than' and is used for comparisons. Today is colder than yesterday.
+보다 marks what is being compared. The subway is faster than the bus.
+보다 marks what is being compared. My older sibling is taller than me.
+After a consonant, use 이에요. I am a student.
+After a vowel, use 예요. That person is a doctor.
+민수 ends in a vowel, so 예요. My name is Minsu.
+가방 ends in a consonant (ㅇ), so 이에요. This is a bag.
+친구 ends in a vowel, so 예요. That person is my friend.
+한국 ends in a consonant, so 이에요. This is Korea.
+The negative 'is not' is N이/가 아니에요; 의사 ends in a vowel, so 가. I am not a doctor.
+책 ends in a consonant, so N이 아니에요. This is not a book.
+사람 ends in a consonant, so 이 아니에요. I am not Korean.
+The correct form of 'is not' is 아니에요 (not 안이에요 or 아니예요). I am not Korean.
+'Is not' is expressed with 이/가 아니에요. That is not my umbrella.
+Since they have to buy milk, there is none: 없어요. 있다/없다 are for existence; 이에요/아니에요 mean 'is/is not'. There's no milk in the fridge, so I buy milk.
+The family is in Indonesia, so there is none in Korea: 없어요. I have no family in Korea. My family is in Indonesia.
+It contrasts with '누나는 없어요', so the older brother exists: 있어요. I have one older brother. I don't have an older sister.
+What someone has takes 이/가 with 있다; 시계 ends in a vowel, so 가. I have a watch.
+The subject of 없다 takes 이/가; 에어컨 ends in a consonant, so 이. There's no air conditioner in the office.
+The 'no' answer to 있어요 is 없어요 (not 안 있어요). A: Do you have a dictionary? B: No, I don't.
+여기 is a place word ('here') and can be followed by 에; 이/그/저 must be followed by a noun. Please sit here.
+이 ('this') stands before a noun; 이것/이거 is a noun on its own. This person is my friend.
+저기 ('over there') is a place word; 저 must be followed by a noun. The restroom is over there.
+어디 is used to ask about a place. Where is the restroom? Over there.
+뭐 (무엇) is used to ask about a thing or a name. What is your name? Minsu.
+누구 is used to ask about a person. Who is that? That's our teacher.
+몇 is used to ask about a number/time (몇 시). From what time does work start today? From nine.
+몇 + counter is used to ask about a number. How many people are in your family? Four.
+언제 is used to ask about time. When is your birthday? May 5.
+어디 + 에서 asks where an activity happens. Where do you work? I work at a hospital.
+Things are counted with native Korean numbers + 개 (한 개). There is one apple in the fridge.
+People are counted with native numbers + 명 (두 명). There are two students in the classroom.
+Hours use native numbers (세, not 삼) + 시. It's three o'clock now.
+Minutes use Sino-Korean numbers + 분 (십 분). It's ten past three now.
+Money uses Sino-Korean numbers + 원 (삼천 원). This apple costs three thousand won.
+Books are counted with native numbers + 권 (세 권). There are three books.
+Drinks in cups are counted with native numbers + 잔 (두 잔). Two cups of coffee, please.
+Animals are counted with native numbers + 마리 (네 마리). There are four cats.
+Age uses native numbers + 살 (세 살). My daughter is three years old.
+Animals use the counter 마리. There is one chicken.
+Floor numbers use Sino-Korean numbers + 층 (삼 층). The office is on the third floor.
+마시다 + -아/어요 becomes 마셔요 (시 + 어 → 셔). Meaning: 'I drink coffee every morning.'
+The stem 가- ends in the vowel ㅏ, so 가 + 아요 merges into 가요. Meaning: 'My younger sibling goes to school.'
+덥다 is an ㅂ-irregular adjective: ㅂ changes to 우, giving 더워요. Meaning: 'It's really hot in summer.'
+The last vowel of the stem 먹- is ㅓ, so it takes -어요: 먹어요. Meaning: 'I eat Korean food.'
+오다 + 아요 merges into 와요. Meaning: 'It's raining outside now.'
+The stem 있- has the vowel ㅣ (ㅓ-type), so it takes -어요: 있어요. Meaning: 'Our company is in Seoul.'
+A stem ending in a vowel (하-) takes -ㅂ니다: 합니다. 합니까 is the question form. Meaning: 'I work at a factory.'
+A stem ending in a consonant (읽-) takes -습니다. -습니까 is the question form. Meaning: 'The students read books.'
+A stem ending in a vowel (타-) takes -ㅂ니다: 탑니다. Meaning: 'I take the bus every day.'
+A formal polite question uses -(스)ㅂ니까, and 계시다 becomes 계십니까. Meaning: 'Is the teacher in the classroom?'
+춥다 ends in a consonant, so it takes -습니다: 춥습니다. Meaning: 'The weather is cold today.'
+A formal question with 이다 uses 입니까 (입니다 is a statement). Meaning: 'How much is this bag?'
+A stem ending in a consonant (앉-) + -으세요 makes a polite request. Meaning: 'Teacher, please sit here.'
+For respected people, the honorific word 계시다 → 계세요 is used. Meaning: 'The director is in the office now.'
+A stem ending in a consonant + -으세요 (honorific). Meaning: 'Grandfather reads the newspaper.'
+A stem ending in a vowel + -세요 (without 으). Meaning: 'Mother goes to the market.'
+A stem ending in ㄹ (살다) drops ㄹ before -세요: 사세요. Meaning: 'Where do you live, teacher?'
+The honorific form of 먹다 is 드시다, so it becomes 드세요. Meaning: 'Please eat a lot.'
+A prohibition is made with stem + -지 마세요. Meaning: 'Don't smoke here.'
+Prohibition: verb stem + -지 마세요. Meaning: 'Don't talk loudly in class.'
+Prohibition: 하다 + -지 마세요. Meaning: 'Don't worry.'
+-지 마세요 must attach directly to the verb stem. Meaning: 'Don't close the door.'
+Prohibition: stem + -지 마세요. Meaning: 'Don't be late for the appointment.'
+Desire: stem + -고 싶다; 싶다 + 어요 becomes 싶어요. Meaning: 'I want to work in Korea.'
+Your own desire: stem + -고 싶어요. Meaning: 'I want to watch a movie on the weekend.'
+싶다 has the vowel ㅣ, so it takes -어요: 싶어요. Meaning: 'I want to learn Korean.'
+Negative form: -고 싶지 않다, and 않다 + 아요 becomes 않아요. Meaning: 'I don't want to eat anything today.'
+싶다 ends in a consonant, so it takes -습니다: 싶습니다. Meaning: 'I want to go to my hometown during my leave.'
+The negation 안 is placed before the verb. Meaning: 'I don't eat meat.'
+With 하다, 못 is placed before 해요: 운전을 못 해요. Meaning: 'I can't drive. I don't have a license.'
+안 + verb: 안 가요 (가아요 merges into 가요). Meaning: 'I'm not going to school today.'
+안 goes before the adjective; 맵다 (ㅂ-irregular) becomes 매워요. Meaning: 'This food isn't spicy.'
+부르다 is 르-irregular: 부르 + 어요 → 불러요, with 못 in front. Meaning: 'My throat hurts, so I can't sing.'
+못 + verb means being unable; 읽- takes -어요. Meaning: 'I don't know Korean, so I can't read the book.'
+Past tense: 만나 + 았어요 merges into 만났어요 (with 어제). Meaning: 'I met a friend yesterday.'
+오다 + 았어요 merges into 왔어요 (past, with 지난주). Meaning: 'I came to Korea last week.'
+The vowel ㅗ in 좋- takes -았어요. Meaning: 'The weather was nice yesterday.'
+하다 + 였어요 becomes 했어요. Meaning: 'I worked a lot at the office yesterday.'
+The vowel ㅏ in 살- takes -았어요: 살았어요. Meaning: 'I lived in Indonesia last year.'
+아프다: ㅡ drops, so 아파 + ㅆ어요 → 아팠어요. Meaning: 'I was sick last week.'
+Future plan: stem ending in a vowel + -ㄹ 거예요. Meaning: 'I will watch a movie with a friend tomorrow.'
+쉬다 + -ㄹ 거예요 → 쉴 거예요. Meaning: 'I will rest at home on the weekend.'
+A stem ending in a consonant + -을 거예요. Meaning: 'What will you eat tomorrow evening?'
+가다 + -ㄹ 거예요 → 갈 거예요 (future). Meaning: 'I will go to Korea next month.'
+오다 + -ㄹ 거예요 → 올 거예요. Meaning: 'It will rain tomorrow.'
+A stem ending in ㄹ just adds 거예요 without another ㄹ: 살 거예요. Meaning: 'I will live in Seoul from next month.'
+Reason: 오다 + 아서 → 와서. Meaning: 'Because it's raining, I'm staying at home.'
+아프다: ㅡ drops, then + 아서 → 아파서. Meaning: 'My stomach hurts, so I take medicine.'
+-아/어서 also shows a sequence of actions: 가다 + 아서 → 가서. Meaning: 'I go to the market and buy apples.'
+맵다 (ㅂ-irregular): ㅂ → 우 + 어서 → 매워서. Meaning: 'It's too spicy, so I can't eat it.'
+The vowel ㅗ in 좋- takes -아서: 좋아서. Meaning: 'I like Korean songs, so I often listen to them.'
+걸리다 + 어서 → 걸려서 (리 + 어 → 려). Meaning: 'I caught a cold yesterday, so I couldn't go to work.'
+Joining two actions: stem + -고 with no added vowel. Meaning: 'I eat and then drink coffee.'
+Joining two qualities: stem + -고. Meaning: 'These clothes are pretty and cheap.'
+-고 always attaches directly to the stem. Meaning: 'This restaurant's food is tasty and cheap.'
+-고 joins actions without changing the stem. Meaning: 'Today I cleaned the house and also did the laundry.'
+Condition: stem ending in a consonant + -으면. Meaning: 'If you have time, let's go together.'
+A stem ending in a vowel + -면. Meaning: 'If it rains, I'll stay at home.'
+좋- ends in a consonant, so + -으면. Meaning: 'If the weather is nice, I go to the mountains.'
+고프- ends in a vowel (ㅡ), so just -면. Meaning: 'If you're hungry, please eat this.'
+A stem ending in a vowel + -면 (the 르-irregular change only happens before 아/어). Meaning: 'If you don't know, just ask.'
+A stem ending in ㄹ takes -면 (not -으면). Meaning: 'If it's far, take a taxi.'
+Ability: -(으)ㄹ 수 있다. Meaning: 'I can speak Korean.'
+먹- ends in a consonant, so -을 수 없다. Meaning: 'I can't eat spicy food.'
+Inability: vowel stem + -ㄹ 수 없다. Meaning: 'I'm busy today, so I can't go with you.'
+A stem ending in a consonant + -을 수 있다. Meaning: 'Can we take photos here?'
+-을 수 없어요 with 없다 + 어요. Meaning: 'This book is difficult, so I can't read it.'
+부르다 ends in a vowel + -ㄹ 수 있다 → 부를 수 있어요. Meaning: 'I can sing Korean songs.'
+Obligation: -아/어야 하다; 일어나 + 야 해요. Meaning: 'I have to get up early tomorrow.'
+Obligation: stem + -어야 하다. Meaning: 'I have to take medicine.'
+하다 + -아/어야 → 해야 해요. Meaning: 'To work in Korea, you must study Korean.'
+The vowel ㅓ in 벗- takes -어야 해요. Meaning: 'You have to take off your shoes here.'
+오다 + 아야 → 와야 해요. Meaning: 'You have to come to the office by nine.'
+Prohibition: -(으)면 안 되다. Meaning: 'You must not take photos here.'
+A stem ending in a consonant + -으면 안 돼요. Meaning: 'You must not be late for work.'
+A stem ending in ㄹ + -면. Meaning: 'You must not be noisy in the library.'
+A vowel stem + -면 안 돼요. Meaning: 'You must not drink alcohol after taking medicine.'
+A vowel stem + -면 안 돼요. Meaning: 'You must not look at your phone while working.'
+-지만 attaches directly to the stem and shows contrast. Meaning: 'This food is spicy but delicious.'
+-지만 means 'but'. Meaning: 'I study Korean, but it's still hard.'
+-지만 never uses 으/아/어. Meaning: 'The work is hard, but the pay is good.'
+Past + -지만: 공부했- + 지만. Meaning: 'I studied hard yesterday, but the exam was difficult.'
+Suggestion: consonant stem + -을까요?. Meaning: 'Shall we have lunch together?'
+A vowel stem + -ㄹ까요?. Meaning: 'Shall we watch a movie together this weekend?'
+만나다 + -ㄹ까요? → 만날까요. Meaning: 'Where shall we meet?'
+A stem ending in ㄹ + -까요 (no extra ㄹ). Meaning: 'Shall I open the window?'
+Request: stem + -아/어 주세요; 하다 → 해 주세요. Meaning: 'Excuse me, please say it once more.'
+The vowel ㅕ/ㅓ in 열- takes -어 주세요. Meaning: 'It's hot. Please open the door.'
+돕다 (ㅂ-irregular) → 도와 주세요. Meaning: 'Please help me.'
+쓰다: ㅡ drops → 써 + 주세요. Meaning: 'Please write your name here.'
+Stem + -어 주세요 (the vowel ㅣ takes 어). Meaning: 'Please take a photo of me.'
+In the middle of doing: verb + -는 중이다. Meaning: 'I'm in a meeting now.'
+-는 중이다 is used with all verbs; 중 ends in a consonant, so 이에요. Meaning: 'I'm eating right now.'
+Verb + -는 중이에요 = in the middle of. Meaning: 'I'm studying Korean right now.'
+Pattern: -는 중이에요 'in the middle of'. Meaning: 'Dad is on the phone right now.'
+듣다 (ㄷ-irregular): ㄷ → ㄹ before a vowel: 들어요. Meaning: 'I listen to music every day.'
+묻다 'to ask' (ㄷ-irregular): ㄷ → ㄹ before a vowel: 물어요. Meaning: 'I don't know the way, so I ask people.'
+낫다 (ㅅ-irregular): ㅅ drops before a vowel: 나아요. Meaning: 'If you take medicine, the cold gets better quickly.'
+모르다 (르-irregular): 모르 + 아요 → 몰라요. Meaning: 'I don't know that person.'
+고프다: ㅡ drops and, after ㅗ, takes -아서 → 고파서. Meaning: 'I'm hungry, so I eat.'
+병원에 같이 가요 means 'go to the hospital together'. 병원 = hospital, 같이 = together.
+7시에 집에 가요 = 'go home at 7'. 회사 = office/company, 집 = home.
+비가 와요 = it's raining, 우산을 가져오세요 = please bring an umbrella.
+아파요 means 'sick/hurts'. 못 가요 = can't go.
+수업은 내일 9시예요 = class is tomorrow at 9. 늦지 마세요 = don't be late.
+버스 정류장에 있어요 = at the bus stop.
+식당에서 만나요 = meet at the restaurant. 저녁 = evening/dinner, 밥 = rice/meal.
+선물이 정말 좋아요 = the gift is really great. 감사합니다 = thank you.
+지금 일해요 = working now.
+오늘 공부해요 = studying today. 시험 = exam.
+생일 축하해요 = happy birthday.
+돈이 없어요 = I have no money; 만 원 = 10,000 won; 보내 주세요 = please send.
+24시간 = 24 hours, 매일 열어요 = open every day. 편의점 = convenience store.
+우유 1,500원 = milk 1,500 won. 빵 = bread.
+오늘은 쉬어요 = closed today, 내일 오세요 = please come tomorrow.
+세일 50% = 50 percent sale. 옷 가게 = clothing store.
+2층 = 2nd floor, 화장실 = restroom.
+주차하지 마세요 = don't park.
+출구 = exit, 왼쪽 = left.
+차 2,500원 is the cheapest. 커피 3,000원, 주스 3,500원.
+사과 3개 1,500원: 1,500 divided by 3 = 500 won each.
+일요일 휴무 = closed on Sunday. 영업시간 = business hours.
+토요일 9시~1시 = Saturday from 9 to 1. 우체국 = post office.
+병원 옆에 있어요 = next to the hospital. 약국 = pharmacy.
+운동화 = sneakers, the price is 30,000원.
+책 2권 10,000원: two books cost 10,000 won, so one book is 5,000 won.
+담배를 피우지 마세요 = don't smoke.
+카드가 안 돼요 = cards not accepted; 현금만 돼요 = cash only.
+딸기 6,000원 = strawberries 6,000 won. 수박 = watermelon.
+밤 10시에 문을 닫아요 = closes at 10 p.m.
+5번 버스는 병원에 가요 = bus number 5 goes to the hospital.
+다음 역 = next station, 서울역 = Seoul Station.
+5분 후에 와요 = comes in 5 minutes.
+공항 = airport. 10번 버스를 타세요 = take bus number 10.
+요금 = fare; 1,500원 = 1,500 won.
+첫차 = first train/bus; 아침 5시 30분 = 5:30 a.m.
+내일부터 = from tomorrow. 출발해요 = departs.
+내리는 문은 오른쪽 = the exit doors are on the right.
+은행이 있어요 = there is a bank. 3번 출구 = Exit 3.
+전화하지 마세요 = don't make phone calls.
+물 무료 = water is free.
+불고기 9,000원 is the most expensive; 냉면 7,000원, 김밥 3,000원.
+밥 = rice, 국 = soup, 김치 = kimchi. 점심 = lunch.
+닭고기 = chicken. 오늘의 메뉴 = today's menu.
+따뜻한 커피 = hot coffee, 3,000원.
+One bowl is 8,000원, so two bowls are 16,000 won.
+일요일에 쉬어요 = closed on Sunday.
+김밥 2줄 = 2 rolls of kimbap. 라면 1개 = 1 ramyeon.
+내일은 눈이 와요 = it will snow tomorrow. 맑아요 = sunny (today).
+영하 5도 = minus 5 degrees. 아주 추워요 = very cold.
+흐리고 = cloudy, 비가 와요 = rainy.
+30도, 많이 더워요 = very hot. 여름 = summer.
+바람이 불어요 = the wind is blowing; 조금 추워요 = a bit cold.
+수요일 눈 = Wednesday snow. 월요일 비 = Monday rain, 화요일 맑음 = Tuesday sunny.
+날씨가 좋아요 = the weather is nice, 공원에 가요 = go to the park.
+겨울 = winter. 좋아해요 = like.
+화요일 2시 병원 = Tuesday at 2, hospital. 한국어 = Korean (Monday).
+2층 회의실 = meeting room on the 2nd floor. 회의 = meeting.
+12월 20일 = December 20, 오후 2시 = 2 p.m. 예약 = appointment.
+점심 12시 = lunch at 12.
+월 = Monday, 수 = Wednesday, 금 = Friday; 저녁 7시 = 7 p.m.
+일요일에 교회에 가요 = goes to church on Sunday.
+은행 = bank, 시장 = market, 집 청소 = house cleaning.
+휴일 = day off; 일하지 않아요 = doesn't work.
+신분증 = ID card; 가져오세요 = please bring.
+밤 10시부터 = from 10 p.m.; 아침 6시까지 = until 6 a.m.
+우리 집이에요 = at our house. 생일 파티 = birthday party.
+결혼식 = wedding ceremony.
+다음 주 금요일 저녁 = next Friday evening. 우리 집에서 = at our house.
+회사 앞 식당 = the restaurant in front of the office. 회식 = company dinner.
+음식은 무료예요 = the food is free.
+도시락 = packed lunch. 소풍 = picnic.
+친구와 = with a friend. 재미있었어요 = it was fun.
+친절했어요 = they were kind. 처음 = the first time.
+과일을 샀어요 = bought fruit. 맛있었어요 = it was delicious.
+지금 자요 = sleeping now. 힘들었어요 = it was tiring.
+한국 음식을 좋아해요 = likes Korean food.
+아침 6시에 일어났어요 = got up at 6 a.m.
+어려웠어요 = it was hard, 그렇지만 재미있었어요 = but it was fun.
+보고 싶어요 = I miss (them). 가족 = family.
+집에서 영화를 봤어요 = watched a movie at home. 비가 왔어요 = it rained.
+사진을 찍었어요 = took photos. 산 = mountain.
+이름 = name: 김민수 (Kim Minsu).
+전화번호 = phone number: 010-9876-5432.
+직업 = job: 회사원 = office worker. 나이 28살 = age 28.
+주소 = address: 부산시 = Busan City.
+성별 = gender; 여 = female. 생일 3월 2일 = birthday March 2.
+생일: 5월 10일 = birthday May 10.
+기숙사 = dormitory; 밤 11시에 닫아요 = closes at 11 p.m.
+물이 안 나와요 = no running water, 오전 9시부터 12시까지 = from 9 a.m. to 12 noon.
+쓰레기 = trash, 월요일 = Monday, 목요일 = Thursday.
+엘리베이터가 고장 = the elevator is broken; 계단을 이용하세요 = use the stairs.
+방에서 요리하지 마세요 = don't cook in your room; 주방에서 하세요 = do it in the kitchen.
+관리비 = maintenance fee; 매달 = every month; 5일까지 = by the 5th.
+조용히 하세요 = please be quiet. 밤 10시 이후 = after 10 p.m.
+방 청소 = room cleaning, 오전 10시 = 10 a.m.
+택배 = package; 경비실 = security office.
+문 앞에 놓았어요 = left it in front of the door.
+30분 후에 도착해요 = arrives in 30 minutes. 배달 = delivery.
+내일 오후에 와요 = comes tomorrow afternoon. 집에 계세요? = will you be at home?
+안전모를 쓰세요 means 'Wear a safety helmet'. 안전모 = safety helmet, 쓰다 = to wear (on the head).
+-지 마세요 = don't. 기계 앞에서 전화하지 마세요 = Don't make phone calls in front of the machine.
+비상구 = emergency exit. 물건을 놓지 마세요 = Don't put things here.
+장갑 = gloves, 끼다 = to wear (on the hands). 장갑을 끼고 일하세요 = Wear gloves while working.
+기계가 켜져 있어요 = the machine is on. 손을 넣지 마세요 = Don't put your hand in.
+불이 나면 = if there is a fire. 비상구로 나가세요 = go out through the emergency exit.
+엘리베이터를 타지 마세요 = don't take the elevator. 계단으로 가세요 = use the stairs (계단).
+안전화 = safety shoes, 신다 = to wear (on the feet).
+바닥 = floor, 젖어 있어요 = is wet. 조심하세요 = be careful.
+담배를 피우다 = to smoke. 위험합니다 = it's dangerous.
+전원을 끄세요 = turn off the power. 끄다 = to turn off.
+혼자 = alone, 같이 = together. 무거운 물건 = heavy items.
+다치다 = to get hurt. 빨리 = quickly. 사장님에게 말하세요 = tell the boss.
+사고 = accident, 바로 = right away, 반장님 = team leader/foreman.
+먼지 = dust, 마스크 = mask. 먼지가 많아요 = there's a lot of dust.
+고장 = broken. 쓰지 마세요 = don't use it.
+소화기 = fire extinguisher. 문 옆 = next to the door.
+출입 금지 = no entry. 일하는 사람만 = only people who work here.
+뜨겁다 = hot. 만지지 마세요 = don't touch.
+소리 = sound, 크다 = loud/big. 귀마개 = earplugs/earmuffs.
+치우다 = to clear away. Items in front of the 비상구 block the way out.
+In Korea, 119 is the emergency number for fire and ambulance. 전화하세요 = call.
+모이는 곳 = meeting point. 공장 앞 마당 = the yard in front of the factory.
+부터 = from, 까지 = until. 오후 5시 = 5 p.m.
+12시부터 1시까지 = from 12 to 1, so 1 hour. 점심시간 = lunch time.
+토요일은 일합니다 = they work on Saturday. 일요일은 쉽니다 = Sunday is a day off.
+조 = team/shift, 낮 = day, 밤 = night. B조 = night shift.
+야간 근무 = night shift. 밤 10시 = 10 p.m.
+야근이 없습니다 = no overtime. 퇴근하다 = to leave work.
+회의 = meeting. 아침 8시 50분 = 8:50 a.m. 사무실 = office.
+휴게 시간 = break time. 3시부터 3시 15분까지 = 15 minutes.
+월요일 = Monday, 아침 = morning. 안전 교육 = safety training.
+추석 = Chuseok (Korean harvest festival). 회사가 쉽니다 = the company is closed. 3일 = 3 days.
+휴일 = day off. 일하지 않아요 = no work.
+다음 주부터 = from next week. 바뀌다 = to change. 시작하다 = to start.
+이번 주 = this week, 다음 주 = next week. 밤 근무 = night work.
+26일부터 일합니다 = work starts on the 26th. 25일 휴일 = the 25th is a day off.
+늦다 = to be late. 늦지 마세요 = don't be late.
+밤 10시부터 아침 6시까지 = from 10 p.m. to 6 a.m.
+월급날 = payday, 매달 = every month. 25일 = the 25th.
+야근 = overtime. 더 = more. 돈을 더 줍니다 = they pay more.
+은행 = bank, 통장 = bank account book. 보내다 = to send.
+한 시간에 만 원 = 10,000 won per hour. 시간 = hour (duration).
+휴일 수당 = holiday pay. 일하면 = if you work.
+25일이 아니고 26일에 = not on the 25th, but on the 26th.
+야근 시간 = overtime hours, 2시간 = 2 hours. 수당 = extra pay.
+틀리다 = to be wrong. 물어보다 = to ask. 사무실에서 = at the office.
+방 값 = room fee. 10만 원 = 100,000 won. 빼다 = to deduct.
+근로 계약서 = employment contract. 하루 8시간 = 8 hours a day.
+계약 기간 = contract period. 1년 = 1 year.
+일주일에 5일 = 5 days a week. 쉬다 = to rest/have a day off.
+매달 = every month, 은행으로 = by bank.
+점심시간 1시간 = 1-hour lunch break. 휴게 시간 30분 = an extra 30-minute break.
+쉬는 날 = days off. 설날 = Korean New Year, 추석 = Chuseok.
+일하는 곳 = workplace. 부산 공장 = a factory in Busan.
+시작하고 = starts and, 끝납니다 = ends. 아침 9시 = 9 a.m.
+휴가 = leave. 1년에 = per year. 15일 = 15 days.
+아프다 = to be sick. 먼저 = first. 말하다 = to tell.
+매주 = every week. 쉬는 날 = day off.
+이후 = after. 조용히 하세요 = be quiet.
+기숙사 = dormitory. 요리하다 = to cook. 부엌 = kitchen.
+청소 = cleaning. 일요일에 = on Sunday.
+외부 사람 = outsiders. -ㄹ 수 없습니다 = cannot/may not.
+쓰레기 = trash, 버리다 = to throw away. 종류별로 나누다 = to separate by type.
+나갈 때 = when going out. 불을 끄다 = to turn off the lights.
+세탁기 = washing machine. 7시부터 10시까지 = from 7 to 10.
+문을 잠그다 = to lock the door. 밤 12시 = midnight.
+술 = alcohol, 마시다 = to drink. -지 마세요 = don't.
+2명 = 2 people. 같이 쓰다 = to share.
+불이 날 수 있어요 = it can cause a fire. 쓰지 마세요 = don't use it.
+로비 = lobby. 만나다 = to meet. 방에는 들어올 수 없습니다 = may not come into the room.
+상자 = box, 넣다 = to put in. 물건 = items.
+일찍 = early. 7시까지 = by 7 at the latest.
+청소하다 = to clean, 쓰레기를 버리다 = to throw out the trash.
+천천히 = slowly. 급하지 않아요 = it's not urgent.
+모르면 = if you don't know. 물어보세요 = ask. 혼자 = alone.
+가져가다 = to take (somewhere). 2층 = 2nd floor.
+잠깐 = for a moment. 10분 후에 = in 10 minutes. 다시 = again.
+물건이 많아요 = there are many items. 빨리 = quickly.
+끝나면 = when finished. 손을 씻다 = to wash hands.
+위험한 약 = dangerous chemicals. 만지다 = to touch.
+작업 전에 = before work. 확인하다 = to check. 문제 = problem.
+공구 = tools. 제자리 = original place. 놓다 = to put.
+사장님 = the boss/director. 내일 = tomorrow. 옵니다 = is coming.
+색깔별로 = by color. 빨간색 = red. 왼쪽 = left.
+사고 보고서 = accident report. 다친 곳 = injured part. 손 = hand.
+발 = foot. 병원 = hospital. 갔습니다 = went.
+어제 = yesterday. 사고가 나다 = an accident happens. 다쳤습니다 = got hurt.
+병원 = hospital. 도와주다 = to help. 회사 = company.
+응급 상자 = first-aid kit. 사무실에 있습니다 = is in the office.
+다쳤어요 = got hurt. 못 해요 = can't do it.
+피 = blood. 누르다 = to press. 부르다 = to call.
+냄새가 나다 = to smell. 열다 = to open. 밖으로 나가다 = to go outside.
+오른쪽 = right. 이 문은 비상구가 아닙니다 = this door is not an emergency exit.
+화재 훈련 = fire drill. 오늘 오후 2시 = today at 2 p.m.
+교육을 받다 = to receive training. -만 = only. 쓸 수 있습니다 = can use.
+설명서 = manual. 쓰기 전에 = before using.
+빨간 = red, 초록 = green. 멈춤 = stop, 시작 = start.
+멈추다 = to stop. 고치다 = to repair. 혼자 = alone.
+작업 중 = while working. 휴대폰 = mobile phone.
+Hello? I'm Minsu. Nice to meet you. The name mentioned is 민수 (Minsu).
+I'm Indonesian. I'm not Korean. So the speaker is from Indonesia.
+I work at a factory. I'm a company employee. 공장 means factory.
+Thank you. Goodbye (to those staying). 감사합니다 = thank you, 안녕히 계세요 = a goodbye phrase.
+I'm sorry. I'm late. 늦었어요 means 'late'.
+Good night. See you tomorrow. 내일 means tomorrow.
+What's your name? My name is Maria. 이름이 뭐예요? asks for a name.
+How old are you? I'm twenty-five. 스물다섯 = 25.
+Nice to meet you (first meeting). I look forward to working with you. 처음 뵙겠습니다 is used when meeting for the first time.
+Where are you from? I'm from Vietnam. 베트남 = Vietnam.
+Long time no see. Have you been well? 잘 지냈어요? asks how someone has been.
+Happy birthday! Please accept this gift. 생일 축하해요 = happy birthday.
+How much are these apples? Three thousand won. 삼천 = 3,000.
+One milk is two thousand won. 이천 = 2,000.
+This bag is fifty thousand won. 오만 = 50,000 (오 = 5, 만 = 10,000).
+It's too expensive. Please make it cheaper. 싸게 = cheaply.
+Do you have a red T-shirt? A large size, please. 빨간색 = red, 큰 = big.
+I'll pay by card. 카드 = card, 계산하다 = to pay.
+I don't have cash. Can I use a card? 현금 = cash.
+Where is the shoe store? It's on the second floor. 이 층 = 2nd floor.
+Two bananas, please. How much is it in total? 두 개 = two.
+Sorry. We don't have those pants. 없어요 = don't have.
+This hat is 10,000 won. That hat is 20,000 won. So this hat is cheaper.
+Please give me a receipt. 영수증 = receipt.
+Do you need a plastic bag? Yes, please. 봉지 = plastic bag.
+I bought vegetables at the market. It was five thousand won. 야채 = vegetables.
+Besides this, do you have another color? 다른 색 = another color.
+Two kimchi stews (김치찌개), please. 두 개 = two.
+Please give me water. 물 = water.
+Please make it not spicy. 맵지 않게 = not spicy.
+Please pack it to go. I'll eat at home. 포장 = takeout.
+Please show me the menu. 메뉴판 = menu.
+The bibimbap is delicious. But it's a bit spicy. 맛있어요 = delicious, 매워요 = spicy.
+I'll have coffee. My friend will have tea. 차 = tea.
+I'm hungry. Let's go eat. 배고파요 = hungry.
+Enjoy your meal! It's really delicious! 맛있어요 = delicious.
+There's no spoon. Please give me one more. 숟가락 = spoon.
+The bill, please. How much is it in total? 계산 = payment/bill.
+I can't eat meat. Vegetables only, please. 고기 = meat.
+I eat ramyeon for lunch. 점심 = lunch, 라면 = instant noodles.
+I'm thirsty. Do you want some juice? 목말라요 = thirsty, 주스 = juice.
+This restaurant opens at ten. 열 시 = 10 o'clock.
+It's three thirty now. 세 시 삼십 분 = 3:30.
+Class starts at nine. 아홉 = 9.
+Today is December 13. 십이월 = December, 십삼 일 = the 13th.
+Tomorrow is Saturday. I don't go to the office. 토요일 = Saturday.
+My birthday is May 5. 오월 = May.
+I get up at six in the morning. 여섯 시 = 6 o'clock.
+Yesterday was Sunday. So today is Monday.
+The meeting is at 2 p.m. 오후 = afternoon, 두 시 = 2 o'clock.
+What time do you finish work? I finish at 6 p.m. 퇴근 = leaving work.
+Let's meet next Monday. 다음 주 = next week.
+It's twelve o'clock now. Lunch time. 점심시간 = lunch time.
+I'll call in one hour. 한 시간 후 = one hour later.
+I go to bed at nine every night. 매일 = every day.
+We are going to Korea in April. 사월 = April.
+Where is the subway station? It's over there in front. 앞 = front.
+Go straight. Then turn right. 똑바로 = straight, 오른쪽 = right.
+The bus stop is next to the bank. 옆 = next to.
+Does this bus go to City Hall? 시청 = City Hall.
+Take a taxi. The place is very far. 멀어요 = far.
+It takes one hour to get to the airport. 걸려요 = takes (time).
+Get off at the next station. 다음 역 = next station.
+Go left. There's a post office. 왼쪽 = left, 우체국 = post office.
+It's a ten-minute walk from school to home. 걸어서 = on foot.
+I don't know the way. Please help me. 길 = way, 도와주세요 = please help.
+I go to the office by bicycle. 자전거 = bicycle.
+Is it close to here? No, it's far. 가까워요 = close, 멀어요 = far.
+One train ticket, please. To Busan. 부산 = Busan.
+Take Line 2. Get off at Gangnam Station. 강남역 = Gangnam Station.
+Hello? Is Minsu there? 여보세요 is used on the phone.
+Can we talk now? Yes, that's fine. 통화 = phone call.
+Just a moment. I'm in a meeting now. 회의 중 = in a meeting.
+What's the phone number? 010-1234-5678. 공 = 0, 일 = 1, 이 = 2, 삼 = 3, 사 = 4, 오 = 5, 육 = 6, 칠 = 7, 팔 = 8.
+Sorry. I called the wrong number. 잘못 걸었어요 = wrong number.
+I'm busy now. I'll call again later. 나중에 = later.
+I can't hear you. Please say it again. 다시 = again.
+I sent a text message. Please check it. 문자 메시지 = text message.
+It's raining today. Take an umbrella. 비 = rain, 우산 = umbrella.
+It's too hot today. 더워요 = hot.
+In winter it snows a lot. It's very cold. 눈 = snow, 추워요 = cold.
+The weather will be nice tomorrow. Sunny. 맑아요 = sunny.
+The wind is strong. It's a bit cold. 바람 = wind.
+It was cloudy yesterday. It's sunny today. 흐렸어요 = was cloudy, 맑아요 = sunny.
+Summer in Korea is hot with lots of rain. 여름 = summer.
+There are four people in our family: father, mother, younger sibling and me. 네 명 = four people.
+I have one younger brother. 남동생 = younger brother.
+My mother works at the market. 어머니 = mother, 시장 = market.
+My father is in our hometown now. 고향 = hometown.
+I'm married. I have two children. 아이 = child.
+Grandmother is seventy this year. 칠십 = 70.
+My older brother is an office worker. My older sister is a student. 오빠 = older brother.
+Shall we have dinner together tomorrow evening? 저녁 = evening, 같이 = together.
+Sorry. I have plans tomorrow. 약속 = appointment/plans.
+Come to our house on Saturday. 우리 집 = our house.
+Great! What time shall we meet? 몇 시 = what time.
+I made a hospital appointment. Friday at 10 a.m. 오전 = morning.
+Shall we go see a movie? Yes, sure. 영화 = movie.
+Let's meet in front of the station. Don't be late. 늦지 마세요 = don't be late.
+What do you do on weekends? I meet friends. 주말 = weekend.
+Meaning: "Wear a safety helmet." Correct answer: Wear a safety helmet. 안전모 means safety helmet and 쓰세요 means wear.
+Meaning: "Turn off the machine." Correct answer: Turn off the machine. 끄세요 means turn off.
+Meaning: "Turn on the machine." Correct answer: Turn on the machine. 켜세요 means turn on.
+Meaning: "Be careful. The floor is slippery." Correct answer: The floor is slippery. 바닥 means floor and 미끄러워요 means slippery.
+Meaning: "Don't go in here." Correct answer: Don't go in here. 들어가지 마세요 means don't go in.
+Meaning: "Tomorrow is a day off." Correct answer: Tomorrow is a day off. 휴일 means day off.
+Meaning: "We work overtime today." Correct answer: Night overtime today. 야근 means night overtime.
+Meaning: "Payday is the 25th." Correct answer: The 25th. 이십오 일 means the 25th.
+Meaning: "Lunch time is at twelve." Correct answer: 12 o'clock. 열두 시 means 12 o'clock.
+Meaning: "My head hurts. I'm going to the hospital." Correct answer: Headache. 머리 means head and 아파요 means hurts.
+Meaning: "My stomach hurts. Please give me medicine." Correct answer: Medicine. 약 means medicine and 주세요 means please give.
+Meaning: "Boss, please help me." Correct answer: Asking the boss for help. 도와주세요 means please help me.
+Meaning: "I'm sorry. I'm late." Correct answer: Apologizing for being late. 죄송합니다 means sorry and 늦었어요 means late.
+Meaning: "Work is finished. I'm going home." Correct answer: Going home. 끝났어요 means finished and 집에 가요 means going home.
+Meaning: "We take a break at ten." Correct answer: 10 o'clock. 열 시 means 10 o'clock.
+Meaning: "Please sit here." Correct answer: Sit here. 앉으세요 means please sit.
+Meaning: "Drink a lot of water." Correct answer: Drink a lot of water. 물 means water and 마시세요 means drink.
+Meaning: "Come here quickly." Correct answer: Come quickly. 빨리 means quickly.
+Meaning: "Just do it slowly." Correct answer: Do it slowly. 천천히 means slowly.
+Meaning: "Please do it once more." Correct answer: Please do it again. 다시 means again.
+Meaning: "Wait a moment." Correct answer: Wait a moment. 잠깐만 means a moment and 기다리세요 means wait.
+Meaning: "I hurt my hand. It's bleeding." Correct answer: Their hand is injured and bleeding. 손 means hand, 다쳤어요 got hurt, 피 blood.
+Meaning: "I have a fever. I caught a cold." Correct answer: Fever and a cold. 열이 나요 means have a fever and 감기 means cold.
+Meaning: "Don't smoke in the dormitory." Correct answer: No smoking in the dormitory. 기숙사 means dormitory, 담배 cigarette, 피우지 마세요 don't smoke.
+Meaning: "The door closes at 11 p.m." Correct answer: 11 p.m. 열한 시 means 11 o'clock.
+Meaning: "Clean the room." Correct answer: Cleaning the room. 청소하세요 means clean.
+Meaning: "Turn off the light." Correct answer: Turn off the light. 불 means light (or fire) and 끄세요 means turn off.
+Meaning: "Close the door." Correct answer: Close the door. 문 means door and 닫으세요 means close.
+Meaning: "Please open the window." Correct answer: Please open the window. 창문 means window and 열어 주세요 means please open.
+Meaning: "Take the medicine three times a day." Correct answer: Three times. 하루에 means per day and 세 번 means three times.
+Meaning: "Where is the hospital?" Correct answer: Where the hospital is. 어디예요 means where is.
+Meaning: "The pharmacy is over there." Correct answer: The pharmacy is over there. 약국 means pharmacy and 저기 means over there.
+Meaning: "Come by eight tomorrow morning." Correct answer: 8 a.m. 여덟 시 means 8 o'clock.
+Meaning: "There's a lot of work today." Correct answer: Lots of work today. 일 means work and 많아요 means a lot.
+Meaning: "There's no work today. Rest." Correct answer: No work today, please rest. 없어요 means there isn't and 쉬세요 means rest.
+Meaning: "Do we work on Saturday too?" Correct answer: Whether there is work on Saturday too. 토요일 means Saturday and 일해요 means work.
+Meaning: "We're off on Sunday." Correct answer: Sunday. 일요일 means Sunday and 쉬어요 means rest/off.
+Meaning: "Wear gloves." Correct answer: Wearing gloves. 장갑 means gloves.
+Meaning: "Wear a mask." Correct answer: Wearing a mask. 마스크 means mask.
+Meaning: "It's hot. Don't touch it." Correct answer: Don't touch it because it's hot. 뜨거워요 means hot and 만지지 마세요 means don't touch.
+Meaning: "It's heavy. Let's lift it together." Correct answer: This is heavy, let's lift it together. 무거워요 means heavy and 같이 means together.
+Meaning: "How do I do this?" Correct answer: How to do this. 어떻게 means how.
+Meaning: "I didn't understand. Please say it again." Correct answer: Please say it again, I didn't understand. 이해 못 했어요 means didn't understand.
+Meaning: "There's been an accident! Come quickly!" Correct answer: There was an accident. 사고 means accident.
+Meaning: "There's a fire! Get out!" Correct answer: There is a fire, you must get out. 불이 났어요 means a fire broke out and 나가세요 means get out.
+Meaning: "Please call an ambulance." Correct answer: Please call an ambulance. 구급차 means ambulance.
+Meaning: "The boss isn't here now." Correct answer: The boss is not here. 안 계세요 means isn't here (polite form).
+Meaning: "There's a meeting tomorrow." Correct answer: There is a meeting tomorrow. 회의 means meeting.
+Meaning: "I received my salary." Correct answer: They receive their salary. 월급 means monthly salary and 받았어요 means received.
+Meaning: "Why are you late? The bus came late." Correct answer: The bus came late. 버스 means bus and 늦게 왔어요 means came late.
+Meaning: "Where does it hurt? My lower back hurts." Correct answer: Lower back. 허리 means lower back.
+Meaning: "My tooth hurts. I'm going to the dentist." Correct answer: Tooth. 이 means tooth and 치과 means dentist.
+Meaning: "My eyes hurt." Correct answer: Eye. 눈 means eye.
+Meaning: "My throat hurts. I drink warm water." Correct answer: Throat or neck. 목 means neck/throat.
+Meaning: "What time does it start? It starts at nine." Correct answer: 9 o'clock. 아홉 시 means 9 o'clock and 시작해요 means starts.
+Meaning: "What time does it end? It ends at six." Correct answer: 6 o'clock. 여섯 시 means 6 o'clock and 끝나요 means ends.
+Meaning: "Today we work two hours longer." Correct answer: Two hours. 두 시간 means two hours and 더 means more.
+Meaning: "When is the leave?" Correct answer: When the leave is. 휴가 means leave and 언제 means when.
+Meaning: "Where is the restroom?" Correct answer: Where the restroom is. 화장실 means restroom.
+Meaning: "The cafeteria is on the first floor." Correct answer: 1st floor. 일 층 means 1st floor.
+Meaning: "The dormitory is next to the company." Correct answer: Next to the company. 옆에 means next to.
+Meaning: "The washing machine is on the second floor." Correct answer: 2nd floor. 세탁기 means washing machine and 이 층 means 2nd floor.
+Meaning: "Please be quiet at night." Correct answer: You must be quiet at night. 조용히 means quietly.
+Meaning: "Friends may not come to the room." Correct answer: Friends may not come to the room. 안 돼요 means not allowed.
+Meaning: "You can't take photos here." Correct answer: No taking photos here. 사진 means photo and 안 돼요 means not allowed.
+Meaning: "Don't use your phone while working." Correct answer: No using phones while working. 핸드폰 means mobile phone.
+Meaning: "Wash your hands before eating." Correct answer: Wash hands before eating. 전에 means before and 씻으세요 means wash.
+Meaning: "Put the box here." Correct answer: Put the box here. 상자 means box and 놓으세요 means put.
+Meaning: "Please move that box." Correct answer: Please move that box. 옮겨 주세요 means please move.
+Meaning: "This machine is broken." Correct answer: This machine is broken. 고장 means broken.
+Meaning: "The machine sounds strange." Correct answer: The machine is making a strange noise. 소리 means sound and 이상해요 means strange.
+Meaning: "Press the button." Correct answer: Press the button. 버튼 means button and 누르세요 means press.
+Meaning: "Don't press the red button." Correct answer: Red. 빨간 means red.
+Meaning: "Press the green button." Correct answer: Green. 초록색 means green.
+Meaning: "The emergency exit is over there." Correct answer: The emergency exit is over there. 비상구 means emergency exit.
+Meaning: "Thanks for your hard work. Please go home." Correct answer: The boss thanks them for their hard work and tells them to go home. 수고했어요 means thanks for your hard work and 퇴근하세요 means please leave work.
+Meaning: "Work starts at eight in the morning." Correct answer: 8 a.m. 출근 means starting work and 아침 means morning.
+Meaning: "Come early tomorrow." Correct answer: Come early tomorrow. 일찍 means early.
+Meaning: "You must not be late." Correct answer: You must not be late. 늦으면 means if you're late and 안 돼요 means not allowed.
+Meaning: "Today is payday." Correct answer: Today is payday. 월급날 means payday.
+Meaning: "The salary goes into the bank account." Correct answer: To a bank account. 통장 means bank account.
+Meaning: "I go to the bank. I send money." Correct answer: To send money. 은행 means bank and 돈을 보내요 means send money.
+Meaning: "Take the medicine and then rest." Correct answer: Take medicine, then rest. 약을 먹고 means take medicine and then, and 쉬세요 means rest.
+Meaning: "Take the medicine after eating." Correct answer: After meals. 밥 먹고 means after eating.
+Meaning: "Take the medicine before bed." Correct answer: Before sleeping. 자기 전에 means before sleeping.
+Meaning: "Are you sick? Rest at home today." Correct answer: Resting at home today because they are sick. 집에서 쉬세요 means rest at home.
+Meaning: "Boss, I can't come today. I'm sick." Correct answer: Can't come because they are sick. 못 가요 means can't go and 아파요 means sick.
+Meaning: "Next Monday is a day off." Correct answer: Next Monday. 다음 주 means next week and 월요일 means Monday.
+Meaning: "I got an injection at the hospital." Correct answer: They got an injection at the hospital. 주사 means injection.
+Meaning: "Have you had lunch? No, not yet." Correct answer: They haven't had lunch yet. 아직 안 먹었어요 means haven't eaten yet.
+Meaning: "Thank you. I'll enjoy the meal." Correct answer: Saying thanks before eating. 잘 먹겠습니다 is said before eating.
+Meaning: "Nice to meet you. I look forward to working with you." Correct answer: Introducing themselves and asking for guidance. 처음 뵙겠습니다 is used when meeting for the first time.
+Meaning: "Hello. I'm a new employee." Correct answer: They are a new employee. 새 means new and 직원 means employee.
+Meaning: "I speak a little Korean. Please speak slowly." Correct answer: Please speak slowly. 조금 means a little and 천천히 means slowly.
+Meaning: "The boss is calling you. Go to the office." Correct answer: Going to the office because the boss called. 부르세요 means is calling and 사무실 means office.
+Meaning: "We finish early today. Work ends at five." Correct answer: 5 o'clock. 다섯 시 means 5 o'clock and 퇴근 means leaving work.
+Meaning: "This week we work on Sunday too." Correct answer: They work this Sunday too. 일요일에도 means on Sunday too.
+Meaning: "Wear safety shoes." Correct answer: Wearing safety shoes. 안전화 means safety shoes and 신으세요 means wear (shoes).
+Meaning: "I buy medicine at the pharmacy." Correct answer: They bought medicine at the pharmacy. 약국 means pharmacy, 약 medicine, 사요 buy.
+Meaning: "Lunch time is over. Get to work." Correct answer: Going back to work because the break is over. 끝났어요 means is over and 일하세요 means work.
