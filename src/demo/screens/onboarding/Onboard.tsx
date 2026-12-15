@@ -23,16 +23,17 @@ export default function Onboard() {
   </div>;
 
   if (step === 0) return (
-    <Question top={top} onNext={next} c="tiger" title={T('Ujian apa yang ingin kamu siapkan?', 'Which exam are you preparing for?')} can={!!track}>
+    <Question top={top} onNext={next} c="tiger" title={T('Untuk apa kamu belajar bahasa Korea?', 'Why are you learning Korean?')} can={!!track}>
       <OptionCard on={track === 'eps'} onClick={() => setTrack('eps')} icon={<Art n="scooter" cls="h-11 w-11" />} title="EPS-TOPIK" sub={T('Untuk kerja di Korea (pabrik, pertanian, dll.)', 'To work in Korea (factory, farming, etc.)')} />
       <OptionCard on={track === 'topik'} onClick={() => setTrack('topik')} icon={<Art n="test" cls="h-11 w-11" />} title="TOPIK I → II" sub={T('Untuk kuliah, visa, atau naik level', 'For study, visas, or levelling up')} />
+      <OptionCard on={track === 'life'} onClick={() => setTrack('life')} icon={<Art n="chat" cls="h-11 w-11" />} title={T('Sehari-hari & Hobi', 'Everyday & Hobby')} sub={T('Untuk jalan-jalan, K-drama, K-pop & teman Korea', 'For travel, K-dramas, K-pop & Korean friends')} />
     </Question>
   );
   if (step === 1) return (
     <Question top={top} onNext={next} c="rabbit" title={T('Seberapa jauh kamu tahu bahasa Korea?', 'How much Korean do you know?')} sub={T('Kami mulai dari tempat yang pas.', "We'll start you in the right place.")} can={!!level}>
       <OptionCard on={level === 1} onClick={() => setLevel(1)} icon={<Art n="sprout" cls="h-11 w-11" />} title={T('Belum bisa membaca Hangul', "I can't read Hangul yet")} sub={T('Mulai dari Hari 1: huruf dasar', 'Start at Day 1: the alphabet')} />
       <OptionCard on={level === 2} onClick={() => setLevel(2)} icon={<Art n="canread" cls="h-11 w-11" />} title={T('Bisa membaca Hangul', 'I can read Hangul')} sub={T(`Mulai dari Hari ${START_DAY[2]}: kata & kalimat pertama`, `Start at Day ${START_DAY[2]}: first words & sentences`)} />
-      <OptionCard on={level === 3} onClick={() => setLevel(3)} icon={<Art n="words" cls="h-11 w-11" />} title={T('Menengah (persiapan TOPIK II 3–4급)', 'Intermediate (aiming for TOPIK II level 3–4)')} sub={T(`Mulai dari Hari ${START_DAY[3]}: tata bahasa menengah`, `Start at Day ${START_DAY[3]}: intermediate grammar`)} />
+      <OptionCard on={level === 3} onClick={() => setLevel(3)} icon={<Art n="words" cls="h-11 w-11" />} title={track === 'life' ? T('Menengah (bisa ngobrol sederhana)', 'Intermediate (can hold simple chats)') : T('Menengah (persiapan TOPIK II 3–4급)', 'Intermediate (aiming for TOPIK II level 3–4)')} sub={T(`Mulai dari Hari ${START_DAY[3]}: tata bahasa menengah`, `Start at Day ${START_DAY[3]}: intermediate grammar`)} />
     </Question>
   );
   if (step === 2) return (

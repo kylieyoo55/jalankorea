@@ -77,7 +77,7 @@ function LessonRun({ ctx, onExit, onDone }: Props & { ctx: DayCtx }) {
     case 'intro': body = <Intro day={day} items={items} resumed={resume > 0} onStart={next} />; break;
     case 'card': body = <CardView c={it} onNext={() => { act.learn(it, day.n); if (!it.gram) kata.current++; next(); }} />; break;
     case 'info': body = <InfoView inf={it} onNext={next} />; break;
-    case 'radioPlay': body = <RadioView title={it.radio.title} lines={it.radio.lines} onNext={next} />; break;
+    case 'radioPlay': body = <RadioView title={it.radio.title} lines={it.radio.lines} onNext={next} label={s.track === 'life' ? 'Radio Korea' : 'Radio TOPIK'} />; break;
     case 'choice': body = <ChoiceView q={it} radio={'radio' in it ? it.radio : undefined} onAnswer={(ok) => answered(ok, optText(it.options[it.answer], lang))} />; break;
     case 'build': body = <BuildView b={it} onAnswer={(ok) => answered(ok, it.result)} />; break;
     case 'match': body = <MatchView m={it} onAnswer={(ok) => answered(ok)} />; break;

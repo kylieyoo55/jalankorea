@@ -12,7 +12,7 @@ export default function Auth() {
   const google = async () => {
     const c = await getClient();
     if (!c) { setErr(T('Login Google belum tersedia di sini.', 'Google login is not available here.')); return; }
-    const { error } = await c.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: window.location.origin + '/demo/' } });
+    const { error } = await c.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: window.location.origin + '/' } });
     if (error) setErr(T('Gagal membuka halaman masuk. Coba lagi.', 'Could not open sign-in. Try again.'));
   };
   return (

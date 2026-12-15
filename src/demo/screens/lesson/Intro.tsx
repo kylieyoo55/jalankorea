@@ -6,7 +6,7 @@ import { Art, B, Ch } from '../../ui';
 import { useText } from '../shared';
 
 export default function Intro({ day, items, resumed, onStart }: { day: Day; items: Item[]; resumed: boolean; onStart: () => void }) {
-  const { T, t } = useText();
+  const { s, T, t } = useText();
   const hasRadio = items.some((x) => x.kind === 'radioPlay');
   return (
     <>
@@ -25,7 +25,7 @@ export default function Intro({ day, items, resumed, onStart }: { day: Day; item
         <div className="mt-3 flex flex-wrap justify-center gap-2 text-xs font-semibold text-ink-soft">
           <span className="rounded-full bg-mint-soft px-3 py-1">{items.filter((x) => x.kind === 'card').length} {T('kartu', 'cards')}</span>
           <span className="rounded-full bg-peach-soft px-3 py-1">{items.filter(isQuiz).length} {T('kuis', 'quizzes')}</span>
-          {hasRadio && <span className="rounded-full bg-lav-soft px-3 py-1">Radio TOPIK</span>}
+          {hasRadio && <span className="rounded-full bg-lav-soft px-3 py-1">{s.track === 'life' ? 'Radio Korea' : 'Radio TOPIK'}</span>}
         </div>
       </div>
       <B onClick={onStart}>{resumed ? T('Lanjutkan', 'Continue') : T('Mulai', 'Start')}</B>

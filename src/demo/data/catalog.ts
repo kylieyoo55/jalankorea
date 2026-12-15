@@ -2,13 +2,15 @@
 // Minggu yang punya `load` sudah ada materinya; yang lain tampil "Segera" (sedang disiapkan).
 // Menambah materi baru: buat file di data/weeks/, lalu isi `load` minggu itu di WEEK_FILES di bawah.
 import { L, type Day } from './types';
+import { LIFE_GOALS, LIFE_TITLES } from './lifeTitles';
 
-export type Track = 'eps' | 'topik';
+export type Track = 'eps' | 'topik' | 'life';
 export type Level = 1 | 2 | 3;
 
 export const TRACK_NAME: Record<Track, L> = {
   eps: L('EPS-TOPIK', 'EPS-TOPIK'),
   topik: L('TOPIK (I → II)', 'TOPIK (I → II)'),
+  life: L('Sehari-hari & Hobi', 'Everyday & Hobby'),
 };
 
 /** Hari mulai menurut tingkat awal pelajar. */
@@ -29,12 +31,16 @@ export interface Week { w: number; from: number; to: number; stage: number; titl
 const WEEK_FILES: Record<number, Partial<Record<Track | 'both', () => Promise<Day[]>>>> = {
   1: { both: () => import('./weeks/hangul-1').then((m) => m.default) },
   2: { both: () => import('./weeks/hangul-2').then((m) => m.default) },
-  3: { eps: () => import('./weeks/eps-3').then((m) => m.default), topik: () => import('./weeks/topik1-3').then((m) => m.default) },
+  3: { eps: () => import('./weeks/eps-3').then((m) => m.default), topik: () => import('./weeks/topik1-3').then((m) => m.default), life: () => import('./weeks/life-3').then((m) => m.default) },
   25: { both: () => import('./weeks/mid-25').then((m) => m.default) },
 };
 
 /** Judul minggu: [id, en] untuk kedua jalur, atau { eps, topik } bila berbeda. */
 type T = [string, string] | { eps: [string, string]; topik: [string, string] };
+/** Judul minggu menurut jalur (jalur Sehari-hari memakai LIFE_TITLES). */
+const titleOf = (w: number, track: Track): [string, string] => { if (track === 'life' && LIFE_TITLES[w]) return LIFE_TITLES[w]; const t = TITLES[w]; return Array.isArray(t) ? t : t[track === 'life' ? 'topik' : track]; };
+/** Tujuan tahap menurut jalur. */
+export const stageGoal = (st: Stage, track: Track): L => (track === 'life' ? L(...LIFE_GOALS[st.n]) : st.goal);
 const TITLES: Record<number, T> = {
   1: ['Hangul 1: vokal & konsonan', 'Hangul 1: vowels & consonants'],
   2: ['Hangul 2: bunyi tegang, vokal gabung, batchim', 'Hangul 2: tense sounds, combined vowels, finals'],
@@ -142,7 +148,7 @@ export function weeksFor(track: Track): Week[] {
   if (weekCache[track]) return weekCache[track]!;
   const out: Week[] = [];
   for (let w = 1; w <= 104; w++) {
-    const [from, to] = weekRange(w); const t = TITLES[w]; const pair = Array.isArray(t) ? t : t[track];
+    const [from, to] = weekRange(w); const pair = titleOf(w, track);
     const f = WEEK_FILES[w]; const load = f?.[track] ?? f?.both;
     out.push({ w, from, to, stage: stageOf(w), title: L(pair[0], pair[1]), load });
   }

@@ -1,6 +1,6 @@
 // Peta 2 tahun: 5 tahap → minggu-minggu. Minggu yang dibuka menampilkan jalan harian.
 import { useState } from 'react';
-import { STAGES, weekOfDay, weeksFor } from '../../data/catalog';
+import { STAGES, stageGoal, weekOfDay, weeksFor } from '../../data/catalog';
 import { progOf } from '../../state/store';
 import { Bar, I } from '../../ui';
 import type { Go } from '../routes';
@@ -28,7 +28,7 @@ export default function StageMap({ go }: { go: Go }) {
               <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl text-lg font-bold ${cur.stage === st.n ? 'bg-mint text-white' : cur.stage > st.n ? 'bg-mint-soft text-mint-dark' : 'bg-cream text-ink-mute'}`}>{st.n}</span>
               <span className="min-w-0 flex-1">
                 <b className="block leading-tight">{t(st.name)}</b>
-                <span className="block truncate text-xs text-ink-soft">{t(st.goal)}</span>
+                <span className="block truncate text-xs text-ink-soft">{t(stageGoal(st, s.track))}</span>
                 <span className="mt-1.5 block"><Bar v={done / (to - from + 1)} h={6} /></span>
               </span>
               <I.chev cls={`h-5 w-5 shrink-0 text-ink-mute transition ${isOpen ? 'rotate-90' : ''}`} />

@@ -56,7 +56,7 @@ export async function initAuth(): Promise<void> {
 export async function signIn(provider: 'google' | 'apple'): Promise<void> {
   const c = await getClient();
   if (!c) { setAuth({ error: 'Login belum diaktifkan di server ini.' }); return; }
-  const { error } = await c.auth.signInWithOAuth({ provider, options: { redirectTo: window.location.origin } });
+  const { error } = await c.auth.signInWithOAuth({ provider, options: { redirectTo: window.location.origin + '/classic/' } });
   if (error) setAuth({ error: 'Gagal membuka halaman masuk. Coba lagi.' });
 }
 export type EmailResult = 'ok' | 'checkEmail' | 'invalid' | 'exists' | 'weak' | 'unconfirmed' | 'rate' | 'error';
@@ -112,7 +112,7 @@ export async function pullProgress(): Promise<void> {
 export async function requestReset(email: string): Promise<'ok' | 'rate' | 'error'> {
   try {
     const c = await getClient(); if (!c) return 'error';
-    const { error } = await c.auth.resetPasswordForEmail(email, { redirectTo: window.location.origin });
+    const { error } = await c.auth.resetPasswordForEmail(email, { redirectTo: window.location.origin + '/classic/' });
     return error ? (emailError(error) === 'rate' ? 'rate' : 'error') : 'ok';
   } catch { return 'error'; }
 }

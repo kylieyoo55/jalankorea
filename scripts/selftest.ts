@@ -198,7 +198,7 @@ ok('onboarding dan layar baru', () => {
 const demoChecks: Promise<void>[] = [];
 ok('demo 2 tahun', () => {
   assert.equal(DEMO_PASS, 17); assert.equal(TEST_N, 20);
-  for (const tr of ['eps', 'topik'] as Track[]) {
+  for (const tr of ['eps', 'topik', 'life'] as Track[]) {
     const ws = weeksFor(tr); assert.equal(ws.length, 104); assert.equal(ws[0].from, 1); assert.equal(ws[103].to, LAST_DAY);
     for (let k = 1; k < ws.length; k++) assert.equal(ws[k].from, ws[k - 1].to + 1);
     assert.equal(weekOfDay(tr, START_DAY[2]).w, 3); assert.equal(weekOfDay(tr, START_DAY[3]).w, 25);
