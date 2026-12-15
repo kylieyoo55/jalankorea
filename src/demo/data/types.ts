@@ -5,7 +5,7 @@ export const L = (id: string, en: string): L => ({ id, en });
 
 export type Char = 'tiger' | 'magpie' | 'bear' | 'shiba' | 'rabbit' | 'otter';
 /** Pembicara: karakter utama, atau tokoh pendukung (staf, ibu, ayah, ajumma, sopir, dokter). */
-export type Npc = 'staff' | 'mom' | 'dad' | 'ajumma' | 'driver' | 'doctor';
+export type Npc = 'staff' | 'mom' | 'dad' | 'ajumma' | 'driver' | 'doctor' | 'boss' | 'clerk';
 export type Speaker = Char | Npc;
 
 /** Jenis kemampuan yang diuji (dipakai untuk rincian hasil ujian). */

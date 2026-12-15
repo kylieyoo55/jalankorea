@@ -8,7 +8,7 @@ export const CHAR_NAME: Record<Char, string> = { tiger: 'Beomi', magpie: 'Kami',
 /** Suara tiap karakter. Ganti di sini bila ada karakter laki-laki lain. */
 export const CHAR_VOICE: Record<Speaker, 'male' | 'female'> = {
   tiger: 'male', magpie: 'female', bear: 'female', shiba: 'female', rabbit: 'female', otter: 'female',
-  staff: 'female', mom: 'female', dad: 'male', ajumma: 'female', driver: 'male', doctor: 'female',
+  staff: 'female', mom: 'female', dad: 'male', ajumma: 'female', driver: 'male', doctor: 'female', boss: 'male', clerk: 'female',
 };
 
 /** Tokoh pendukung: nama dan gambar emoji. */
@@ -19,5 +19,7 @@ export const NPC: Record<Npc, { name: L; art: string }> = {
   ajumma: { name: L('Ajumma', 'Ajumma'), art: '👵' },
   driver: { name: L('Sopir', 'Driver'), art: '🚕' },
   doctor: { name: L('Dokter', 'Doctor'), art: '🧑‍⚕️' },
+  boss: { name: L('Ketua tim', 'Team leader'), art: '👷' },
+  clerk: { name: L('Petugas', 'Clerk'), art: '🧑‍💼' },
 };
 export const isNpc = (s: Speaker): s is Npc => s in NPC;

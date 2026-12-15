@@ -2,11 +2,11 @@
 type P = [string, string];
 export const LIFE_TITLES: Record<number, P> = {
   3: ['Salam, kenalan, kafe & rasa makanan', 'Greetings, cafés & food'],
-  4: ['Belanja, angka & harga', 'Shopping, numbers & prices'],
-  5: ['Transportasi & tanya jalan', 'Getting around & directions'],
-  6: ['Waktu, hari & janjian', 'Time, days & making plans'],
-  7: ['Latihan percakapan 1', 'Conversation practice 1'],
-  8: ['Ulasan 60 hari', '60-day review'],
+  4: ['Restoran, belanja & transportasi', 'Restaurants, shopping & transport'],
+  5: ['Rumah sakit, apotek, bank & kantor pos', 'Hospital, pharmacy, bank & post office'],
+  6: ['Musim, cuaca, rencana & undangan', 'Seasons, weather, plans & invitations'],
+  7: ['Membaca pengumuman, tanda & grafik', 'Reading notices, signs & charts'],
+  8: ['Ulasan total 60 hari', '60-day full review'],
   9: ['Keluarga & teman', 'Family & friends'],
   10: ['Hobi & akhir pekan', 'Hobbies & weekends'],
   11: ['Cuaca & musim di Korea', 'Weather & seasons in Korea'],

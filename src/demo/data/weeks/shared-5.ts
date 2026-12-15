@@ -1,0 +1,125 @@
+// Minggu 5 · Hari 34–37, dipakai bersama semua jalur: bank (-(으)려고), tukar uang, kantor pos, ulasan & ujian bab.
+import { L, type Day } from '../types';
+import { ch, gram, hearSent, info, match, order, pic, radio, rq, sent, word } from '../make';
+
+const days: Day[] = [
+  {
+    n: 34, title: L('Bank & kirim uang: -(으)려고', 'Bank & sending money: -(으)려고'), ko: '돈을 보내려고 은행에 갔어요', chars: ['tiger', 'magpie'], scene: '🏦', cover: 'chest',
+    goal: L('Katakan tujuan dengan -(으)려고 dan urus kiriman uang ke kampung.', 'Say your purpose with -(으)려고 and send money home.'),
+    intro: L('Gajian! Beomi mau kirim uang ke keluarga di Indonesia.', 'Payday! Beomi wants to send money to his family in Indonesia.'),
+    steps: [
+      word('은행', 'bank', 'bank', '🏦', '은행에 가요.', 'Saya pergi ke bank.', 'I go to the bank.'),
+      word('돈', 'uang', 'money', '💰', '돈이 없어요.', 'Tidak ada uang.', 'I have no money.'),
+      word('통장', 'buku tabungan, rekening', 'bankbook, account', '📒', '통장을 만들어요.', 'Saya buka rekening.', 'I open an account.'),
+      word('보내다', 'mengirim', 'send', '📤', '돈을 보내요.', 'Saya mengirim uang.', 'I send money.'),
+      word('송금하다', 'transfer uang', 'send money, remit', '💸', '고향에 송금해요.', 'Saya transfer uang ke kampung.', 'I send money home.'),
+      word('고향', 'kampung halaman', 'hometown', '🏡', '고향이 어디예요?', 'Kampung halamanmu di mana?', 'Where is your hometown?'),
+      word('가족', 'keluarga', 'family', '👨‍👩‍👧', '가족이 보고 싶어요.', 'Saya rindu keluarga.', 'I miss my family.'),
+      gram('V-(으)려고', 'untuk / supaya (tujuan)', 'in order to', '돈을 보내려고 은행에 갔어요.', 'Saya ke bank untuk mengirim uang.', 'I went to the bank to send money.'),
+      info('Cara membuat -(으)려고', 'Forming -(으)려고', 'Tanpa batchim → +려고: 보내다 → 보내려고. Batchim ㄹ → +려고: 만들다 → 만들려고. Batchim lain → +으려고: 먹다 → 먹으려고. Biasanya diikuti 가다/오다 atau kata kerja lain.', 'No final consonant → +려고: 보내다 → 보내려고. Final ㄹ → +려고: 만들다 → 만들려고. Other finals → +으려고: 먹다 → 먹으려고. Usually followed by 가다/오다 or another verb.', '📐'),
+      sent('보내다 → ( )', '보내다 → ( )', ['보내려고', '보내으려고', '보낼려고'], 0),
+      sent('먹다 → ( )', '먹다 → ( )', ['먹으려고', '먹려고', '먹어려고'], 0),
+      sent('"통장을 ( ) 은행에 왔어요."', '"통장을 ( ) 은행에 왔어요."', ['만들려고', '만들으려고', '만들어서'], 0, '만들다 berakhir ㄹ → 만들려고.', '만들다 ends in ㄹ → 만들려고.'),
+      order('Saya ke bank untuk mengirim uang ke kampung.', 'I went to the bank to send money home.', ['고향에', '돈을', '보내려고', '은행에', '갔어요.']),
+      hearSent('가족에게 돈을 보내려고 해요.', [['Saya mau kirim uang ke keluarga.', 'I’m going to send money to my family.'], ['Saya mau buka rekening.', 'I want to open an account.'], ['Saya tidak punya uang.', 'I have no money.']], 0),
+      match([['은행', 'bank', 'bank'], ['통장', 'rekening', 'account'], ['보내다', 'mengirim', 'send'], ['고향', 'kampung halaman', 'hometown']]),
+      radio('Kenapa ke bank?', 'Why the bank?', [
+        ['magpie', '범이 씨, 어디 가요?', 'Beomi, mau ke mana?', 'Beomi, where are you going?'],
+        ['tiger', '은행에 가요. 고향에 돈을 보내려고요.', 'Ke bank. Mau kirim uang ke kampung.', 'To the bank. I want to send money home.'],
+        ['magpie', '저도 통장을 만들려고 해요. 같이 가요!', 'Saya juga mau buka rekening. Ayo bareng!', 'I want to open an account too. Let’s go together!'],
+      ], [
+        rq('Kenapa Beomi ke bank?', 'Why is Beomi going to the bank?', [L('kirim uang ke kampung', 'to send money home'), L('buka rekening', 'to open an account'), L('tukar uang', 'to exchange money')], 0),
+        rq('Kami mau apa?', 'What does Kami want to do?', [L('buka rekening', 'open an account'), L('kirim uang', 'send money'), L('pulang kampung', 'go home')], 0),
+      ]),
+    ],
+  },
+  {
+    n: 35, title: L('Tukar uang, biaya & kartu identitas', 'Exchange, fees & ID'), ko: '환전하려고 하는데요', chars: ['tiger'], scene: '💱', cover: 'chest',
+    goal: L('Tukar uang di bank, tanya biaya, dan siapkan kartu identitas.', 'Exchange money at the bank, ask about fees and show your ID.'),
+    intro: L('Di loket bank, petugas akan bertanya banyak hal. Siapkan kartu identitasmu!', 'At the bank counter the clerk will ask several things. Have your ID ready!'),
+    steps: [
+      word('환전하다', 'menukar uang', 'exchange money', '💱', '달러로 환전해요.', 'Saya tukar ke dolar.', 'I exchange it into dollars.'),
+      word('수수료', 'biaya administrasi', 'fee', '🧾', '수수료가 얼마예요?', 'Biaya adminnya berapa?', 'How much is the fee?'),
+      word('달러', 'dolar', 'dollar', '💵', '100달러', '100 dolar', '100 dollars'),
+      word('신분증', 'kartu identitas', 'ID card', '🪪', '신분증 보여 주세요.', 'Tolong tunjukkan kartu identitas.', 'Please show your ID.'),
+      word('외국인등록증', 'kartu registrasi orang asing (ARC)', 'alien registration card', '🆔', '외국인등록증이 있어요?', 'Punya kartu ARC?', 'Do you have your ARC?'),
+      word('번호표', 'nomor antrean', 'queue ticket', '🎫', '번호표를 뽑으세요.', 'Ambil nomor antrean.', 'Take a queue ticket.'),
+      word('기다리다', 'menunggu', 'wait', '⏳', '잠깐만 기다리세요.', 'Tunggu sebentar.', 'Please wait a moment.'),
+      info('Di bank Korea', 'At a Korean bank', 'Ambil 번호표 (nomor antrean) di mesin dekat pintu, lalu tunggu nomormu dipanggil. Untuk kirim uang ke luar negeri biasanya perlu 외국인등록증 (ARC) dan paspor.', 'Take a 번호표 (queue ticket) from the machine by the door and wait for your number. Sending money abroad usually needs your ARC (외국인등록증) and passport.', '🏦'),
+      ch(L('Untuk antre di bank, ambil…', 'To queue at the bank, take a…'), [{ t: '번호표', art: '🎫' }, { t: '통장', art: '📒' }, { t: '처방전', art: '📄' }], 0, { grid: true }),
+      sent('"수수료가 ( )?"', '"수수료가 ( )?"', ['얼마예요', '어디예요', '뭐예요'], 0),
+      order('Tolong tunjukkan kartu identitas.', 'Please show your ID.', ['신분증', '좀', '보여', '주세요.']),
+      hearSent('번호표를 뽑고 기다리세요.', [['Ambil nomor antrean lalu tunggu.', 'Take a queue ticket and wait.'], ['Tunjukkan kartu identitas.', 'Show your ID.'], ['Biaya adminnya gratis.', 'There’s no fee.']], 0),
+      match([['환전하다', 'tukar uang', 'exchange money'], ['수수료', 'biaya admin', 'fee'], ['신분증', 'kartu identitas', 'ID card'], ['기다리다', 'menunggu', 'wait']]),
+      radio('Loket bank', 'At the bank counter', [
+        ['clerk', '어떻게 오셨어요?', 'Ada yang bisa dibantu?', 'How can I help you?'],
+        ['tiger', '인도네시아로 돈을 보내려고 해요. 수수료가 얼마예요?', 'Saya mau kirim uang ke Indonesia. Biaya adminnya berapa?', 'I’d like to send money to Indonesia. How much is the fee?'],
+        ['clerk', '수수료는 오천 원이에요. 외국인등록증 보여 주세요.', 'Biayanya lima ribu won. Tolong tunjukkan kartu ARC.', 'The fee is 5,000 won. Please show me your ARC.'],
+        ['tiger', '네, 여기 있어요.', 'Baik, ini.', 'Sure, here you go.'],
+      ], [
+        rq('Berapa biaya kirim uang?', 'How much is the fee?', [L('5.000 won', '5,000 won'), L('500 won', '500 won'), L('gratis', 'free')], 0),
+        rq('Apa yang diminta petugas?', 'What does the clerk ask for?', [{ t: '외국인등록증', art: '🆔' }, { t: '번호표', art: '🎫' }, { t: '통장', art: '📒' }], 0),
+      ]),
+    ],
+  },
+  {
+    n: 36, title: L('Kantor pos: kirim paket', 'Post office: sending a parcel'), ko: '소포를 보내려고 하는데요', chars: ['otter', 'tiger'], scene: '📦', cover: 'chest',
+    goal: L('Kirim paket ke luar negeri: alamat, berat, ongkos, lama kiriman.', 'Send a parcel abroad: address, weight, cost and delivery time.'),
+    intro: L('Suri mau kirim oleh-oleh Korea ke Indonesia lewat kantor pos.', 'Suri wants to send Korean gifts to Indonesia by post.'),
+    steps: [
+      word('우체국', 'kantor pos', 'post office', '🏤', '우체국이 어디에 있어요?', 'Di mana kantor pos?', 'Where is the post office?'),
+      word('소포', 'paket pos', 'parcel', '📦', '소포를 보내요.', 'Saya kirim paket.', 'I send a parcel.'),
+      word('택배', 'paket kurir', 'courier delivery', '🚚', '택배가 왔어요.', 'Paketnya datang.', 'A delivery came.'),
+      word('주소', 'alamat', 'address', '🏠', '주소를 쓰세요.', 'Tulis alamatnya.', 'Write the address.'),
+      info('쓰다 punya dua arti!', '쓰다 has two meanings!', 'Kamu sudah tahu 쓰다 = memakai (helm, kacamata). 쓰다 juga berarti MENULIS: 주소를 쓰세요 = tulis alamatnya. Lihat konteksnya!', 'You know 쓰다 = wear (a helmet, glasses). 쓰다 also means WRITE: 주소를 쓰세요 = write the address. Look at the context!', '✍️'),
+      word('무게', 'berat (timbangan)', 'weight', '⚖️', '무게를 재요.', 'Saya menimbang beratnya.', 'I weigh it.'),
+      word('킬로', 'kilo (kg)', 'kilo (kg)', '🏋️', '3킬로예요.', 'Beratnya 3 kilo.', 'It’s 3 kilos.'),
+      word('항공편', 'kiriman udara', 'airmail', '✈️', '항공편으로 보내요.', 'Saya kirim lewat udara.', 'I send it by air.'),
+      word('선편', 'kiriman laut', 'sea mail', '🚢', '선편은 싸요.', 'Kiriman laut murah.', 'Sea mail is cheap.'),
+      word('걸리다', 'memakan waktu', 'take (time)', '⌛', '일주일 걸려요.', 'Butuh waktu seminggu.', 'It takes a week.'),
+      pic('선편', [['🚢', 'kiriman laut', 'sea mail'], ['✈️', 'kiriman udara', 'airmail'], ['🚚', 'paket kurir', 'courier'], ['🏤', 'kantor pos', 'post office']]),
+      sent('"인도네시아까지 일주일 ( )."', '"인도네시아까지 일주일 ( )."', ['걸려요', '가요', '있어요'], 0),
+      order('Saya mau kirim paket ke Indonesia, berapa ongkosnya?', 'I want to send a parcel to Indonesia. How much is it?', ['인도네시아로', '소포를', '보내려고', '하는데', '얼마예요?']),
+      hearSent('여기에 주소를 쓰세요.', [['Tulis alamatnya di sini.', 'Write the address here.'], ['Pakai helm di sini.', 'Wear a helmet here.'], ['Timbang paketnya di sini.', 'Weigh the parcel here.']], 0),
+      match([['우체국', 'kantor pos', 'post office'], ['소포', 'paket', 'parcel'], ['주소', 'alamat', 'address'], ['무게', 'berat', 'weight']]),
+      radio('Di loket kantor pos', 'At the post office counter', [
+        ['otter', '인도네시아로 소포를 보내려고 하는데 얼마예요?', 'Saya mau kirim paket ke Indonesia, berapa ongkosnya?', 'I’d like to send a parcel to Indonesia. How much is it?'],
+        ['clerk', '무게를 재 볼게요. 3킬로네요.', 'Saya timbang dulu. Tiga kilo, ya.', 'Let me weigh it. It’s 3 kilos.'],
+        ['clerk', '항공편은 삼만 원이고 일주일 걸려요. 선편은 만 원인데 한 달 걸려요.', 'Udara 30.000 won, seminggu. Laut 10.000 won, tapi sebulan.', 'Airmail is 30,000 won and takes a week. Sea mail is 10,000 won but takes a month.'],
+        ['otter', '그럼 항공편으로 보내 주세요.', 'Kalau begitu, kirim lewat udara.', 'Then by airmail, please.'],
+      ], [
+        rq('Berapa berat paketnya?', 'How heavy is the parcel?', [L('3 kilo', '3 kg'), L('1 kilo', '1 kg'), L('10 kilo', '10 kg')], 0),
+        rq('Suri memilih kiriman apa?', 'Which service does Suri choose?', [{ t: '항공편', art: '✈️' }, { t: '선편', art: '🚢' }, { t: '택배', art: '🚚' }], 0),
+        rq('Berapa lama kiriman laut?', 'How long does sea mail take?', [L('sebulan', 'a month'), L('seminggu', 'a week'), L('tiga hari', 'three days')], 0),
+      ]),
+    ],
+  },
+  {
+    n: 37, title: L('Ulasan minggu 5 & ujian bab', 'Week 5 review & chapter test'), ko: '5주 차 정리', chars: ['tiger', 'otter', 'magpie'], scene: '🏅', cover: 'trophy',
+    goal: L('Ulang tujuan (-(으)려고), alasan, bank dan kantor pos, lalu lulus ujian bab.', 'Review purpose (-(으)려고), reasons, the bank and post office, then pass the chapter test.'),
+    intro: L('Minggu ini kamu sudah bisa mengurus bank dan kantor pos sendiri. Hebat!', 'This week you learned to handle the bank and the post office on your own. Great job!'),
+    steps: [
+      info('Ringkasan minggu 5', 'Week 5 summary', 'V-(으)려고 = untuk (tujuan) · V-(으)려고 해요 = berencana V · 쓰다 = memakai / menulis · 걸려요 = makan waktu · 번호표 → tunggu → loket', 'V-(으)려고 = in order to · V-(으)려고 해요 = plan to V · 쓰다 = wear / write · 걸려요 = it takes (time) · ticket → wait → counter', '📝'),
+      word('편지', 'surat', 'letter', '✉️', '편지를 써요.', 'Saya menulis surat.', 'I write a letter.'),
+      word('부치다', 'mengirim (lewat pos)', 'post, mail', '📮', '소포를 부쳐요.', 'Saya mengirim paket.', 'I mail a parcel.'),
+      sent('"편지를 ( ) 우체국에 가요."', '"편지를 ( ) 우체국에 가요."', ['부치려고', '부치세요', '부쳐요'], 0),
+      sent('"주소를 여기에 ( )."', '"주소를 여기에 ( )."', ['쓰세요', '신으세요', '입으세요'], 0),
+      ch(L('"항공편" artinya…', '"항공편" means…'), [L('kiriman udara', 'airmail'), L('kiriman laut', 'sea mail'), L('paket kurir', 'courier')], 0, { skill: 'sentence' }),
+      order('Saya ke kantor pos untuk mengirim surat.', 'I go to the post office to send a letter.', ['편지를', '부치려고', '우체국에', '가요.']),
+      hearSent('환전하려고 은행에 왔어요.', [['Saya datang ke bank untuk tukar uang.', 'I came to the bank to exchange money.'], ['Saya datang ke bank untuk buka rekening.', 'I came to the bank to open an account.'], ['Saya datang ke kantor pos.', 'I came to the post office.']], 0),
+      hearSent('선편은 한 달 걸려요.', [['Kiriman laut butuh sebulan.', 'Sea mail takes a month.'], ['Kiriman udara butuh seminggu.', 'Airmail takes a week.'], ['Kiriman laut murah.', 'Sea mail is cheap.']], 0),
+      match([['편지', 'surat', 'letter'], ['부치다', 'mengirim (pos)', 'mail'], ['환전하다', 'tukar uang', 'exchange'], ['가족', 'keluarga', 'family']]),
+      radio('Hari Sabtu Beomi', 'Beomi’s Saturday', [
+        ['otter', '범이 씨, 토요일에 뭐 했어요?', 'Beomi, hari Sabtu ngapain?', 'Beomi, what did you do on Saturday?'],
+        ['tiger', '아침에 고향에 돈을 보내려고 은행에 갔어요.', 'Pagi-pagi saya ke bank untuk kirim uang ke kampung.', 'In the morning I went to the bank to send money home.'],
+        ['tiger', '그리고 동생에게 선물을 보내려고 우체국에도 갔어요.', 'Lalu saya juga ke kantor pos untuk kirim hadiah ke adik.', 'Then I also went to the post office to send my sibling a gift.'],
+        ['otter', '와, 바빴네요!', 'Wah, sibuk sekali!', 'Wow, you were busy!'],
+      ], [
+        rq('Beomi ke kantor pos untuk apa?', 'Why did Beomi go to the post office?', [L('kirim hadiah ke adik', 'to send a gift to his sibling'), L('kirim uang', 'to send money'), L('beli perangko', 'to buy stamps')], 0),
+        rq('Ke mana Beomi pergi pagi hari?', 'Where did Beomi go in the morning?', [{ t: '은행', art: '🏦' }, { t: '우체국', art: '🏤' }, { t: '병원', art: '🏥' }], 0),
+      ]),
+    ],
+  },
+];
+
+export default days;
