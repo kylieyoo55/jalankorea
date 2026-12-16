@@ -1,7 +1,7 @@
 // Tab Profil: statistik, jalur & tingkat, bahasa, target harian, efek suara, ulang, keluar.
 import { useState } from 'react';
 import { getClient } from '../../../lib/supabase';
-import { TRACK_NAME, type Level, type Track } from '../../data/catalog';
+import { LAST_DAY, LEVEL_NAME, TRACK_NAME, dayLabel, weekOfDay, type Level, type Track } from '../../data/catalog';
 import { act, progOf } from '../../state/store';
 import { sfx } from '../../sound/sfx';
 import { B, Ch, I, Pop, Stat, Switch } from '../../ui';
@@ -27,14 +27,14 @@ export default function Profile() {
       </div>
       <div className="mt-4 grid grid-cols-2 gap-2">
         <Stat n={`⭐ ${s.xp}`} l="XP" c="bg-lav-soft" /><Stat n={`🔥 ${s.streak}`} l={T('Hari beruntun', 'Day streak')} c="bg-peach-soft" />
-        <Stat n={Object.keys(s.words).length} l={T('Kata dipelajari', 'Words learned')} c="bg-mint-soft" /><Stat n={passed} l={T('Hari lulus', 'Days passed')} c="bg-white" />
+        <Stat n={Object.keys(s.words).length} l={T('Kata dipelajari', 'Words learned')} c="bg-mint-soft" /><Stat n={passed} l={T('Pelajaran lulus', 'Lessons passed')} c="bg-white" />
       </div>
 
       <h2 className="mt-5 text-sm font-bold uppercase tracking-wide text-ink-mute">{T('Belajar', 'Learning')}</h2>
       <div className="mt-2 divide-y divide-line overflow-hidden rounded-2xl bg-white shadow-card">
         <div className={row}><span>{T('Jalur', 'Track')}</span><Seg<Track> value={s.track} onChange={(k) => act.startTrack(k, s.level)} items={[['eps', 'EPS'], ['topik', 'TOPIK'], ['life', T('Hobi', 'Life')]]} /></div>
-        <div className={row}><span>{T('Tingkat awal', 'Start level')}</span><Seg<Level> value={s.level} onChange={(k) => act.setLevel(k)} items={[[1, '1'], [2, '2'], [3, '3']]} /></div>
-        <p className="px-4 py-2 text-xs text-ink-mute">{t(TRACK_NAME[s.track])} · {T(`mulai Hari ${p.start}, terbuka sampai Hari ${p.unlocked}`, `starts Day ${p.start}, unlocked to Day ${p.unlocked}`)}</p>
+        <div className={row}><span>{T('Tingkat awal', 'Start level')}</span><Seg<Level> value={s.level} onChange={(k) => act.setLevel(k)} items={([1, 2, 3, 4] as Level[]).map((k) => [k, k === 1 ? '처음' : LEVEL_NAME[k]])} /></div>
+        <p className="px-4 py-2 text-xs text-ink-mute">{t(TRACK_NAME[s.track])} · {T('mulai', 'starts at')} <span className="kr">챕터 {weekOfDay(s.track, p.start).w}</span>, {T('terbuka sampai', 'unlocked to')} <span className="kr">{dayLabel(s.track, Math.min(p.unlocked, LAST_DAY))}</span></p>
         <div className={row}><span className="flex items-center gap-2"><I.clock cls="h-5 w-5" />{T('Target harian', 'Daily goal')}</span><Seg value={s.daily} onChange={(m) => act.set({ daily: m })} items={[[15, '15'], [30, '30'], [60, '60']]} /></div>
       </div>
 

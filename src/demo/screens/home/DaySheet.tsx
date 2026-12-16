@@ -1,7 +1,7 @@
 // Lembar info satu node: mulai/ulang pelajaran, ujian, atau (node pertama bab) tes lompat.
 // Bab struktur baru: node = tahap (단계 1–5) atau 최종 테스트.
 import { STAGE_N, STAGE_NAME } from '../../data/chapter';
-import type { Week } from '../../data/catalog';
+import { dayLabel, type Week } from '../../data/catalog';
 import type { Day } from '../../data/types';
 import { PASS, TEST_N, dayStatus, progOf } from '../../state/store';
 import { B, Ch, Sheet } from '../../ui';
@@ -19,27 +19,27 @@ export default function DaySheet({ n, day, week, onClose, go }: { n: number; day
       <div className="flex items-start gap-3">
         {day && <div className="flex -space-x-4">{day.chars.slice(0, 2).map((c) => <Ch key={c} c={c} cls="h-16" />)}</div>}
         <div className="flex-1">
-          <p className="text-xs font-bold uppercase tracking-wide text-mint-dark">{stage ? <span className="kr">챕터 {week.w} · {STAGE_NAME[stage].ko}</span> : <>{T('Hari', 'Day')} {n} · <span className="kr">챕터 {week.w}</span></>}</p>
-          <p className="text-lg font-bold leading-tight">{day ? t(day.title) : t(week.title)}</p>
+          <p className="text-xs font-bold uppercase tracking-wide text-mint-dark"><span className="kr">{stage ? `챕터 ${week.w} · ${STAGE_NAME[stage].ko}` : dayLabel(s.track, n)}</span></p>
+          {week.hook && <p className="kr text-lg font-bold leading-tight">{week.hook}</p>}
+          <p className={week.hook ? 'text-sm text-ink-soft' : 'text-lg font-bold leading-tight'}>{day ? t(day.title) : t(week.title)}</p>
           {day && !stage && <p className="kr text-sm text-ink-mute">{day.ko}</p>}
-          {stage && week.hook && <p className="kr text-sm text-ink-mute">{week.hook}</p>}
         </div>
       </div>
       {day && <p className="mt-3 text-sm text-ink-soft">🎯 {t(day.goal)}</p>}
       {stage && <StagePlan stage={stage} />}
 
       {st === 'soon' && <>
-        <p className="mt-4 rounded-2xl bg-cream p-4 text-sm">🛠️ {T('Materi hari ini sedang disiapkan dan segera hadir.', "This day's lesson is being prepared and is coming soon.")}</p>
+        <p className="mt-4 rounded-2xl bg-cream p-4 text-sm">🛠️ {T('Materi ini sedang disiapkan dan segera hadir.', 'This lesson is being prepared and is coming soon.')}</p>
         <B cls="mt-4" v="line" onClick={onClose}>{T('Tutup', 'Close')}</B>
       </>}
 
       {st === 'locked' && <>
         <p className="mt-4 rounded-2xl bg-cream p-4 text-sm">🔒 {stage && stage > 1
           ? <>{T('Selesaikan dulu', 'First finish')} <span className="kr font-semibold">{STAGE_NAME[(stage - 1) as 1].ko}</span>.</>
-          : T(`Lulus ujian Hari ${n - 1} (min. ${PASS}/${TEST_N}) untuk membuka hari ini.`, `Pass the Day ${n - 1} test (${PASS}/${TEST_N} or more) to unlock this day.`)}</p>
+          : <>{T('Lulus ujian', 'Pass the test of')} <span className="kr font-semibold">{dayLabel(s.track, n - 1)}</span> {T(`(min. ${PASS}/${TEST_N}) untuk membuka pelajaran ini.`, `(${PASS}/${TEST_N} or more) to unlock this lesson.`)}</>}</p>
         {firstOfWeek && <B cls="mt-4" v="line" onClick={() => go({ r: 'lesson', n })}>{T('Coba pelajaran pertama bab ini', "Try this chapter's first lesson")}</B>}
         {canSkip && <B cls="mt-3" onClick={() => go({ r: 'test', n, skip: true })}>{T(`⏭ Lompat ke bab ini: tes ${TEST_N} soal`, `⏭ Skip to this chapter: ${TEST_N}-question test`)}</B>}
-        {canSkip && <p className="mt-2 text-center text-xs text-ink-mute">{T(`Soal acak dari semua materi sebelum Hari ${n}. Maksimal 3 salah, bab ini langsung terbuka.`, `Random questions from everything before Day ${n}. Up to 3 mistakes and this chapter opens.`)}</p>}
+        {canSkip && <p className="mt-2 text-center text-xs text-ink-mute">{T(`Soal acak dari semua bab sebelum 챕터 ${week.w}. Maksimal 3 salah, bab ini langsung terbuka.`, `Random questions from every chapter before 챕터 ${week.w}. Up to 3 mistakes and this chapter opens.`)}</p>}
         <B cls="mt-2" v="ghost" onClick={onClose}>{T('Nanti saja', 'Later')}</B>
       </>}
 
@@ -60,7 +60,7 @@ export default function DaySheet({ n, day, week, onClose, go }: { n: number; day
           <div className="rounded-2xl bg-lav-soft p-3"><p className="text-ink-soft">{T('Ujian terbaik', 'Best test')}</p><b>{test ? `${test.best}/${TEST_N} ${test.passed ? '✓' : ''}` : '—'}</b></div>
         </div>
         <B cls="mt-4" onClick={() => go({ r: 'lesson', n })}>{p.lessonDone[n] ? T('Ulangi pelajaran', 'Redo lesson') : p.resume[n] ? T('Lanjutkan pelajaran', 'Continue lesson') : T('Mulai pelajaran', 'Start lesson')}</B>
-        <B cls="mt-2" v="line" disabled={!p.lessonDone[n] && st !== 'skipped'} onClick={() => go({ r: 'test', n })}>{test?.passed ? T('Ulangi ujian', 'Retake test') : week.to === n ? T(`Ujian bab (${TEST_N} soal)`, `Chapter test (${TEST_N} questions)`) : T(`Ujian harian (${TEST_N} soal)`, `Daily test (${TEST_N} questions)`)}</B>
+        <B cls="mt-2" v="line" disabled={!p.lessonDone[n] && st !== 'skipped'} onClick={() => go({ r: 'test', n })}>{test?.passed ? T('Ulangi ujian', 'Retake test') : week.to === n ? T(`Ujian bab (${TEST_N} soal)`, `Chapter test (${TEST_N} questions)`) : T(`Ujian pelajaran (${TEST_N} soal)`, `Lesson test (${TEST_N} questions)`)}</B>
         {!p.lessonDone[n] && st !== 'skipped' && <p className="mt-2 text-center text-xs text-ink-mute">{T('Ujian terbuka setelah pelajaran selesai.', 'The test opens after the lesson.')}</p>}
       </>}
     </Sheet>

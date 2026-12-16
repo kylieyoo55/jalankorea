@@ -1,5 +1,6 @@
 // Tab Tinjauan: bank kata, buku kesalahan, kata favorit, dan latihan ulang.
 import { useState } from 'react';
+import { LAST_DAY, dayLabel } from '../../data/catalog';
 import { act } from '../../state/store';
 import { Art, B, Emo, Empty, I, Segments, Stat } from '../../ui';
 import type { Go } from '../routes';
@@ -22,7 +23,7 @@ export default function Review({ go }: { go: Go }) {
       <div className="mt-3 space-y-2">
         {seg === 'wrong' ? (wrong.length ? wrong.map((w) => (
           <div key={w.key} className="rounded-2xl border border-peach bg-white p-4">
-            <p className="text-xs font-bold text-ink-mute">{T('Hari', 'Day')} {w.day}</p>
+            <p className="kr text-xs font-bold text-ink-mute">{w.day >= 1 && w.day <= LAST_DAY ? dayLabel(s.track, w.day) : ''}</p>
             <p className="font-semibold">{t(w.prompt)} {w.ko && !t(w.prompt).includes(w.ko) && <span className="kr">{w.ko}</span>}</p>
             <p className="mt-1 text-sm text-mint-dark">✓ {t(w.correct)}</p>
             <div className="mt-2 flex gap-2">

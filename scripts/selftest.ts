@@ -25,7 +25,8 @@ import { emptyOnboard, planFor, nextLesson, recommendPath, recommendDaily } from
 import { LanguagePick, Onboarding, Splash, Welcome, deviceLang } from '../src/pages/Start';
 import { Settings, PayResult } from '../src/pages/Tabs';
 
-import { weeksFor, weekOfDay, weekRange, START_DAY, LAST_DAY, isLastOfWeek, type Track } from '../src/demo/data/catalog';
+import { weeksFor, weekOfDay, weekRange, START_DAY, LAST_DAY, isLastOfWeek, dayLabel, type Track } from '../src/demo/data/catalog';
+import { PLACEMENT, placeLevel } from '../src/demo/screens/onboarding/Placement';
 import { STAGE_N } from '../src/demo/data/chapter';
 import { loadDayCtx } from '../src/demo/data/loader';
 import { buildFinalTest, buildTest } from '../src/demo/logic/test';
@@ -202,7 +203,9 @@ ok('demo 2 tahun', () => {
   for (const tr of ['eps', 'topik', 'life'] as Track[]) {
     const ws = weeksFor(tr); assert.equal(ws.length, 104); assert.equal(ws[0].from, 1); assert.equal(ws[103].to, LAST_DAY);
     for (let k = 1; k < ws.length; k++) assert.equal(ws[k].from, ws[k - 1].to + 1);
-    assert.equal(weekOfDay(tr, START_DAY[2]).w, 3); assert.equal(weekOfDay(tr, START_DAY[3]).w, 25);
+    assert.equal(weekOfDay(tr, START_DAY[2]).w, 3); assert.equal(weekOfDay(tr, START_DAY[3]).w, 25); assert.equal(weekOfDay(tr, START_DAY[4]).w, 49);
+    for (let w = 1; w <= 104; w++) assert.ok(weeksFor(tr)[w - 1].hook, `bab ${w} (${tr}) belum punya judul menarik`);
+    assert.equal(dayLabel(tr, weekRange(3)[0] + 1), '챕터 3 · 단계 2'); assert.equal(dayLabel(tr, weekRange(3)[1]), '챕터 3 · 최종 테스트'); assert.equal(dayLabel(tr, weekRange(4)[0] + 1), '챕터 4 · 레슨 2');
     for (const w of ws.filter((x) => x.load)) demoChecks.push((async () => {
       const days = await w.load!();
       assert.ok(days.length > 0, tr + ' minggu ' + w.w);
@@ -253,6 +256,11 @@ ok('demo 2 tahun', () => {
   demoAct.reset(); demoAct.startTrack('eps', 2); assert.equal(progOf(getDemo()).start, 16);
   demoAct.stageDone(16); assert.equal(progOf(getDemo()).unlocked, 17); assert.equal(dayStatus(getDemo(), 16, true), 'done');
   demoAct.reset(); demoAct.startTrack('topik', 3); assert.equal(progOf(getDemo()).start, START_DAY[3]); assert.equal(weekRange(25)[0], START_DAY[3]); assert.equal(dayStatus(getDemo(), 5, true), 'skipped');
+  demoAct.reset(); demoAct.startTrack('eps', 4); assert.equal(weekOfDay('eps', progOf(getDemo()).start).w, 49);
+  // tes level: semua benar → 고급, semua salah → 완전 처음, Hangul saja → 초급, sampai menengah → 중급
+  const right = PLACEMENT.map((q) => q.a); const upTo = (n: number) => PLACEMENT.map((q, k) => (k < n ? q.a : -1));
+  assert.equal(placeLevel(right), 4); assert.equal(placeLevel(PLACEMENT.map(() => -1)), 1);
+  assert.equal(placeLevel(upTo(3)), 2); assert.equal(placeLevel(upTo(8)), 3);
   const go = () => {};
   assert.ok(renderToString(createElement(DemoApp)).length > 100);
   for (const el of [createElement(DemoHome, { go }), createElement(DemoReview, { go }), createElement(DemoMockHome, { go }), createElement(DemoProfile), createElement(DemoSituations, { onBack: go, go }), createElement(DemoEpisode, { no: EPISODES[0].no, onExit: go })])

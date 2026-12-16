@@ -3,7 +3,7 @@
 // - Bab struktur baru: 6 node = 단계 1 (bulat) · 2 tunas · 3 buku · 4 beruang · 5 bintang · 최종 테스트 (piala).
 // - Terkunci = abu-abu. Hari pertama tiap bab tetap berwarna; ketuk untuk membuka lembar hari (ada tes lompat 20 soal).
 import { useState } from 'react';
-import type { Week } from '../../data/catalog';
+import { dayLabel, type Week } from '../../data/catalog';
 import { useWeekDays } from '../../data/loader';
 import { dayStatus, progOf } from '../../state/store';
 import { I } from '../../ui';
@@ -39,7 +39,7 @@ export default function WeekPath({ week, go }: { week: Week; go: Go }) {
           <div key={n} className="relative">
             <div className="relative flex flex-col items-center py-3" style={{ transform: `translateX(${off}px)` }}>
               <div className="relative">
-                <button onClick={() => setOpen(n)} aria-label={`${T('Hari', 'Day')} ${n}${st === 'locked' ? ` (${T('terkunci', 'locked')})` : ''}`}
+                <button onClick={() => setOpen(n)} aria-label={`${dayLabel(s.track, n)}${st === 'locked' ? ` (${T('terkunci', 'locked')})` : ''}`}
                   className={`relative flex h-[88px] w-[100px] items-center justify-center transition active:translate-y-[3px]
                     ${gray ? 'opacity-45 grayscale' : ''} ${isCur ? 'anim-float drop-shadow-[0_0_14px_rgba(255,178,153,.95)]' : ''}`}>
                   <img src={stonePic(k, isTest)} alt="" draggable={false} className="h-full w-full select-none object-contain" />

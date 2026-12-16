@@ -12,7 +12,7 @@ const TARGET: Record<MockKind, number> = { eps: 110, topik1: 140, topik2: 100 };
 
 export default function MockHome({ go }: { go: Go }) {
   const { s, T, t } = useText();
-  const [kind, setKind] = useState<MockKind>(s.track === 'eps' ? 'eps' : s.level === 3 ? 'topik2' : 'topik1');
+  const [kind, setKind] = useState<MockKind>(s.track === 'eps' ? 'eps' : s.level >= 3 ? 'topik2' : 'topik1');
   const sets = MOCKS.filter((m) => m.kind === kind);
   const recs = sets.map((m) => s.mocks[m.id]).filter((r): r is NonNullable<typeof r> => !!r);
   const lasts = recs.map((r) => r.last ?? r.best);

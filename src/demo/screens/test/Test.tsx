@@ -2,7 +2,7 @@
 // skip = tes lompat ke Hari n (hari pertama bab): 20 soal acak dari semua materi sebelum Hari n.
 import { useEffect, useMemo, useState } from 'react';
 import { stop } from '../../../lib/speech';
-import { LAST_DAY, MILESTONES, weekOfDay } from '../../data/catalog';
+import { LAST_DAY, MILESTONES, dayLabel, weekOfDay } from '../../data/catalog';
 import { loadRange, useDayCtx, type DayCtx } from '../../data/loader';
 import type { Day } from '../../data/types';
 import { episodeQs } from '../../logic/episodes';
@@ -63,6 +63,9 @@ function TestRun({ ctx, wide, n, skip, onExit, onStudy: study, onNextDay }: Prop
   /** hari yang terbuka bila lulus */
   const opens = skip ? n : n + 1;
   const nextReady = opens <= LAST_DAY && !!weekOfDay(s.track, opens).load;
+  /** label node tanpa kata "Hari/Day": 챕터 N · 레슨 k / 단계 k */
+  const lb = (k: number) => (k >= 1 && k <= LAST_DAY ? dayLabel(s.track, k) : '');
+  const opensLabel = final ? `챕터 ${ctx.week.w + 1}` : lb(opens);
   const c = day.chars[0];
 
   const restart = () => { setSeed(seed + 1); setPicks([]); setI(0); setFb(null); setPhase('run'); };
@@ -79,14 +82,14 @@ function TestRun({ ctx, wide, n, skip, onExit, onStudy: study, onNextDay }: Prop
   if (phase === 'intro') return (
     <Screen top={<LessonTop onClose={onExit} v={0} right={<span />} />} foot={<B onClick={() => setPhase('run')}>{T('Mulai Ujian', 'Start Test')}</B>}>
       <div className="flex flex-1 flex-col items-center pt-4 text-center">
-        <h1 className="text-[24px] font-bold leading-tight">{skip ? T(`Tes Lompat ke Hari ${n}`, `Skip Test to Day ${n}`) : final ? <span className="kr">챕터 {ctx.week.w} 최종 테스트</span> : ctx.chapterTest ? <>{T('Ujian Bab', 'Chapter Test')} · <span className="kr">챕터 {ctx.week.w}</span></> : T(`Ujian Kumulatif Hari ${n}`, `Day ${n} Cumulative Test`)}</h1>
+        <h1 className="text-[24px] font-bold leading-tight">{skip ? <>{T('Tes Lompat ke', 'Skip Test to')} <span className="kr">챕터 {ctx.week.w}</span></> : final ? <span className="kr">챕터 {ctx.week.w} 최종 테스트</span> : ctx.chapterTest ? <>{T('Ujian Bab', 'Chapter Test')} · <span className="kr">챕터 {ctx.week.w}</span></> : <>{T('Ujian Kumulatif', 'Cumulative Test')} · <span className="kr">{lb(n)}</span></>}</h1>
         <p className="text-sm text-ink-mute">({T('Tes penguasaan', 'Mastery test')})</p>
         <Art n="guide" cls="anim-float mt-5 h-48" />
         <div className="mt-5 w-full space-y-2 rounded-2xl bg-white p-4 text-left text-[15px] shadow-card">
-          <p>📝 {TEST_N} {T('soal', 'questions')} · {skip ? T(`acak dari semua materi sebelum Hari ${n}`, `random from all material before Day ${n}`) : final ? T('acak dari seluruh bab: dengar kalimat, susun kepingan kata, pilihan ganda', 'random from the whole chapter: listening, word blocks, multiple choice') : ctx.chapterTest ?T('acak dari semua yang sudah dipelajari', 'random from everything studied so far') : T('materi hari ini + hari-hari sebelumnya', "today's and earlier material")}</p>
+          <p>📝 {TEST_N} {T('soal', 'questions')} · {skip ? T(`acak dari semua bab sebelum 챕터 ${ctx.week.w}`, `random from every chapter before 챕터 ${ctx.week.w}`) : final ? T('acak dari seluruh bab: dengar kalimat, susun kepingan kata, pilihan ganda', 'random from the whole chapter: listening, word blocks, multiple choice') : ctx.chapterTest ?T('acak dari semua yang sudah dipelajari', 'random from everything studied so far') : T('materi pelajaran ini + pelajaran sebelumnya', "this lesson's and earlier material")}</p>
           <p>⭐ {T('Tiap salah, 1 bintang jadi kuning. 4 bintang kuning = ujian berhenti.', 'Each mistake turns 1 star yellow. 4 yellow stars = the test stops.')}</p>
           <p>✅ {T(`Lulus: ${PASS} benar atau lebih (maks. 3 salah)`, `Pass: ${PASS} or more correct (max 3 mistakes)`)}</p>
-          <p>🔓 {T(`Lulus = Hari ${opens} terbuka`, `Pass = Day ${opens} unlocked`)}</p>
+          {opensLabel && <p>🔓 {T('Lulus = ', 'Pass = ')}<span className="kr">{opensLabel}</span> {T('terbuka', 'unlocked')}</p>}
         </div>
       </div>
     </Screen>
@@ -97,7 +100,7 @@ function TestRun({ ctx, wide, n, skip, onExit, onStudy: study, onNextDay }: Prop
     return (
       <Screen top={<>
         <LessonTop onClose={() => setExit(true)} v={i / qs.length} right={<Stars n={wrongIdx.length} />} />
-        <p className="mt-1 text-center text-sm font-semibold">{skip ? T(`Tes lompat: Soal ${i + 1}/${qs.length}`, `Skip test: Q ${i + 1}/${qs.length}`) : T(`Tes Hari ${n}: Soal ${i + 1}/${qs.length}`, `Day ${n} Test: Q ${i + 1}/${qs.length}`)}</p>
+        <p className="mt-1 text-center text-sm font-semibold">{skip ? T(`Tes lompat: Soal ${i + 1}/${qs.length}`, `Skip test: Q ${i + 1}/${qs.length}`) : <><span className="kr">{final ? `챕터 ${ctx.week.w} 최종 테스트` : lb(n)}</span>: {T(`Soal ${i + 1}/${qs.length}`, `Q ${i + 1}/${qs.length}`)}</>}</p>
         <div className="mt-2 grid grid-cols-10 gap-1">{qs.map((_, k) => <span key={k} className={`flex h-6 items-center justify-center rounded-full text-[10px] font-bold ${k === i ? 'bg-mint text-white ring-2 ring-mint-line' : k < picks.length ? (picks[k] === qs[k].answer ? 'bg-mint-soft text-mint-dark' : 'bg-[#FFF3C4] text-[#B98900]') : 'border border-line text-ink-mute'}`}>{k + 1}</span>)}</div>
       </>}>
         <div key={i} className="rise flex flex-1 flex-col">{q.build
@@ -129,9 +132,9 @@ function TestRun({ ctx, wide, n, skip, onExit, onStudy: study, onNextDay }: Prop
     <Screen><div className="flex flex-1 flex-col items-center justify-center text-center"><Ch c="tiger" pose="think" cls="anim-float h-44" /><p className="mt-4 text-lg font-semibold">{T('Sedang memeriksa...', 'Checking...')}</p><div className="mt-4 w-40"><Bar v={1} /></div></div></Screen>
   );
   if (phase === 'result') return passed
-    ? <Passed score={score} wrong={wrongIdx.length} c={c} nextLabel={milestone ? T('Ambil sertifikat', 'Get certificate') : T(`Buka Hari ${opens}`, `Unlock Day ${opens}`)} onNext={afterPass} onDetail={() => setPhase('detail')} />
-    : <Failed score={score} wrong={wrongIdx.length} early={early} at={picks.length} c={c} n={opens - 1} onWrong={() => setPhase('wrong')} onRetry={restart} onStudy={skip ? undefined : onStudy} />;
+    ? <Passed score={score} wrong={wrongIdx.length} c={c} nextLabel={milestone ? T('Ambil sertifikat', 'Get certificate') : `${T('Buka', 'Unlock')} ${opensLabel}`} onNext={afterPass} onDetail={() => setPhase('detail')} />
+    : <Failed score={score} wrong={wrongIdx.length} early={early} at={picks.length} c={c} label={lb(opens - 1)} nextLabel={opensLabel} onWrong={() => setPhase('wrong')} onRetry={restart} onStudy={skip ? undefined : onStudy} />;
   if (phase === 'detail' || phase === 'wrong') return <Detail qs={qs} picks={picks} showSkills={phase === 'detail'} passed={passed} onBack={() => setPhase('result')} onNext={afterPass} onRetry={restart} />;
   if (phase === 'cert') return <Certificate title={milestone!} onGo={() => setPhase('unlock')} />;
-  return <Unlocked next={opens} ready={nextReady} onGo={() => (nextReady && onNextDay ? onNextDay(opens) : onExit())} />;
+  return <Unlocked next={opensLabel} ready={nextReady} onGo={() => (nextReady && onNextDay ? onNextDay(opens) : onExit())} />;
 }

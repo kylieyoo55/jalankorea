@@ -1,5 +1,5 @@
-// Beranda: sapaan, target harian, kartu "Mulai Hari N", Situasi Nyata 300, dan peta 2 tahun.
-import { TRACK_NAME, weekOfDay } from '../../data/catalog';
+// Beranda: sapaan, target harian, kartu "챕터 N", Situasi Nyata 300, dan peta 2 tahun.
+import { TRACK_NAME, dayLabel, weekOfDay } from '../../data/catalog';
 import { useWeekDays } from '../../data/loader';
 import { progOf, today } from '../../state/store';
 import { Art, B, Ch, I, Ring } from '../../ui';
@@ -38,10 +38,11 @@ export default function Home({ go }: { go: Go }) {
 
       <div className="relative mt-4 overflow-hidden rounded-[24px] bg-mint p-5 text-white shadow-card">
         <div className="relative z-10 pr-28">
-          <p className="text-xs font-bold uppercase tracking-wider text-white/80">{d?.stage ? <span className="kr">챕터 {week.w} · {d.ko}</span> : <>{T('Hari', 'Day')} {cur}</>}</p>
-          <p className="mt-1 text-[20px] font-bold leading-tight">{d?.stage && week.hook ? <span className="kr">{week.hook}</span> : d ? t(d.title) : days === null ? '…' : t(week.title)}</p>
+          <p className="text-xs font-bold uppercase tracking-wider text-white/80"><span className="kr">{d?.stage ? `챕터 ${week.w} · ${d.ko}` : dayLabel(s.track, cur)}</span></p>
+          <p className="mt-1 text-[20px] font-bold leading-tight">{week.hook ? <span className="kr">{week.hook}</span> : d ? t(d.title) : days === null ? '…' : t(week.title)}</p>
+          {week.hook && d && !d.stage && <p className="mt-0.5 text-sm text-white/85">{t(d.title)}</p>}
           {d ? <div className="mt-3 w-40"><B v="white" cls="min-h-[44px] text-[15px]" onClick={() => go(testNext || d.stage === 6 ? { r: 'test', n: cur } : { r: 'lesson', n: cur })}>
-            {d.stage === 6 ? T('Ujian Akhir', 'Final Test') : testNext ? T('Ujian Harian', 'Daily Test') : p.resume[cur] ? T('Lanjutkan', 'Continue') : d.stage ? T('Mulai', 'Start') : T(`Mulai Hari ${cur}`, `Start Day ${cur}`)}
+            {d.stage === 6 ? T('Ujian Akhir', 'Final Test') : testNext ? T('Ujian Pelajaran', 'Lesson Test') : p.resume[cur] ? T('Lanjutkan', 'Continue') : T('Mulai', 'Start')}
           </B></div> : days !== null && <p className="mt-2 inline-block rounded-full bg-white/20 px-3 py-1 text-sm font-semibold">🛠️ {T('Segera hadir', 'Coming soon')}</p>}
         </div>
         <Ch c={d?.chars[0] ?? 'tiger'} pose="wave" cls="anim-float absolute -bottom-2 right-2 h-36" />
@@ -52,7 +53,7 @@ export default function Home({ go }: { go: Go }) {
           <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white text-2xl">⏯️</span>
           <span className="min-w-0 flex-1">
             <b className="block">{T('Lanjutkan dari terakhir', 'Pick up where you left off')}</b>
-            <span className="block text-sm text-ink-soft"><span className="kr">챕터 {weekOfDay(s.track, cont.n).w}</span> · {cont.r === 'test' ? T(`ujian, soal ${cont.q}`, `test, question ${cont.q}`) : T(`Hari ${cont.n}, langkah ${cont.q}`, `Day ${cont.n}, step ${cont.q}`)}</span>
+            <span className="block text-sm text-ink-soft"><span className="kr">{dayLabel(s.track, cont.n)}</span> · {cont.r === 'test' ? T(`ujian, soal ${cont.q}`, `test, question ${cont.q}`) : T(`langkah ${cont.q}`, `step ${cont.q}`)}</span>
           </span>
           <I.chev cls="h-5 w-5 text-ink-mute" />
         </button>

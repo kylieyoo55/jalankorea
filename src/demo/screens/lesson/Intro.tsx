@@ -1,4 +1,5 @@
 // Layar pembuka pelajaran: judul hari, karakter, tujuan, isi pelajaran.
+import { dayLabel } from '../../data/catalog';
 import type { Day } from '../../data/types';
 import type { Item } from '../../logic/lesson';
 import { isQuiz } from '../../logic/lesson';
@@ -13,7 +14,7 @@ export default function Intro({ day, items, resumed, onStart }: { day: Day; item
   return (
     <>
       <div className="flex flex-1 flex-col pt-2 text-center">
-        <p className="text-sm font-bold uppercase tracking-wide text-mint-dark">{day.stage ? <span className="kr">{day.ko}</span> : <>{T('Hari', 'Day')} {day.n}</>}</p>
+        <p className="text-sm font-bold uppercase tracking-wide text-mint-dark"><span className="kr">{day.stage ? day.ko : dayLabel(s.track, day.n)}</span></p>
         <h1 className="mt-1 text-[24px] font-bold leading-tight">{t(day.title)}</h1>
         {!day.stage && <p className="kr text-ink-mute">{day.ko}</p>}
         <div className="relative mt-5 flex h-56 items-end justify-center overflow-hidden rounded-[28px] bg-gradient-to-b from-[#DDF0F4] to-[#F3EEE5] bg-cover bg-center" style={scene ? { backgroundImage: `url(${sceneSrc(scene)})` } : undefined}>

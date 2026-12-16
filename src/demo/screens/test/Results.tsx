@@ -23,16 +23,16 @@ export function Passed({ score, wrong, c, nextLabel, onNext, onDetail }: { score
   );
 }
 
-export function Failed({ score, wrong, early, at, c, n, onWrong, onRetry, onStudy }: { score: number; wrong: number; early: boolean; at: number; c: Char; n: number; onWrong: () => void; onRetry: () => void; onStudy?: () => void }) {
+export function Failed({ score, wrong, early, at, c, label, nextLabel, onWrong, onRetry, onStudy }: { score: number; wrong: number; early: boolean; at: number; c: Char; label: string; nextLabel: string; onWrong: () => void; onRetry: () => void; onStudy?: () => void }) {
   const { T } = useText();
   return (
-    <Screen bg="#EE7D5C" foot={<div className="space-y-2"><B v="white" onClick={onWrong}>{T('Tinjau Kesalahan (오답 복습)', 'Review Mistakes (오답 복습)')}</B><B v="dark" cls="!border-0 !bg-ink" onClick={onRetry}>{T('Ulangi Ujian (다시 시험)', 'Retake Test (다시 시험)')}</B>{onStudy && <B v="dark" onClick={onStudy}>{T(`Pelajari lagi Hari ${n} (다시 공부)`, `Study Day ${n} again (다시 공부)`)}</B>}</div>}>
+    <Screen bg="#EE7D5C" foot={<div className="space-y-2"><B v="white" onClick={onWrong}>{T('Tinjau Kesalahan (오답 복습)', 'Review Mistakes (오답 복습)')}</B><B v="dark" cls="!border-0 !bg-ink" onClick={onRetry}>{T('Ulangi Ujian (다시 시험)', 'Retake Test (다시 시험)')}</B>{onStudy && <B v="dark" onClick={onStudy}>{T('Pelajari lagi', 'Study again:')} <span className="kr">{label}</span> (다시 공부)</B>}</div>}>
       <div className="flex flex-1 flex-col items-center justify-center text-center text-white">
         <h1 className="text-[28px] font-bold leading-tight">{T('Ujian gagal! Belum cukup penguasaan', 'Not passed yet! More practice needed')}</h1>
         <p className="mt-6 text-sm font-semibold uppercase tracking-wide text-white/80">Score</p>
         <p className="text-[64px] font-bold leading-none">{score}<span className="text-3xl text-white/80">/{TEST_N}</span></p>
         <p className="mt-3 text-white/95">{early ? T(`4 bintang sudah kuning di soal ${at}. Ujian berhenti.`, `All 4 stars turned yellow at question ${at}. The test stopped.`) : T(`Anda membuat ${wrong} kesalahan. Maksimal 3.`, `You made ${wrong} mistakes. Max 3.`)}</p>
-        <p className="text-white/80">{T(`Coba lagi untuk membuka Hari ${n + 1}.`, `Try again to unlock Day ${n + 1}.`)}</p>
+        {nextLabel && <p className="text-white/80">{T('Coba lagi untuk membuka', 'Try again to unlock')} <span className="kr">{nextLabel}</span>.</p>}
         <div className="relative mt-6 rounded-full bg-white/15 p-4"><Ch c={c} pose="sad" cls="h-36" /><span className="absolute -bottom-1 -right-1 flex h-12 w-12 items-center justify-center rounded-full bg-ink text-2xl">🔒</span></div>
       </div>
     </Screen>
@@ -65,15 +65,15 @@ export function Detail({ qs, picks, showSkills, passed, onBack, onNext, onRetry 
   );
 }
 
-export function Unlocked({ next, ready, onGo }: { next: number; ready: boolean; onGo: () => void }) {
+export function Unlocked({ next, ready, onGo }: { next: string; ready: boolean; onGo: () => void }) {
   const { T } = useText();
   return (
-    <Screen foot={<B onClick={onGo}>{ready ? T(`Lanjut ke Hari ${next}`, `Go to Day ${next}`) : T('Kembali ke Beranda', 'Back to Home')}</B>}>
+    <Screen foot={<B onClick={onGo}>{ready ? <>{T('Lanjut ke', 'Go to')} <span className="kr">{next}</span></> : T('Kembali ke Beranda', 'Back to Home')}</B>}>
       <div className="relative flex flex-1 flex-col items-center justify-center text-center">
         <Confetti />
         <div className="relative flex h-48 w-48 items-center justify-center rounded-full bg-mint-soft shadow-[0_0_60px_rgba(72,188,162,.55)]"><Art n="chest" cls="anim-pop h-36" /></div>
-        <h1 className="mt-6 text-[26px] font-bold">{T(`Hari ${next} terbuka!`, `Day ${next} unlocked!`)}</h1>
-        <p className="mt-1 text-ink-soft">{ready ? T('Kerja bagus. Sampai jumpa di pelajaran berikutnya!', 'Great work. See you in the next lesson!') : T('Kerja bagus! Materi hari berikutnya sedang disiapkan dan segera hadir.', 'Great work! The next lesson is being prepared and is coming soon.')}</p>
+        <h1 className="mt-6 text-[26px] font-bold"><span className="kr">{next}</span> {T('terbuka!', 'unlocked!')}</h1>
+        <p className="mt-1 text-ink-soft">{ready ? T('Kerja bagus. Sampai jumpa di pelajaran berikutnya!', 'Great work. See you in the next lesson!') : T('Kerja bagus! Materi berikutnya sedang disiapkan dan segera hadir.', 'Great work! The next lesson is being prepared and is coming soon.')}</p>
       </div>
     </Screen>
   );

@@ -8,5 +8,5 @@ export function Loading() {
 }
 export function Missing({ onBack }: { onBack: () => void }) {
   const { T } = useText();
-  return <Screen foot={<B onClick={onBack}>{T('Kembali', 'Back')}</B>}><div className="flex flex-1 flex-col items-center justify-center text-center"><Ch c="rabbit" pose="sad" cls="h-36" /><p className="mt-3 text-lg font-bold">{T('Materi hari ini sedang disiapkan', "This day's lesson is being prepared")}</p><p className="mt-1 text-sm text-ink-soft">{T('Segera hadir!', 'Coming soon!')}</p></div></Screen>;
+  return <Screen foot={<B onClick={onBack}>{T('Kembali', 'Back')}</B>}><div className="flex flex-1 flex-col items-center justify-center text-center"><Ch c="rabbit" pose="sad" cls="h-36" /><p className="mt-3 text-lg font-bold">{T('Materi ini sedang disiapkan', 'This lesson is being prepared')}</p><p className="mt-1 text-sm text-ink-soft">{T('Segera hadir!', 'Coming soon!')}</p></div></Screen>;
 }

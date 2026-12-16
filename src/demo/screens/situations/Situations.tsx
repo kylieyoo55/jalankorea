@@ -1,6 +1,7 @@
 // Situasi Nyata 300: 10 kategori × 30 episode. Bagian terbuka menurut hari belajar; satu episode per kategori gratis dicoba.
 import { useState } from 'react';
 import { CATEGORIES, PARTS, PREVIEW, episode, partOf } from '../../data/situations';
+import { weekOfDay } from '../../data/catalog';
 import { progOf } from '../../state/store';
 import { BackTitle, Ch, I, Screen } from '../../ui';
 import type { Go } from '../routes';
@@ -14,7 +15,7 @@ export default function Situations({ onBack, go }: { onBack: () => void; go: Go 
       <div className="rounded-[24px] bg-[#FFF6DD] p-4">
         <p className="text-sm">{T('Tiap episode: ① dengar drama pendek ② bedah ungkapan "buku vs. nyata" ③ roleplay pilih balasan.', 'Each episode: ① listen to a short drama ② compare "textbook vs. real" ③ roleplay the reply.')}</p>
         <div className="mt-3 space-y-1">{PARTS.map((p) => (
-          <p key={p.from} className={`flex items-center gap-2 text-xs font-semibold ${reached >= p.day ? 'text-mint-dark' : 'text-ink-mute'}`}>{reached >= p.day ? '🔓' : '🔒'} {t(p.name)} · #{p.from}–{p.to} · {T(`terbuka di Hari ${p.day}`, `opens on Day ${p.day}`)}</p>
+          <p key={p.from} className={`flex items-center gap-2 text-xs font-semibold ${reached >= p.day ? 'text-mint-dark' : 'text-ink-mute'}`}>{reached >= p.day ? '🔓' : '🔒'} {t(p.name)} · #{p.from}–{p.to} · {T('terbuka di', 'opens at')} <span className="kr">챕터 {weekOfDay(s.track, p.day).w}</span></p>
         ))}</div>
       </div>
       <div className="mt-4 space-y-3">{CATEGORIES.map((c) => {
