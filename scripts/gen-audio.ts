@@ -50,7 +50,12 @@ function fromDay(d: Day) {
       add(s.lines.map((l) => l.ko).join(' ')); // soal dengar di ujian memutar seluruh dialog
       s.qs.forEach((q) => add(q.audio));
     }
+    // bab struktur baru
+    if (s.kind === 'cards') s.cards.forEach((c) => add(c.say ?? c.ko));
+    if (s.kind === 'scene') s.lines.forEach((l) => add(l.ko, l.who ? CHAR_VOICE[l.who] : 'female'));
+    if (s.kind === 'speak') add(s.ko);
   }
+  if (d.bank) { d.bank.choices.forEach((q) => add(q.audio)); d.bank.builds.forEach((b) => add(b.result)); }
 }
 
 async function collect() {

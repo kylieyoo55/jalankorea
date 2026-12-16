@@ -1,8 +1,10 @@
-// Peta kurikulum 2 tahun (104 minggu, Hari 1–732) untuk jalur EPS-TOPIK dan TOPIK.
-// Minggu yang punya `load` sudah ada materinya; yang lain tampil "Segera" (sedang disiapkan).
-// Menambah materi baru: buat file di data/weeks/, lalu isi `load` minggu itu di WEEK_FILES di bawah.
+// Peta kurikulum 2 tahun (104 bab/챕터) untuk jalur EPS-TOPIK, TOPIK, dan Sehari-hari.
+// Bab yang punya `load` sudah ada materinya; yang lain tampil "Segera" (sedang disiapkan).
+// - Bab struktur baru (STAGED): 6 node = tahap 1–5 + ujian akhir, dibuat dari spesifikasi di data/chapters/ (lihat chapter.ts).
+// - Bab lama: file di data/weeks/ (nomor hari ditulis menurut penomoran lama; otomatis digeser ke penomoran baru).
 import { L, type Day } from './types';
 import { LIFE_GOALS, LIFE_TITLES } from './lifeTitles';
+import { buildChapter } from './chapter';
 
 export type Track = 'eps' | 'topik' | 'life';
 export type Level = 1 | 2 | 3;
@@ -13,8 +15,22 @@ export const TRACK_NAME: Record<Track, L> = {
   life: L('Sehari-hari & Hobi', 'Everyday & Hobby'),
 };
 
-/** Hari mulai menurut tingkat awal pelajar. */
-export const START_DAY: Record<Level, number> = { 1: 1, 2: 16, 3: 173 };
+// ---------------- Panjang bab & nomor hari ----------------
+/** Bab dengan struktur baru 6 node (tahap 1–5 + ujian akhir). */
+export const STAGED = new Set<number>([3]);
+/** Jumlah hari (node) bab w menurut penomoran LAMA (dipakai file materi lama). */
+const legacyLen = (w: number) => (w <= 8 ? [7, 8, 7, 8, 7, 8, 7, 8][w - 1] : 7);
+/** Jumlah node bab w sekarang. */
+const lenOf = (w: number) => (STAGED.has(w) ? 6 : legacyLen(w));
+const FROM: number[] = [0, 1]; const LEGACY_FROM: number[] = [0, 1];
+for (let w = 2; w <= 105; w++) { FROM[w] = FROM[w - 1] + lenOf(w - 1); LEGACY_FROM[w] = LEGACY_FROM[w - 1] + legacyLen(w - 1); }
+export const weekRange = (w: number): [number, number] => [FROM[w], FROM[w + 1] - 1];
+export const LAST_DAY = weekRange(104)[1];
+/** Geser nomor hari materi lama ke penomoran sekarang. */
+const shiftDays = (w: number) => (days: Day[]) => { const d = FROM[w] - LEGACY_FROM[w]; return d ? days.map((x) => ({ ...x, n: x.n + d })) : days; };
+
+/** Hari mulai menurut tingkat awal pelajar: Level 2 = awal bab 3, Level 3 = awal bab 25. */
+export const START_DAY: Record<Level, number> = { 1: 1, 2: weekRange(3)[0], 3: weekRange(25)[0] };
 
 export interface Stage { n: number; name: L; goal: L; from: number; to: number }
 export const STAGES: Stage[] = [
@@ -25,13 +41,15 @@ export const STAGES: Stage[] = [
   { n: 5, name: L('Advanced II & Master', 'Advanced II & Master'), goal: L('TOPIK II level 4 / wawancara visa E-7-4', 'TOPIK II level 4 / E-7-4 visa interview'), from: 75, to: 104 },
 ];
 
-export interface Week { w: number; from: number; to: number; stage: number; title: L; load?: () => Promise<Day[]> }
+/** w = nomor bab (챕터). hook = judul bab yang menarik (Korea). staged = struktur 6 node. */
+export interface Week { w: number; from: number; to: number; stage: number; title: L; hook?: string; staged: boolean; load?: () => Promise<Day[]> }
 
-/** File materi per minggu. Kunci: nomor minggu; nilai: per jalur (atau 'both'). */
+const ch3 = (f: () => Promise<{ default: import('./chapter').ChapterSpec }>) => () => f().then((m) => buildChapter(m.default, weekRange(3)[0]));
+/** File materi per bab. Kunci: nomor bab; nilai: per jalur (atau 'both'). */
 const WEEK_FILES: Record<number, Partial<Record<Track | 'both', () => Promise<Day[]>>>> = {
   1: { both: () => import('./weeks/hangul-1').then((m) => m.default) },
   2: { both: () => import('./weeks/hangul-2').then((m) => m.default) },
-  3: { eps: () => import('./weeks/eps-3').then((m) => m.default), topik: () => import('./weeks/topik1-3').then((m) => m.default), life: () => import('./weeks/life-3').then((m) => m.default) },
+  3: { eps: ch3(() => import('./chapters/eps-3')), topik: ch3(() => import('./chapters/topik-3')), life: ch3(() => import('./chapters/life-3')) },
   4: { eps: () => import('./weeks/eps-4').then((m) => m.default), topik: () => import('./weeks/topik1-4').then((m) => m.default), life: () => import('./weeks/topik1-4').then((m) => m.default) },
   5: { eps: () => import('./weeks/eps-5').then((m) => m.default), topik: () => import('./weeks/topik1-5').then((m) => m.default), life: () => import('./weeks/topik1-5').then((m) => m.default) },
   6: { eps: () => import('./weeks/eps-6').then((m) => m.default), topik: () => import('./weeks/topik1-6').then((m) => m.default), life: () => import('./weeks/topik1-6').then((m) => m.default) },
@@ -139,34 +157,44 @@ const TITLES: Record<number, T> = {
 for (let w = 89; w <= 103; w++) TITLES[w] = w % 2 ? [`Final 2 tahun: tryout ${(w - 87) / 2}`, `2-year final: mock ${(w - 87) / 2}`] : [`Final 2 tahun: ulasan & kelemahan ${(w - 88) / 2}`, `2-year final: review & weak points ${(w - 88) / 2}`];
 TITLES[104] = ['Ujian akhir 2 tahun & sertifikat', '2-year final exam & certificate'];
 
-export const weekRange = (w: number): [number, number] => {
-  if (w <= 8) { const f = [1, 8, 16, 23, 31, 38, 46, 53, 61][w - 1]; return [f, [1, 8, 16, 23, 31, 38, 46, 53, 61][w] - 1]; }
-  const f = 61 + (w - 9) * 7; return [f, f + 6];
+/** Judul bab yang menarik (bahasa Korea), ditampilkan sebagai judul utama "챕터 N". Teks terjemahan tetap tampil di bawahnya. */
+type H = string | Partial<Record<Track, string>>;
+const HOOKS: Record<number, H> = {
+  1: '한글, 첫 글자를 만나요!',
+  2: '받침이 숨어 있어요!',
+  3: { eps: '첫 출근! 여기가 어디예요?', topik: '처음 뵙겠습니다!', life: '카페에서 만나요!' },
+  4: { eps: '망치는 위험해요!', topik: '이거 얼마예요?', life: '이거 얼마예요?' },
+  5: { eps: '여기서 담배 피우면 안 돼요!', topik: '배가 너무 아파요!', life: '배가 너무 아파요!' },
+  6: { eps: '월급날은 언제예요?', topik: '주말에 비가 올 거예요!', life: '주말에 비가 올 거예요!' },
+  7: '시험 문제, 겁먹지 마세요!',
+  8: '60일, 끝까지 달려요!',
+  25: '비가 와서 늦었어요!',
 };
-export const LAST_DAY = weekRange(104)[1];
+const hookOf = (w: number, track: Track) => { const h = HOOKS[w]; return typeof h === 'string' ? h : h?.[track]; };
 
 const stageOf = (w: number) => STAGES.find((s) => w >= s.from && w <= s.to)!.n;
 
-/** Semua minggu untuk satu jalur. */
+/** Semua bab untuk satu jalur. */
 const weekCache: Partial<Record<Track, Week[]>> = {};
 export function weeksFor(track: Track): Week[] {
   if (weekCache[track]) return weekCache[track]!;
   const out: Week[] = [];
   for (let w = 1; w <= 104; w++) {
     const [from, to] = weekRange(w); const pair = titleOf(w, track);
-    const f = WEEK_FILES[w]; const load = f?.[track] ?? f?.both;
-    out.push({ w, from, to, stage: stageOf(w), title: L(pair[0], pair[1]), load });
+    const f = WEEK_FILES[w]; const raw = f?.[track] ?? f?.both; const staged = STAGED.has(w);
+    const load = raw && (staged ? raw : () => raw().then(shiftDays(w)));
+    out.push({ w, from, to, stage: stageOf(w), title: L(pair[0], pair[1]), hook: hookOf(w, track), staged, load });
   }
   return (weekCache[track] = out);
 }
 export const weekOfDay = (track: Track, n: number) => weeksFor(track).find((w) => n >= w.from && n <= w.to)!;
 export const isLastOfWeek = (track: Track, n: number) => weekOfDay(track, n).to === n;
 
-/** Hari penting: sertifikat / hadiah. */
+/** Hari penting: sertifikat / hadiah (hari terakhir bab 8, 24, 48, 74, 104). */
 export const MILESTONES: Record<number, L> = {
-  60: L('Sertifikat 60 hari (Stage 1)', '60-day certificate (Stage 1)'),
-  172: L('Lulus Pra-Menengah (6 bulan)', 'Pre-Intermediate complete (6 months)'),
-  340: L('Lencana emas 1 tahun · Advanced terbuka', '1-year gold badge · Advanced unlocked'),
-  522: L('Lulus Advanced I', 'Advanced I complete'),
+  [weekRange(8)[1]]: L('Sertifikat 60 hari (Stage 1)', '60-day certificate (Stage 1)'),
+  [weekRange(24)[1]]: L('Lulus Pra-Menengah (6 bulan)', 'Pre-Intermediate complete (6 months)'),
+  [weekRange(48)[1]]: L('Lencana emas 1 tahun · Advanced terbuka', '1-year gold badge · Advanced unlocked'),
+  [weekRange(74)[1]]: L('Lulus Advanced I', 'Advanced I complete'),
   [LAST_DAY]: L('Sertifikat 2 tahun Jalan Korea', 'Jalan Korea 2-year certificate'),
 };

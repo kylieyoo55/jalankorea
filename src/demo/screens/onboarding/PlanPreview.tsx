@@ -17,7 +17,7 @@ export default function PlanPreview({ track, level, daily }: { track: Track; lev
           <div key={st.n} className={`flex items-center gap-3 rounded-2xl p-3 shadow-card ${here ? 'bg-mint text-white' : 'bg-white'} ${past ? 'opacity-60' : ''}`}>
             <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full font-bold ${here ? 'bg-white text-mint-dark' : 'bg-cream text-ink-soft'}`}>{past ? '✓' : st.n}</span>
             <div className="min-w-0 flex-1">
-              <p className="font-semibold leading-tight">{t(st.name)} <span className={`text-xs font-normal ${here ? 'text-white/80' : 'text-ink-mute'}`}>· {T('Minggu', 'Weeks')} {st.from}–{st.to}</span></p>
+              <p className="font-semibold leading-tight">{t(st.name)} <span className={`text-xs font-normal ${here ? 'text-white/80' : 'text-ink-mute'}`}>· <span className="kr">챕터</span> {st.from}–{st.to}</span></p>
               <p className={`text-xs ${here ? 'text-white/90' : 'text-ink-soft'}`}>{t(stageGoal(st, track))}</p>
             </div>
             {here && <span className="shrink-0 rounded-full bg-white px-2 py-1 text-[11px] font-bold text-mint-dark">{T('Mulai', 'Start')}</span>}

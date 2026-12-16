@@ -16,4 +16,4 @@ export function lessonItems(d: Day): Item[] {
   return out;
 }
 
-export const isQuiz = (it: Item) => it.kind === 'choice' || it.kind === 'build' || it.kind === 'match';
+export const isQuiz = (it: Item) => it.kind === 'choice' || it.kind === 'build' || it.kind === 'match' || it.kind === 'speak';

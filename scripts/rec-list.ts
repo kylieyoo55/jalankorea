@@ -36,7 +36,11 @@ async function main() {
             blocks.push({ part: 'B', title: `Day ${d.n} 라디오`, items: lines, joinKey: audioKey(s.lines.map((l) => l.ko).join(' '), 'female') });
             s.qs.forEach((q) => words.push(it(q.audio)!));
           }
+          if (s.kind === 'cards') s.cards.forEach((c) => words.push(it(c.say ?? c.ko)!));
+          if (s.kind === 'scene') s.lines.forEach((l) => words.push(it(l.ko, l.who ? CHAR_VOICE[l.who] : 'female', l.who)!));
+          if (s.kind === 'speak') words.push(it(s.ko)!);
         }
+        if (d.bank) { d.bank.choices.forEach((q) => words.push(it(q.audio)!)); d.bank.builds.forEach((b) => words.push(it(b.result)!)); }
         const part = d.n <= 15 ? 'A' : 'C';
         blocks.push({ part, title: `Day ${d.n} (${track})`, items: words.filter(Boolean) });
       }

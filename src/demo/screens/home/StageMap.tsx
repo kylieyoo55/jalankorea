@@ -1,4 +1,4 @@
-// Peta 2 tahun: 5 tahap → minggu-minggu. Minggu yang dibuka menampilkan jalan harian.
+// Peta 2 tahun: 5 tahap → bab (챕터 1, 2, 3 …) dengan judul menarik. Bab yang dibuka menampilkan jalan node-nya.
 import { useState } from 'react';
 import { STAGES, stageGoal, weekOfDay, weeksFor } from '../../data/catalog';
 import { progOf } from '../../state/store';
@@ -38,8 +38,11 @@ export default function StageMap({ go }: { go: Go }) {
               return (
                 <div key={w.w} className="border-b border-line last:border-0">
                   <button onClick={() => setOpenW(wo ? 0 : w.w)} aria-expanded={wo} className="flex w-full items-center gap-3 px-1 py-3 text-left">
-                    <span className={`w-12 shrink-0 text-xs font-bold ${w.w === cur.w ? 'text-mint-dark' : 'text-ink-mute'}`}>{T('Mg', 'Wk')} {w.w}</span>
-                    <span className="min-w-0 flex-1 text-[15px] font-semibold leading-snug">{t(w.title)}</span>
+                    <span className={`kr w-14 shrink-0 text-xs font-bold ${w.w === cur.w ? 'text-mint-dark' : 'text-ink-mute'}`}>챕터 {w.w}</span>
+                    <span className="min-w-0 flex-1 leading-snug">
+                      {w.hook ? <><b className="kr block text-[15px]">{w.hook}</b><span className="block text-xs text-ink-soft">{t(w.title)}</span></>
+                        : <span className="text-[15px] font-semibold">{t(w.title)}</span>}
+                    </span>
                     {!w.load ? <span className="shrink-0 rounded-full bg-cream px-2 py-0.5 text-[11px] font-bold text-ink-mute">{T('Segera', 'Soon')}</span>
                       : <span className="shrink-0 text-xs font-semibold text-ink-soft">{n}/{w.to - w.from + 1}</span>}
                   </button>

@@ -54,8 +54,8 @@ export function Detail({ qs, picks, showSkills, passed, onBack, onNext, onRetry 
       <div className="mt-2 space-y-2">
         {wrongIdx.map((k) => { const q = qs[k]; return (
           <div key={k} className="rounded-2xl border border-peach bg-white p-4">
-            <p className="font-semibold">{k + 1}. {t(q.prompt)} {q.ko && !t(q.prompt).includes(q.ko) && <span className="kr">{q.ko}</span>}{q.audio && <span className="kr text-ink-mute"> 🔊 {q.audio.length < 24 ? q.audio : ''}</span>}</p>
-            <p className="mt-1 text-sm text-peach-dark">✗ {optText(q.options[picks[k]], lang)}</p>
+            <p className="font-semibold">{k + 1}. {t(q.prompt)} {q.build?.sub && <span className="font-normal text-ink-soft">({t(q.build.sub)})</span>} {q.ko && !t(q.prompt).includes(q.ko) && <span className="kr">{q.ko}</span>}{q.audio && <span className="kr text-ink-mute"> 🔊 {q.audio.length < 24 ? q.audio : ''}</span>}</p>
+            <p className="mt-1 text-sm text-peach-dark">✗ {q.options[picks[k]] ? optText(q.options[picks[k]], lang) : T('Urutan salah', 'Wrong order')}</p>
             <p className="text-sm text-mint-dark">✓ {optText(q.options[q.answer], lang)}</p>
           </div>
         ); })}

@@ -1,5 +1,6 @@
 // Aplikasi utama: 4 tab (Belajar · Tinjauan · Tryout · Profil) dan layar penuh (pelajaran, ujian, dst.).
 import { useEffect, useState } from 'react';
+import { act, getDemo } from '../state/store';
 import { scrollTop } from '../ui';
 import { TabBar, type Tab } from '../ui/TabBar';
 import Home from './home/Home';
@@ -17,11 +18,13 @@ import Test from './test/Test';
 
 export default function MainTabs() {
   const { s, T } = useText();
-  const [tab, setTab] = useState<Tab>('learn'); const [route, setRoute] = useState<Route>({ r: 'tabs' });
+  // Aplikasi ditutup di tengah pelajaran/ujian → langsung kembali ke layar itu.
+  const [tab, setTab] = useState<Tab>('learn'); const [route, setRoute] = useState<Route>(() => { const a = getDemo().active; return a ? (a.r === 'test' ? { r: 'test', n: a.n, skip: a.skip } : { r: 'lesson', n: a.n }) : { r: 'tabs' }; });
   useEffect(() => { scrollTop(); }, [tab, route]);
+  useEffect(() => { act.setActive(route.r === 'lesson' ? { r: 'lesson', n: route.n } : route.r === 'test' ? { r: 'test', n: route.n, skip: route.skip } : undefined); }, [route]);
   const home = () => setRoute({ r: 'tabs' });
   switch (route.r) {
-    case 'lesson': return <Lesson key={route.n} n={route.n} onExit={home} onDone={() => setRoute({ r: 'test', n: route.n })} />;
+    case 'lesson': return <Lesson key={route.n} n={route.n} onExit={home} onDone={() => setRoute({ r: 'test', n: route.n })} onNext={(n) => setRoute({ r: 'lesson', n })} />;
     case 'test': return <Test key={route.n + (route.skip ? 's' : '')} n={route.n} skip={route.skip} onExit={home} onStudy={() => setRoute({ r: 'lesson', n: route.n })} onNextDay={(n) => setRoute({ r: 'lesson', n })} />;
     case 'practice': return <Practice onExit={home} />;
     case 'situations': return <Situations onBack={home} go={setRoute} />;

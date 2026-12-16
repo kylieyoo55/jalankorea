@@ -2,6 +2,7 @@
 import { useSyncExternalStore } from 'react';
 import { LAST_DAY, START_DAY, isLastOfWeek, type Level, type Track } from '../data/catalog';
 import type { Card, Char, L } from '../data/types';
+import type { TestQ } from '../logic/test';
 import { deviceLang, type Lang } from './text';
 
 export const PASS = 17;
@@ -36,6 +37,10 @@ export interface DemoState {
   episodes: Record<number, true>;
   mocks: Record<string, MockRec>;
   sfx: boolean;
+  /** layar belajar yang sedang terbuka (pelajaran/ujian). Bila aplikasi ditutup di tengah jalan, dibuka lagi otomatis. */
+  active?: { r: 'lesson' | 'test'; n: number; skip?: boolean };
+  /** ujian yang belum selesai: soal + jawaban sejauh ini, supaya bisa dilanjutkan */
+  testRun?: { track: Track; n: number; skip: boolean; qs: TestQ[]; picks: number[] };
   /** waktu simpan terakhir (ms), untuk sinkron dengan server */
   savedAt: number;
 }
@@ -106,10 +111,17 @@ export const act = {
   minutes: (m: number) => { const t = today(); set({ mins: { ...state.mins, [t]: (state.mins[t] ?? 0) + m } }); },
   learn: (c: Card, day: number) => { if (!state.words[c.ko] && !c.gram) set({ words: { ...state.words, [c.ko]: { m: c.m, art: c.art, day } } }); },
   fav: (ko: string) => { const f = { ...state.fav }; if (f[ko]) delete f[ko]; else f[ko] = 1; set({ fav: f }); },
+  setActive: (a: DemoState['active']) => { const c = state.active; if (c?.r === a?.r && c?.n === a?.n && !!c?.skip === !!a?.skip) return; set({ active: a }); },
+  saveTestRun: (t: DemoState['testRun']) => set({ testRun: t }),
   saveResume: (day: number, i: number) => setProg({ resume: { ...progOf(state).resume, [day]: i } }),
   finishLesson: (day: number) => {
     const p = progOf(state); const r = { ...p.resume }; delete r[day];
     set({ prog: { ...state.prog, [state.track]: { ...p, lessonDone: { ...p.lessonDone, [day]: true }, resume: r } }, ...touch() });
+  },
+  /** Tahap 1–5 bab struktur baru selesai: tandai lulus dan buka node berikutnya (tanpa ujian harian). */
+  stageDone: (day: number) => {
+    const p = progOf(state); const r = { ...p.resume }; delete r[day]; const prev = p.tests[day];
+    set({ prog: { ...state.prog, [state.track]: { ...p, lessonDone: { ...p.lessonDone, [day]: true }, resume: r, tests: { ...p.tests, [day]: { best: prev?.best ?? 0, passed: true, tries: (prev?.tries ?? 0) + 1 } }, unlocked: Math.min(LAST_DAY, Math.max(p.unlocked, day + 1)) } }, ...touch() });
   },
   wrong: (w: WrongItem) => set({ wrong: { ...state.wrong, [w.key]: w } }),
   fixWrong: (key: string) => { if (!state.wrong[key]) return; const w = { ...state.wrong }; delete w[key]; set({ wrong: w }); },

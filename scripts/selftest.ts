@@ -25,9 +25,10 @@ import { emptyOnboard, planFor, nextLesson, recommendPath, recommendDaily } from
 import { LanguagePick, Onboarding, Splash, Welcome, deviceLang } from '../src/pages/Start';
 import { Settings, PayResult } from '../src/pages/Tabs';
 
-import { weeksFor, weekOfDay, START_DAY, LAST_DAY, isLastOfWeek, type Track } from '../src/demo/data/catalog';
+import { weeksFor, weekOfDay, weekRange, START_DAY, LAST_DAY, isLastOfWeek, type Track } from '../src/demo/data/catalog';
+import { STAGE_N } from '../src/demo/data/chapter';
 import { loadDayCtx } from '../src/demo/data/loader';
-import { buildTest } from '../src/demo/logic/test';
+import { buildFinalTest, buildTest } from '../src/demo/logic/test';
 import { lessonItems } from '../src/demo/logic/lesson';
 import { act as demoAct, getDemo, dayStatus, progOf, PASS as DEMO_PASS, TEST_N } from '../src/demo/state/store';
 import { EPISODES } from '../src/demo/data/situations';
@@ -209,7 +210,8 @@ ok('demo 2 tahun', () => {
         assert.ok(d.n >= w.from && d.n <= w.to, tr + ' hari ' + d.n + ' di luar minggu ' + w.w);
         const ctx = (await loadDayCtx(tr, d.n))!; assert.ok(ctx);
         for (let r = 0; r < 4; r++) {
-          const q = buildTest(ctx.day, ctx.pool, ctx.chapterTest);
+          const q = d.bank ? buildFinalTest(ctx.day) : buildTest(ctx.day, ctx.pool, ctx.chapterTest);
+          if (d.bank) assert.ok(q.filter((x) => x.build).length >= 6, 'susun kepingan ujian akhir ' + tr + ' ' + d.n);
           assert.equal(q.length, TEST_N, tr + ' hari ' + d.n);
           assert.equal(new Set(q.map((x) => x.key)).size, TEST_N, 'kunci unik ' + tr + ' hari ' + d.n);
           for (const x of q) { assert.ok(x.answer >= 0 && x.answer < x.options.length); assert.equal(new Set(x.options.map((o) => JSON.stringify(o.t))).size, x.options.length, 'pilihan sama ' + tr + ' hari ' + d.n + ' ' + x.key); }
@@ -217,6 +219,21 @@ ok('demo 2 tahun', () => {
         }
         assert.equal(isLastOfWeek(tr, d.n), ctx.chapterTest);
         const it = lessonItems(d); assert.equal(it[0].kind, 'intro');
+        for (const s of d.steps) if (s.kind === 'choice') { assert.ok(s.answer >= 0 && s.answer < s.options.length); assert.equal(new Set(s.options.map((o) => JSON.stringify(o.t))).size, s.options.length, 'pilihan sama ' + tr + ' ' + d.n + ' ' + JSON.stringify(s.prompt)); }
+        for (const s of d.steps) if (s.kind === 'build') assert.ok(s.answer.every((a) => s.pieces.includes(a)), 'kepingan ' + tr + ' ' + d.n);
+      }
+      // bab struktur baru: 6 node dengan jumlah soal sesuai rencana
+      if (w.staged) {
+        assert.equal(days.length, 6, tr + ' bab ' + w.w); assert.equal(w.to - w.from + 1, 6);
+        const cnt = (d: typeof days[0], k: string) => d.steps.filter((s) => s.kind === k).length;
+        const [s1, s2, s3, s4, s5, s6] = days;
+        assert.deepEqual(days.map((d) => d.stage), [1, 2, 3, 4, 5, 6]);
+        assert.equal(cnt(s1, 'cards'), 2); assert.equal(cnt(s1, 'build'), STAGE_N.build1); assert.equal(cnt(s1, 'choice'), STAGE_N.quiz1 + STAGE_N.scene1);
+        assert.equal(cnt(s2, 'build'), STAGE_N.build2); assert.equal(cnt(s2, 'choice'), STAGE_N.quiz2 + STAGE_N.scene2);
+        assert.equal(cnt(s3, 'choice'), STAGE_N.dialogQ + STAGE_N.wordTest);
+        const dl = s3.steps.find((s) => s.kind === 'scene'); assert.ok(dl && dl.kind === 'scene' && dl.dialog && new Set(dl.lines.map((l) => l.who)).size === 2, 'dialog 2 tokoh ' + tr);
+        assert.equal(cnt(s4, 'build'), STAGE_N.build4); assert.equal(cnt(s5, 'speak'), STAGE_N.speak);
+        assert.ok(s6.bank && s6.bank.builds.length >= 6 && s6.bank.choices.length >= 30);
       }
     })());
   }
@@ -232,7 +249,10 @@ ok('demo 2 tahun', () => {
   demoAct.testResult(1, 16); assert.equal(progOf(getDemo()).unlocked, 1); assert.equal(dayStatus(getDemo(), 2, true), 'locked');
   demoAct.testResult(1, 17); assert.equal(progOf(getDemo()).unlocked, 2); assert.equal(dayStatus(getDemo(), 1, true), 'done'); assert.equal(dayStatus(getDemo(), 2, true), 'current');
   assert.equal(dayStatus(getDemo(), 3, false), 'soon');
-  demoAct.reset(); demoAct.startTrack('topik', 3); assert.equal(progOf(getDemo()).start, 173); assert.equal(dayStatus(getDemo(), 5, true), 'skipped');
+  // tahap bab baru: selesai = node berikutnya terbuka tanpa ujian harian
+  demoAct.reset(); demoAct.startTrack('eps', 2); assert.equal(progOf(getDemo()).start, 16);
+  demoAct.stageDone(16); assert.equal(progOf(getDemo()).unlocked, 17); assert.equal(dayStatus(getDemo(), 16, true), 'done');
+  demoAct.reset(); demoAct.startTrack('topik', 3); assert.equal(progOf(getDemo()).start, START_DAY[3]); assert.equal(weekRange(25)[0], START_DAY[3]); assert.equal(dayStatus(getDemo(), 5, true), 'skipped');
   const go = () => {};
   assert.ok(renderToString(createElement(DemoApp)).length > 100);
   for (const el of [createElement(DemoHome, { go }), createElement(DemoReview, { go }), createElement(DemoMockHome, { go }), createElement(DemoProfile), createElement(DemoSituations, { onBack: go, go }), createElement(DemoEpisode, { no: EPISODES[0].no, onExit: go })])

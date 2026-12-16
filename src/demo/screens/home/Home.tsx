@@ -14,6 +14,10 @@ export default function Home({ go }: { go: Go }) {
   const d = days?.find((x) => x.n === cur);
   const mins = s.mins[today()] ?? 0;
   const testNext = p.lessonDone[cur] && !p.tests[cur]?.passed;
+  // pelajaran/ujian yang ditinggal di tengah jalan (selain yang sudah ada di kartu utama)
+  const tr = s.testRun && s.testRun.track === s.track && s.testRun.picks.length > 0 ? s.testRun : null;
+  const lessonLeft = Object.entries(p.resume).map(([k, v]) => ({ n: Number(k), q: v })).filter((x) => x.n !== cur && x.q > 0).sort((a, b) => b.n - a.n)[0];
+  const cont = tr ? { r: 'test' as const, n: tr.n, skip: tr.skip, q: tr.picks.length + 1 } : lessonLeft ? { r: 'lesson' as const, n: lessonLeft.n, skip: false, q: lessonLeft.q } : null;
   return (
     <div className="px-5 pb-6 pt-3">
       <div className="flex items-center gap-3">
@@ -28,20 +32,31 @@ export default function Home({ go }: { go: Go }) {
         <div className="flex-1">
           <p className="text-sm font-semibold text-ink-soft">{T('Target hari ini', "Today's goal")}</p>
           <p className="font-bold leading-snug">{mins >= s.daily ? T('Target tercapai! 🎉', 'Goal reached! 🎉') : T(`${s.daily - mins} menit lagi`, `${s.daily - mins} min to go`)}</p>
-          <p className="mt-1 text-xs text-ink-mute">{t(TRACK_NAME[s.track])} · {T('Minggu', 'Week')} {week.w}/104</p>
+          <p className="mt-1 text-xs text-ink-mute">{t(TRACK_NAME[s.track])} · <span className="kr">챕터 {week.w}/104</span></p>
         </div>
       </div>
 
       <div className="relative mt-4 overflow-hidden rounded-[24px] bg-mint p-5 text-white shadow-card">
         <div className="relative z-10 pr-28">
-          <p className="text-xs font-bold uppercase tracking-wider text-white/80">{T('Hari', 'Day')} {cur}</p>
-          <p className="mt-1 text-[20px] font-bold leading-tight">{d ? t(d.title) : days === null ? '…' : t(week.title)}</p>
-          {d ? <div className="mt-3 w-40"><B v="white" cls="min-h-[44px] text-[15px]" onClick={() => go(testNext ? { r: 'test', n: cur } : { r: 'lesson', n: cur })}>
-            {testNext ? T('Ujian Harian', 'Daily Test') : p.resume[cur] ? T('Lanjutkan', 'Continue') : T(`Mulai Hari ${cur}`, `Start Day ${cur}`)}
+          <p className="text-xs font-bold uppercase tracking-wider text-white/80">{d?.stage ? <span className="kr">챕터 {week.w} · {d.ko}</span> : <>{T('Hari', 'Day')} {cur}</>}</p>
+          <p className="mt-1 text-[20px] font-bold leading-tight">{d?.stage && week.hook ? <span className="kr">{week.hook}</span> : d ? t(d.title) : days === null ? '…' : t(week.title)}</p>
+          {d ? <div className="mt-3 w-40"><B v="white" cls="min-h-[44px] text-[15px]" onClick={() => go(testNext || d.stage === 6 ? { r: 'test', n: cur } : { r: 'lesson', n: cur })}>
+            {d.stage === 6 ? T('Ujian Akhir', 'Final Test') : testNext ? T('Ujian Harian', 'Daily Test') : p.resume[cur] ? T('Lanjutkan', 'Continue') : d.stage ? T('Mulai', 'Start') : T(`Mulai Hari ${cur}`, `Start Day ${cur}`)}
           </B></div> : days !== null && <p className="mt-2 inline-block rounded-full bg-white/20 px-3 py-1 text-sm font-semibold">🛠️ {T('Segera hadir', 'Coming soon')}</p>}
         </div>
         <Ch c={d?.chars[0] ?? 'tiger'} pose="wave" cls="anim-float absolute -bottom-2 right-2 h-36" />
       </div>
+
+      {cont && (
+        <button onClick={() => go(cont.r === 'test' ? { r: 'test', n: cont.n, skip: cont.skip } : { r: 'lesson', n: cont.n })} className="mt-4 flex w-full items-center gap-3 rounded-[24px] bg-lav-soft p-4 text-left shadow-card">
+          <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white text-2xl">⏯️</span>
+          <span className="min-w-0 flex-1">
+            <b className="block">{T('Lanjutkan dari terakhir', 'Pick up where you left off')}</b>
+            <span className="block text-sm text-ink-soft"><span className="kr">챕터 {weekOfDay(s.track, cont.n).w}</span> · {cont.r === 'test' ? T(`ujian, soal ${cont.q}`, `test, question ${cont.q}`) : T(`Hari ${cont.n}, langkah ${cont.q}`, `Day ${cont.n}, step ${cont.q}`)}</span>
+          </span>
+          <I.chev cls="h-5 w-5 text-ink-mute" />
+        </button>
+      )}
 
       <button onClick={() => go({ r: 'situations' })} className="mt-4 flex w-full items-center gap-3 rounded-[24px] bg-[#FFF6DD] p-4 text-left shadow-card">
         <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white text-3xl">🎬</span>

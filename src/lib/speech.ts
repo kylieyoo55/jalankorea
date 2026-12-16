@@ -17,6 +17,8 @@ export function speak(text: string, opt: { url?: string | null; rate?: number; o
   const url = opt.url ?? audioUrl(text, opt.voice ?? 'female');
   if (url) {
     audio = new Audio(url);
+    // mp3 rekaman ikut diperlambat (nada tetap). Rekaman alami sedikit lebih cepat dari suara perangkat yang sama rate-nya.
+    if (opt.rate) { audio.playbackRate = Math.min(1, opt.rate + 0.1); audio.preservesPitch = true; }
     audio.onended = () => opt.onEnd?.();
     audio.play().catch(() => opt.onEnd?.());
     return true;

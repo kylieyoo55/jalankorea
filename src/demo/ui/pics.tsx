@@ -80,7 +80,7 @@ const SCENE_EMOJI: Record<string, Scene> = {
 
 export function sceneFor(day: Day): Scene | null {
   if (SCENE_EMOJI[day.scene]) return SCENE_EMOJI[day.scene];
-  const words = day.steps.filter((s) => s.kind === 'card').map((s) => (s as { ko: string }).ko);
+  const words = day.steps.flatMap((s) => (s.kind === 'card' ? [s.ko] : s.kind === 'cards' ? s.cards.map((c) => c.ko) : []));
   const text = [day.ko ?? '', ...words].join(' ');
   let best: Scene | null = null, top = 0;
   for (const [sc, keys] of SCENE_WORDS) {

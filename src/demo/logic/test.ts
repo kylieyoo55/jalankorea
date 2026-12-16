@@ -4,14 +4,18 @@
 // - Hari terakhir minggu (ujian bab) dan tes lompat: 20 soal acak dari SEMUA hari yang sudah dipelajari
 //   (buildMixTest), minimal 4 soal mendengar.
 // - Bila ada episode Situasi Nyata 300 yang selesai, 2 soal roleplay ikut masuk.
-import { L, type Card, type Choice, type Day } from '../data/types';
+// - Ujian akhir bab struktur baru (hari dengan `bank`): buildFinalTest — dengar, susun kepingan, pilihan ganda.
+import { L, type Build, type Card, type Choice, type Day, type Step } from '../data/types';
 import { TEST_N } from '../state/store';
 import { shuffle, shuffleChoice } from '../state/random';
 
-export type TestQ = Choice & { key: string; day: number };
+/** Soal ujian. build = soal susun kepingan (options[0] = kalimat jawaban; pilihan -1 = salah). */
+export type TestQ = Choice & { key: string; day: number; build?: Build };
 
 const isJamo = (s: string) => /^[ㄱ-ㅣ\s]+$/.test(s);
-const cardsOf = (days: Day[]) => days.flatMap((d) => d.steps.filter((s): s is Card => s.kind === 'card').map((c) => ({ c, day: d.n })));
+/** Semua kartu kata dari langkah-langkah (termasuk halaman kartu). */
+export const stepCards = (steps: Step[]): Card[] => steps.flatMap((s) => (s.kind === 'card' ? [s] : s.kind === 'cards' ? s.cards : []));
+const cardsOf = (days: Day[]) => days.flatMap((d) => stepCards(d.steps).map((c) => ({ c, day: d.n })));
 const W = /^(mean|listen|ko):/;
 
 /** Soal dari satu kartu: arti, dengar, atau kata Korea. Pengecoh dari kartu sejenis. */
@@ -32,7 +36,7 @@ function fromCard(c: Card, day: number, type: 'mean' | 'listen' | 'ko', pool: { 
 function questionsOfDay(d: Day, pool: { c: Card }[], rnd: () => number): TestQ[] {
   const qs: TestQ[] = [];
   d.steps.forEach((s, i) => {
-    if (s.kind === 'card') (['mean', 'listen', 'ko'] as const).forEach((tp) => { const q = fromCard(s, d.n, tp, pool, rnd); if (q) qs.push(q); });
+    for (const c of stepCards([s])) (['mean', 'listen', 'ko'] as const).forEach((tp) => { const q = fromCard(c, d.n, tp, pool, rnd); if (q) qs.push(q); });
     if (s.kind === 'choice') qs.push({ ...shuffleChoice(s, rnd), key: `c${d.n}-${i}`, day: d.n });
     if (s.kind === 'radio') s.qs.forEach((q, k) => qs.push({ ...shuffleChoice({ ...q, skill: 'listen', audio: s.lines.map((l) => l.ko).join(' ') }, rnd), key: `r${d.n}-${i}-${k}`, day: d.n }));
   });
@@ -65,6 +69,20 @@ export function buildMixTest(pool: Day[], extra: TestQ[] = [], rnd: () => number
   qs = [...qs, ...pick(all, TEST_N - qs.length)];
   if (qs.length < TEST_N) qs = [...qs, ...pick(all, TEST_N - qs.length, false)];
   return shuffle(qs, rnd).slice(0, TEST_N);
+}
+
+/** Soal susun kepingan sebagai soal ujian. */
+export const buildQ = (b: Build, key: string, day: number): TestQ => ({ kind: 'choice', prompt: b.prompt, options: [{ t: b.result }], answer: 0, skill: 'sentence', build: b, key, day });
+
+/** Ujian akhir bab (struktur baru): 20 soal acak = 6 dengar + 6 susun kepingan + 8 pilihan ganda lain. */
+export function buildFinalTest(day: Day, rnd: () => number = Math.random): TestQ[] {
+  const bank = day.bank!;
+  const ch: TestQ[] = bank.choices.map((q, i) => ({ ...shuffleChoice(q, rnd), key: `f${day.n}-c${i}`, day: day.n }));
+  const bd: TestQ[] = bank.builds.map((b, i) => buildQ(b, `f${day.n}-b${i}`, day.n));
+  const listen = shuffle(ch.filter((q) => q.skill === 'listen'), rnd).slice(0, 6);
+  const blocks = shuffle(bd, rnd).slice(0, 6);
+  const rest = shuffle(ch.filter((q) => !listen.includes(q)), rnd).slice(0, TEST_N - listen.length - blocks.length);
+  return shuffle([...listen, ...blocks, ...rest], rnd);
 }
 
 export function buildTest(day: Day, pool: Day[], chapterTest: boolean, extra: TestQ[] = [], rnd: () => number = Math.random): TestQ[] {

@@ -1,5 +1,6 @@
-// Jalan zig-zag satu minggu: tiap hari satu bulatan bergambar.
-// - Gambar: 7 batu yang sama di setiap bab (batu bulat → batu loncatan → piala di hari ujian bab).
+// Jalan zig-zag satu bab: tiap node satu bulatan bergambar.
+// - Gambar: batu yang sama di setiap bab (batu bulat → batu loncatan → piala di node ujian bab).
+// - Bab struktur baru: 6 node = 단계 1 (bulat) · 2 tunas · 3 buku · 4 beruang · 5 bintang · 최종 테스트 (piala).
 // - Terkunci = abu-abu. Hari pertama tiap bab tetap berwarna; ketuk untuk membuka lembar hari (ada tes lompat 20 soal).
 import { useState } from 'react';
 import type { Week } from '../../data/catalog';

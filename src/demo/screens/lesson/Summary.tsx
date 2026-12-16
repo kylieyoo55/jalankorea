@@ -1,6 +1,7 @@
 // Ringkasan setelah pelajaran selesai: kata baru, XP, waktu, beruntun → ujian harian.
 import { useEffect } from 'react';
-import type { Day } from '../../data/types';
+import { STAGE_NAME } from '../../data/chapter';
+import type { Day, StageNo } from '../../data/types';
 import { PASS, TEST_N } from '../../state/store';
 import { sfx } from '../../sound/sfx';
 import { B, Ch, Confetti, Screen } from '../../ui';
@@ -10,11 +11,13 @@ export default function Summary({ day, xp, min, words, chapterTest, onTest, onHo
   const { s, T } = useText();
   useEffect(() => { sfx.win(); }, []);
   const rows: [string, string][] = [[T('Kata baru', 'New words'), String(words)], ['XP', `+${xp}`], [T('Waktu', 'Time'), `${min} ${T('mnt', 'min')}`], [T('Beruntun', 'Streak'), `${s.streak} ${T('hari', s.streak === 1 ? 'day' : 'days')} 🔥`]];
+  const st = day.stage;
+  const label = st ? (st >= 5 ? T('Mulai Ujian Akhir Bab', 'Start the Chapter Final Test') : T('Lanjut ke tahap berikutnya', 'Go to the next stage')) : chapterTest ? T('Mulai Ujian Bab', 'Start Chapter Test') : T('Mulai Ujian Harian', 'Start Daily Test');
   return (
-    <Screen foot={<div className="space-y-2"><B onClick={onTest}>{chapterTest ? T('Mulai Ujian Bab', 'Start Chapter Test') : T('Mulai Ujian Harian', 'Start Daily Test')}</B><B v="ghost" onClick={onHome}>{T('Nanti saja', 'Later')}</B></div>}>
+    <Screen foot={<div className="space-y-2"><B onClick={onTest}>{label}</B><B v="ghost" onClick={onHome}>{T('Nanti saja', 'Later')}</B></div>}>
       <div className="relative flex flex-1 flex-col items-center pt-6 text-center">
         <Confetti />
-        <h1 className="text-[28px] font-bold">{T(`Hari ${day.n} Selesai! 🎉`, `Day ${day.n} Complete! 🎉`)}</h1>
+        <h1 className="text-[28px] font-bold">{st ? <span className="kr">{STAGE_NAME[st].ko.replace(/ · .*/, '')} {T('selesai!', 'complete!')} 🎉</span> : T(`Hari ${day.n} Selesai! 🎉`, `Day ${day.n} Complete! 🎉`)}</h1>
         <div className="mt-2 flex -space-x-5">{day.chars.slice(0, 3).map((c) => <Ch key={c} c={c} pose="cheer" cls="anim-pop h-36" />)}</div>
         <div className="mt-4 w-full divide-y divide-line rounded-2xl bg-white shadow-card">
           {rows.map(([k, v]) => <div key={k} className="flex justify-between px-5 py-3.5"><span className="text-ink-soft">{k}</span><b>{v}</b></div>)}
@@ -25,7 +28,8 @@ export default function Summary({ day, xp, min, words, chapterTest, onTest, onHo
             <p className="font-bold text-peach-dark">{T(`${s.streak} hari beruntun! Terus lari!`, `${s.streak}-day streak! Keep running!`)}</p>
           </div>
         )}
-        <p className="mt-4 rounded-2xl bg-lav-soft px-4 py-3 text-sm">🔒 {T(`Lulus ujian (min. ${PASS}/${TEST_N}) untuk membuka Hari ${day.n + 1}.`, `Pass the test (${PASS}/${TEST_N} or more) to unlock Day ${day.n + 1}.`)}</p>
+        {st ? <p className="mt-4 rounded-2xl bg-mint-soft px-4 py-3 text-sm">🔓 {st >= 5 ? T(`Ujian akhir bab terbuka: ${TEST_N} soal, maks. ${TEST_N - PASS} salah.`, `The chapter final test is open: ${TEST_N} questions, max ${TEST_N - PASS} mistakes.`) : <><span className="kr font-semibold">{STAGE_NAME[(st + 1) as StageNo].ko}</span> {T('terbuka!', 'unlocked!')}</>}</p>
+          : <p className="mt-4 rounded-2xl bg-lav-soft px-4 py-3 text-sm">🔒 {T(`Lulus ujian (min. ${PASS}/${TEST_N}) untuk membuka Hari ${day.n + 1}.`, `Pass the test (${PASS}/${TEST_N} or more) to unlock Day ${day.n + 1}.`)}</p>}
       </div>
     </Screen>
   );

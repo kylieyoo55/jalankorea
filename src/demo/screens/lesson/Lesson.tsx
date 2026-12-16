@@ -14,24 +14,31 @@ import Feedback from './Feedback';
 import Intro from './Intro';
 import LessonTop from './LessonTop';
 import BuildView from './steps/BuildView';
+import CardPageView from './steps/CardPageView';
 import CardView from './steps/CardView';
 import ChoiceView from './steps/ChoiceView';
 import InfoView from './steps/InfoView';
 import MatchView from './steps/MatchView';
 import RadioView from './steps/RadioView';
+import SceneView from './steps/SceneView';
+import SpeakView, { SPEAK_OK } from './steps/SpeakView';
 import Summary from './Summary';
 
-interface Props { n: number; onExit: () => void; onDone: () => void }
+/** onDone = ke ujian hari ini; onNext = ke node berikutnya (bab struktur baru). */
+interface Props { n: number; onExit: () => void; onDone: () => void; onNext?: (n: number) => void }
 
 export default function Lesson(p: Props) {
   const { s } = useText();
   const ctx = useDayCtx(s.track, p.n);
-  if (ctx === null) return <Loading />;
+  // node ujian akhir bab: langsung ke ujian
+  const final = typeof ctx === 'object' && ctx?.day.stage === 6;
+  useEffect(() => { if (final) p.onDone(); }, [final]); // eslint-disable-line react-hooks/exhaustive-deps
+  if (ctx === null || final) return <Loading />;
   if (ctx === 'missing') return <Missing onBack={p.onExit} />;
   return <LessonRun ctx={ctx} {...p} />;
 }
 
-function LessonRun({ ctx, onExit, onDone }: Props & { ctx: DayCtx }) {
+function LessonRun({ ctx, onExit, onDone, onNext }: Props & { ctx: DayCtx }) {
   const { s, lang, T } = useText(); const day = ctx.day;
   const items = useMemo(() => lessonItems(day), [day]);
   const resume = progOf(s).resume[day.n] ?? 0;
@@ -46,7 +53,7 @@ function LessonRun({ ctx, onExit, onDone }: Props & { ctx: DayCtx }) {
   const mins = () => Math.max(1, Math.round((Date.now() - t0.current) / 60000));
   const next = () => {
     setFb(null); stop();
-    if (i + 1 >= items.length) { act.minutes(mins()); act.finishLesson(day.n); setFinished(true); return; }
+    if (i + 1 >= items.length) { act.minutes(mins()); if (day.stage) act.stageDone(day.n); else act.finishLesson(day.n); setFinished(true); return; }
     act.saveResume(day.n, i + 1); setI(i + 1);
   };
   const answered = (ok: boolean, answer?: string) => {
@@ -55,7 +62,7 @@ function LessonRun({ ctx, onExit, onDone }: Props & { ctx: DayCtx }) {
   };
   const it = items[i];
 
-  if (finished) return <Summary day={day} xp={xpRun.current} min={mins()} words={kata.current} chapterTest={ctx.chapterTest} onTest={onDone} onHome={onExit} />;
+  if (finished) return <Summary day={day} xp={xpRun.current} min={mins()} words={kata.current} chapterTest={ctx.chapterTest} onTest={day.stage ? () => (onNext ? onNext(day.n + 1) : onExit()) : onDone} onHome={onExit} />;
   if (saved) return (
     <Screen foot={<B onClick={onExit}>{T('Kembali ke Beranda', 'Back to Home')}</B>}>
       <div className="flex flex-1 flex-col items-center justify-center text-center">
@@ -76,6 +83,9 @@ function LessonRun({ ctx, onExit, onDone }: Props & { ctx: DayCtx }) {
   switch (it.kind) {
     case 'intro': body = <Intro day={day} items={items} resumed={resume > 0} onStart={next} />; break;
     case 'card': body = <CardView c={it} onNext={() => { act.learn(it, day.n); if (!it.gram) kata.current++; next(); }} />; break;
+    case 'cards': body = <CardPageView p={it} onNext={() => { it.cards.forEach((c) => act.learn(c, day.n)); kata.current += it.cards.length; next(); }} />; break;
+    case 'scene': body = <SceneView sc={it} onNext={next} />; break;
+    case 'speak': body = <SpeakView sp={it} onDone={(sc) => { if (sc !== null && sc >= SPEAK_OK) { const g = 10; xpRun.current += g; act.xp(g); sfx.ok(); } next(); }} />; break;
     case 'info': body = <InfoView inf={it} onNext={next} />; break;
     case 'radioPlay': body = <RadioView title={it.radio.title} lines={it.radio.lines} onNext={next} label={s.track === 'life' ? 'Radio Korea' : 'Radio TOPIK'} />; break;
     case 'choice': body = <ChoiceView q={it} radio={'radio' in it ? it.radio : undefined} onAnswer={(ok) => answered(ok, optText(it.options[it.answer], lang))} />; break;
