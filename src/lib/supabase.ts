@@ -25,13 +25,25 @@ export interface SbClient {
 }
 let client: SbClient | null | undefined;
 export const supabaseConfigured = () => !!(import.meta.env?.VITE_SUPABASE_URL && import.meta.env?.VITE_SUPABASE_ANON_KEY);
+
+// "Ingat saya" (remember me): bila dimatikan, sesi login hanya disimpan sampai browser/tab ditutup (sessionStorage).
+const REMEMBER_KEY = 'jalanRemember';
+const ls = () => (typeof localStorage === 'undefined' ? null : localStorage);
+export const getRemember = () => ls()?.getItem(REMEMBER_KEY) !== '0';
+/** Simpan pilihan "ingat saya". Dipanggil sebelum login; klien Supabase dibuat ulang dengan penyimpanan yang sesuai. */
+export function setRemember(on: boolean) {
+  ls()?.setItem(REMEMBER_KEY, on ? '1' : '0');
+  client = undefined;
+}
+
 export async function getClient(): Promise<SbClient | null> {
   if (client !== undefined) return client;
   const url = import.meta.env?.VITE_SUPABASE_URL as string | undefined;
   const key = import.meta.env?.VITE_SUPABASE_ANON_KEY as string | undefined;
   if (!url || !key) return (client = null);
   const { createClient } = await import('@supabase/supabase-js');
-  return (client = createClient(url, key) as unknown as SbClient);
+  const storage = !getRemember() && typeof sessionStorage !== 'undefined' ? sessionStorage : undefined;
+  return (client = createClient(url, key, storage ? { auth: { storage } } : undefined) as unknown as SbClient);
 }
 export async function syncLogs(logs: AnswerLog[], mode: 'LESSON' | 'SRS_REVIEW' | 'MOCK_EXAM'): Promise<boolean> {
   try {

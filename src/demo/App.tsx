@@ -1,6 +1,6 @@
 // Pintu masuk aplikasi demo: pembuka → bahasa → masuk → pertanyaan awal → aplikasi utama.
 import { useEffect, useState } from 'react';
-import { getClient, supabaseConfigured } from '../lib/supabase';
+import { getClient, getRemember, supabaseConfigured } from '../lib/supabase';
 import { act, useDemo } from './state/store';
 import { startSync } from './state/sync';
 import MainTabs from './screens/MainTabs';
@@ -12,6 +12,13 @@ import Splash from './screens/start/Splash';
 export default function App() {
   const s = useDemo();
   const [splash, setSplash] = useState(true);
+  // "Ingat saya" mati + browser sempat ditutup → keluar dari akun (kemajuan tetap tersimpan di akun).
+  useState(() => {
+    try {
+      if (!getRemember() && !sessionStorage.getItem('jalanAlive') && s.auth && s.auth !== 'guest') act.set({ auth: null, email: undefined });
+      sessionStorage.setItem('jalanAlive', '1');
+    } catch { /* abaikan */ }
+  });
   useEffect(() => { const id = setTimeout(() => setSplash(false), 1300); return () => clearTimeout(id); }, []);
   // Kembali dari login Google: ambil sesi Supabase, lalu mulai sinkron kemajuan.
   useEffect(() => {
