@@ -10,11 +10,12 @@ export function pickKoreanVoice(gender?: 'male' | 'female'): SpeechSynthesisVoic
   const good = (a: SpeechSynthesisVoice[]) => a.find((x) => /natural|neural|premium|enhanced|online/i.test(x.name)) ?? a[0];
   if (gender === 'male') return good(v.filter((x) => MALE.test(x.name) && !/female/i.test(x.name)));
   if (gender === 'female') return good(v.filter((x) => FEMALE.test(x.name) || !MALE.test(x.name))) ?? good(v);
-  return v.find((x) => /natural|neural|premium|enhanced|google/i.test(x.name)) ?? v[0];
+  return v.find((x) => /google/i.test(x.name)) ?? v.find((x) => /natural|neural|premium|enhanced/i.test(x.name)) ?? v[0];
 }
-export function speak(text: string, opt: { url?: string | null; rate?: number; onEnd?: () => void; voice?: 'male' | 'female' } = {}): boolean {
+/** device = lewati mp3 dan pakai suara Google/perangkat (gratis). pitch = nada suara perangkat. */
+export function speak(text: string, opt: { url?: string | null; rate?: number; onEnd?: () => void; voice?: 'male' | 'female'; device?: boolean; pitch?: number } = {}): boolean {
   stop();
-  const url = opt.url ?? audioUrl(text, opt.voice ?? 'female');
+  const url = opt.device ? null : opt.url ?? audioUrl(text, opt.voice ?? 'female');
   if (url) {
     audio = new Audio(url);
     // mp3 rekaman ikut diperlambat (nada tetap). Rekaman alami sedikit lebih cepat dari suara perangkat yang sama rate-nya.
@@ -29,6 +30,7 @@ export function speak(text: string, opt: { url?: string | null; rate?: number; o
   const v = pickKoreanVoice(opt.voice) ?? pickKoreanVoice(); if (v) u.voice = v;
   // tidak ada suara pria di perangkat: pakai suara biasa dengan nada lebih rendah
   if (opt.voice === 'male' && !(v && MALE.test(v.name))) u.pitch = 0.55;
+  if (opt.pitch !== undefined) u.pitch = opt.pitch;
   u.onend = () => opt.onEnd?.(); u.onerror = () => opt.onEnd?.();
   speechSynthesis.speak(u);
   return true;

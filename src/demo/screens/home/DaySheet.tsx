@@ -20,12 +20,10 @@ export default function DaySheet({ n, day, week, onClose, go }: { n: number; day
         {day && <div className="flex -space-x-4">{day.chars.slice(0, 2).map((c) => <Ch key={c} c={c} cls="h-16" />)}</div>}
         <div className="flex-1">
           <p className="text-xs font-bold uppercase tracking-wide text-mint-dark"><span className="kr">{stage ? `챕터 ${week.w} · ${STAGE_NAME[stage].ko}` : dayLabel(s.track, n)}</span></p>
-          {week.hook && <p className="kr text-lg font-bold leading-tight">{week.hook}</p>}
-          <p className={week.hook ? 'text-sm text-ink-soft' : 'text-lg font-bold leading-tight'}>{day ? t(day.title) : t(week.title)}</p>
+          <p className="text-lg font-bold leading-tight">{day ? t(day.title) : t(week.title)}</p>
           {day && !stage && <p className="kr text-sm text-ink-mute">{day.ko}</p>}
         </div>
       </div>
-      {day && <p className="mt-3 text-sm text-ink-soft">🎯 {t(day.goal)}</p>}
       {stage && <StagePlan stage={stage} />}
 
       {st === 'soon' && <>
@@ -36,11 +34,10 @@ export default function DaySheet({ n, day, week, onClose, go }: { n: number; day
       {st === 'locked' && <>
         <p className="mt-4 rounded-2xl bg-cream p-4 text-sm">🔒 {stage && stage > 1
           ? <>{T('Selesaikan dulu', 'First finish')} <span className="kr font-semibold">{STAGE_NAME[(stage - 1) as 1].ko}</span>.</>
-          : <>{T('Lulus ujian', 'Pass the test of')} <span className="kr font-semibold">{dayLabel(s.track, n - 1)}</span> {T(`(min. ${PASS}/${TEST_N}) untuk membuka pelajaran ini.`, `(${PASS}/${TEST_N} or more) to unlock this lesson.`)}</>}</p>
-        {firstOfWeek && <B cls="mt-4" v="line" onClick={() => go({ r: 'lesson', n })}>{T('Coba pelajaran pertama bab ini', "Try this chapter's first lesson")}</B>}
-        {canSkip && <B cls="mt-3" onClick={() => go({ r: 'test', n, skip: true })}>{T(`⏭ Lompat ke bab ini: tes ${TEST_N} soal`, `⏭ Skip to this chapter: ${TEST_N}-question test`)}</B>}
+          : <>{T('Lulus ujian', 'Pass the test of')} <span className="kr font-semibold">{dayLabel(s.track, n - 1)}</span> {T('untuk membuka pelajaran ini.', 'to unlock this lesson.')}</>}</p>
+        <B cls="mt-4" v="line" onClick={onClose}>{T('Kembali', 'Go back')}</B>
+        {canSkip && <B cls="mt-3" onClick={() => go({ r: 'test', n, skip: true })}>{T('⏭ Tes dan lompat ke bab ini', '⏭ Test and skip to next')}</B>}
         {canSkip && <p className="mt-2 text-center text-xs text-ink-mute">{T(`Soal acak dari semua bab sebelum 챕터 ${week.w}. Maksimal 3 salah, bab ini langsung terbuka.`, `Random questions from every chapter before 챕터 ${week.w}. Up to 3 mistakes and this chapter opens.`)}</p>}
-        <B cls="mt-2" v="ghost" onClick={onClose}>{T('Nanti saja', 'Later')}</B>
       </>}
 
       {open && stage && stage < 6 && <>
@@ -72,7 +69,7 @@ function StagePlan({ stage }: { stage: number }) {
   const { T } = useText();
   const rows: Record<number, string[]> = {
     1: [T('🃏 6 kata baru (3 kartu per halaman)', '🃏 6 new words (3 cards per page)'), T(`❓ Kuis kata ${STAGE_N.quiz1} soal`, `❓ ${STAGE_N.quiz1} word quizzes`), T(`🧩 Susun kalimat ${STAGE_N.build1} soal (ada suara)`, `🧩 ${STAGE_N.build1} sentence builds (with audio)`), T(`📷 Foto situasi + ${STAGE_N.scene1} soal`, `📷 Picture scene + ${STAGE_N.scene1} questions`)],
-    2: [T('🃏 6 kata baru → total 12 kata', '🃏 6 more words → 12 in total'), T(`❓ Kuis kata ${STAGE_N.quiz2} soal`, `❓ ${STAGE_N.quiz2} word quizzes`), T(`🧩 Susun kalimat ${STAGE_N.build2} soal`, `🧩 ${STAGE_N.build2} sentence builds`), T(`📷 Foto situasi + ${STAGE_N.scene2} soal`, `📷 Picture scene + ${STAGE_N.scene2} questions`)],
+    2: [T('🃏 12 soal', '🃏 12 questions'), T(`❓ Kuis kata ${STAGE_N.quiz2} soal`, `❓ ${STAGE_N.quiz2} word quizzes`), T(`🧩 Susun kalimat ${STAGE_N.build2} soal`, `🧩 ${STAGE_N.build2} sentence builds`), T(`📷 Foto situasi + ${STAGE_N.scene2} soal`, `📷 Picture scene + ${STAGE_N.scene2} questions`)],
     3: [T('🎭 Percakapan dua tokoh bergambar', '🎭 Illustrated two-person conversation'), T(`💬 ${STAGE_N.dialogQ} soal tentang percakapan`, `💬 ${STAGE_N.dialogQ} questions on the talk`), T(`📝 Tes kata ${STAGE_N.wordTest} soal`, `📝 ${STAGE_N.wordTest}-word test`)],
     4: [T('✨ 5 kalimat baru', '✨ 5 new sentences'), T(`🧩 Susun ${STAGE_N.build4} kalimat`, `🧩 Build ${STAGE_N.build4} sentences`)],
     5: [T(`🎤 Ucapkan ${STAGE_N.speak} kalimat`, `🎤 Say ${STAGE_N.speak} sentences`), T('📊 Nilai kemiripan pengucapan', '📊 Pronunciation match score')],

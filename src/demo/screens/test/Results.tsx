@@ -23,10 +23,10 @@ export function Passed({ score, wrong, c, nextLabel, onNext, onDetail }: { score
   );
 }
 
-export function Failed({ score, wrong, early, at, c, label, nextLabel, onWrong, onRetry, onStudy }: { score: number; wrong: number; early: boolean; at: number; c: Char; label: string; nextLabel: string; onWrong: () => void; onRetry: () => void; onStudy?: () => void }) {
+export function Failed({ score, wrong, early, at, c, label, nextLabel, onWrong, onRetry, onStudy, onMap }: { score: number; wrong: number; early: boolean; at: number; c: Char; label: string; nextLabel: string; onWrong: () => void; onRetry: () => void; onStudy?: () => void; onMap: () => void }) {
   const { T } = useText();
   return (
-    <Screen bg="#EE7D5C" foot={<div className="space-y-2"><B v="white" onClick={onWrong}>{T('Tinjau Kesalahan (오답 복습)', 'Review Mistakes (오답 복습)')}</B><B v="dark" cls="!border-0 !bg-ink" onClick={onRetry}>{T('Ulangi Ujian (다시 시험)', 'Retake Test (다시 시험)')}</B>{onStudy && <B v="dark" onClick={onStudy}>{T('Pelajari lagi', 'Study again:')} <span className="kr">{label}</span> (다시 공부)</B>}</div>}>
+    <Screen bg="#EE7D5C" foot={<div className="space-y-2"><B v="white" onClick={onWrong}>{T('Tinjau Kesalahan (오답 복습)', 'Review Mistakes (오답 복습)')}</B><B v="dark" cls="!border-0 !bg-ink" onClick={onRetry}>{T('Ulangi Ujian (다시 시험)', 'Retake Test (다시 시험)')}</B>{onStudy && <B v="dark" onClick={onStudy}>{T('Pelajari lagi', 'Study again:')} <span className="kr">{label}</span> (다시 공부)</B>}<B v="ghost" cls="!text-white" onClick={onMap}>{T('Kembali ke peta pelajaran', 'Back to the lesson map')}</B></div>}>
       <div className="flex flex-1 flex-col items-center justify-center text-center text-white">
         <h1 className="text-[28px] font-bold leading-tight">{T('Ujian gagal! Belum cukup penguasaan', 'Not passed yet! More practice needed')}</h1>
         <p className="mt-6 text-sm font-semibold uppercase tracking-wide text-white/80">Score</p>
@@ -68,12 +68,12 @@ export function Detail({ qs, picks, showSkills, passed, onBack, onNext, onRetry 
 export function Unlocked({ next, ready, onGo }: { next: string; ready: boolean; onGo: () => void }) {
   const { T } = useText();
   return (
-    <Screen foot={<B onClick={onGo}>{ready ? <>{T('Lanjut ke', 'Go to')} <span className="kr">{next}</span></> : T('Kembali ke Beranda', 'Back to Home')}</B>}>
+    <Screen foot={<B onClick={onGo}>{T('Kembali ke peta pelajaran', 'Back to the lesson map')}</B>}>
       <div className="relative flex flex-1 flex-col items-center justify-center text-center">
         <Confetti />
         <div className="relative flex h-48 w-48 items-center justify-center rounded-full bg-mint-soft shadow-[0_0_60px_rgba(72,188,162,.55)]"><Art n="chest" cls="anim-pop h-36" /></div>
         <h1 className="mt-6 text-[26px] font-bold"><span className="kr">{next}</span> {T('terbuka!', 'unlocked!')}</h1>
-        <p className="mt-1 text-ink-soft">{ready ? T('Kerja bagus. Sampai jumpa di pelajaran berikutnya!', 'Great work. See you in the next lesson!') : T('Kerja bagus! Materi berikutnya sedang disiapkan dan segera hadir.', 'Great work! The next lesson is being prepared and is coming soon.')}</p>
+        <p className="mt-1 text-ink-soft">{ready ? T('Kerja bagus! Ketuk batu berikutnya di peta.', 'Great work! Tap the next stone on the map.') : T('Kerja bagus! Materi berikutnya sedang disiapkan dan segera hadir.', 'Great work! The next lesson is being prepared and is coming soon.')}</p>
       </div>
     </Screen>
   );

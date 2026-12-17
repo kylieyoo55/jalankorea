@@ -45,6 +45,9 @@ export const STAGES: Stage[] = [
   { n: 5, name: L('Advanced II & Master', 'Advanced II & Master'), goal: L('TOPIK II level 4 / wawancara visa E-7-4', 'TOPIK II level 4 / E-7-4 visa interview'), from: 75, to: 104 },
 ];
 
+/** Maskot kartu belajar menurut tingkat: Beomi (harimau) s.d. Pra-Menengah, Siru (shiba) di Menengah, Kami (burung) di Advanced. */
+export const mascotOf = (chapter: number): 'tiger' | 'shiba' | 'magpie' => (chapter >= 49 ? 'magpie' : chapter >= 25 ? 'shiba' : 'tiger');
+
 /** w = nomor bab (챕터). hook = judul bab yang menarik (Korea). staged = struktur 6 node. */
 export interface Week { w: number; from: number; to: number; stage: number; title: L; hook?: string; staged: boolean; load?: () => Promise<Day[]> }
 

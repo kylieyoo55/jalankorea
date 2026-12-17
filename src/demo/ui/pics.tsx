@@ -1,6 +1,7 @@
 // Gambar 3D (public/art/obj, bg, npc, cat, pose) dipakai menggantikan emoji.
 // Data pelajaran tetap menulis emoji; fungsi di sini memilih gambar yang cocok
 // berdasarkan kata Korea (paling tepat) atau emoji yang artinya tidak ambigu.
+import { useEffect, useState } from 'react';
 import type { Char, Day } from '../data/types';
 
 const obj = (n: string) => `/art/obj/${n}.webp`;
@@ -41,11 +42,24 @@ export function picFor(art?: string, ko?: string): string | null {
   return null;
 }
 
-/** Emoji atau gambar 3D. size = ukuran dalam px. */
+/** Kode Noto untuk emoji: "1f4de", "1f469_200d_1f373" (tanpa fe0f). */
+const notoCode = (e: string) => [...e].map((c) => c.codePointAt(0)!.toString(16)).filter((h) => h !== 'fe0f').join('_');
+const NOTO = 'https://fonts.gstatic.com/s/e/notoemoji/latest';
+
+/** Emoji atau gambar 3D. size = ukuran dalam px.
+ *  Emoji biasa → Noto bergerak (besar) / Noto statis (kecil) → kalau gagal, emoji sistem. */
 export function Emo({ art, ko, size, cls = '' }: { art?: string; ko?: string; size: number; cls?: string }) {
   const src = picFor(art, ko);
+  const [fail, setFail] = useState(0);
+  useEffect(() => setFail(0), [art]);
   if (src) return <img src={src} alt="" aria-hidden="true" draggable={false} style={{ width: size * 1.15, height: size * 1.15 }} className={`select-none object-contain ${cls}`} />;
   if (!art) return null;
+  const code = notoCode(art);
+  const tries = size >= 40 ? [`${NOTO}/${code}/512.webp`, `${NOTO}/${code}/emoji.svg`] : [`${NOTO}/${code}/emoji.svg`];
+  if (fail < tries.length) return (
+    <img key={tries[fail]} src={tries[fail]} alt="" aria-hidden="true" draggable={false} onError={() => setFail((f) => f + 1)}
+      style={{ width: size * 1.1, height: size * 1.1 }} className={`inline-block select-none object-contain ${size >= 40 ? 'anim-float' : ''} ${cls}`} />
+  );
   return <span aria-hidden="true" style={{ fontSize: size, lineHeight: 1 }} className={cls}>{art}</span>;
 }
 

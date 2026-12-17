@@ -5,12 +5,12 @@
 //   (buildMixTest), minimal 4 soal mendengar.
 // - Bila ada episode Situasi Nyata 300 yang selesai, 2 soal roleplay ikut masuk.
 // - Ujian akhir bab struktur baru (hari dengan `bank`): buildFinalTest — dengar, susun kepingan, pilihan ganda.
-import { L, type Build, type Card, type Choice, type Day, type Step } from '../data/types';
+import { L, type Build, type Card, type Choice, type Day, type Radio, type Step } from '../data/types';
 import { TEST_N } from '../state/store';
 import { shuffle, shuffleChoice } from '../state/random';
 
 /** Soal ujian. build = soal susun kepingan (options[0] = kalimat jawaban; pilihan -1 = salah). */
-export type TestQ = Choice & { key: string; day: number; build?: Build };
+export type TestQ = Choice & { key: string; day: number; build?: Build; lines?: Radio['lines'] };
 
 const isJamo = (s: string) => /^[ㄱ-ㅣ\s]+$/.test(s);
 /** Semua kartu kata dari langkah-langkah (termasuk halaman kartu). */
@@ -38,7 +38,7 @@ function questionsOfDay(d: Day, pool: { c: Card }[], rnd: () => number): TestQ[]
   d.steps.forEach((s, i) => {
     for (const c of stepCards([s])) (['mean', 'listen', 'ko'] as const).forEach((tp) => { const q = fromCard(c, d.n, tp, pool, rnd); if (q) qs.push(q); });
     if (s.kind === 'choice') qs.push({ ...shuffleChoice(s, rnd), key: `c${d.n}-${i}`, day: d.n });
-    if (s.kind === 'radio') s.qs.forEach((q, k) => qs.push({ ...shuffleChoice({ ...q, skill: 'listen', audio: s.lines.map((l) => l.ko).join(' ') }, rnd), key: `r${d.n}-${i}-${k}`, day: d.n }));
+    if (s.kind === 'radio') s.qs.forEach((q, k) => qs.push({ ...shuffleChoice({ ...q, skill: 'listen', audio: s.lines.map((l) => l.ko).join(' ') }, rnd), lines: s.lines, key: `r${d.n}-${i}-${k}`, day: d.n }));
   });
   return qs;
 }

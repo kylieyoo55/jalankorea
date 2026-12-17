@@ -1,10 +1,11 @@
 // Pemutar pelajaran satu hari: intro → kartu → kuis → radio → ringkasan → ujian.
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { stop } from '../../../lib/speech';
+import { mascotOf } from '../../data/catalog';
 import { useDayCtx } from '../../data/loader';
 import type { DayCtx } from '../../data/loader';
 import { isQuiz, lessonItems } from '../../logic/lesson';
-import { act, progOf } from '../../state/store';
+import { act, getDemo, lessonPassed, progOf } from '../../state/store';
 import { optText } from '../../state/text';
 import { sfx } from '../../sound/sfx';
 import { Art, B, Ch, Pop, Screen, scrollTop } from '../../ui';
@@ -38,31 +39,40 @@ export default function Lesson(p: Props) {
   return <LessonRun ctx={ctx} {...p} />;
 }
 
-function LessonRun({ ctx, onExit, onDone, onNext }: Props & { ctx: DayCtx }) {
+function LessonRun({ ctx, onExit }: Props & { ctx: DayCtx }) {
   const { s, lang, T } = useText(); const day = ctx.day;
   const items = useMemo(() => lessonItems(day), [day]);
   const resume = progOf(s).resume[day.n] ?? 0;
   const [i, setI] = useState(() => Math.min(resume, items.length - 1));
   const [combo, setCombo] = useState(0);
   const [fb, setFb] = useState<null | { ok: boolean; answer?: string }>(null);
-  const [exit, setExit] = useState(false); const [saved, setSaved] = useState(false); const [finished, setFinished] = useState(false);
+  const [exit, setExit] = useState(false); const [saved, setSaved] = useState(false);
+  const [finished, setFinished] = useState<null | { ok: number; bad: number; passed: boolean }>(null);
   const xpRun = useRef(0); const t0 = useRef(Date.now()); const kata = useRef(0);
-  useEffect(() => { scrollTop(); }, [i]);
+  useEffect(() => { scrollTop(); }, [i, finished]);
   useEffect(() => () => stop(), []);
   const left = items.slice(i).filter(isQuiz).length;
   const mins = () => Math.max(1, Math.round((Date.now() - t0.current) / 60000));
   const next = () => {
     setFb(null); stop();
-    if (i + 1 >= items.length) { act.minutes(mins()); if (day.stage) act.stageDone(day.n); else act.finishLesson(day.n); setFinished(true); return; }
+    if (i + 1 >= items.length) {
+      act.minutes(mins());
+      const [ok, bad] = progOf(getDemo()).marks?.[day.n] ?? [0, 0]; const passed = lessonPassed(ok, bad);
+      if (!passed) act.lessonFailed(day.n); else if (day.stage) act.stageDone(day.n); else act.finishLesson(day.n);
+      setFinished({ ok, bad, passed }); return;
+    }
     act.saveResume(day.n, i + 1); setI(i + 1);
   };
+  /** Ulangi pelajaran dari awal setelah gagal. */
+  const retry = () => { setFinished(null); setCombo(0); xpRun.current = 0; kata.current = 0; t0.current = Date.now(); setI(0); };
   const answered = (ok: boolean, answer?: string) => {
+    act.mark(day.n, ok);
     if (ok) { const c = combo + 1; setCombo(c); const g = c >= 3 ? 15 : 10; xpRun.current += g; act.xp(g); if (c >= 3) sfx.combo(); else sfx.ok(); } else { setCombo(0); sfx.bad(); }
     setFb({ ok, answer });
   };
   const it = items[i];
 
-  if (finished) return <Summary day={day} xp={xpRun.current} min={mins()} words={kata.current} chapterTest={ctx.chapterTest} onTest={day.stage ? () => (onNext ? onNext(day.n + 1) : onExit()) : onDone} onHome={onExit} />;
+  if (finished) return <Summary day={day} xp={xpRun.current} min={mins()} words={kata.current} ok={finished.ok} bad={finished.bad} passed={finished.passed} onMap={onExit} onRetry={retry} />;
   if (saved) return (
     <Screen foot={<B onClick={onExit}>{T('Kembali ke Beranda', 'Back to Home')}</B>}>
       <div className="flex flex-1 flex-col items-center justify-center text-center">
@@ -79,16 +89,18 @@ function LessonRun({ ctx, onExit, onDone, onNext }: Props & { ctx: DayCtx }) {
 
   const close = () => (i === 0 ? onExit() : setExit(true));
   const top = it.kind === 'radioPlay' ? null : <LessonTop onClose={close} v={i / items.length} combo={combo} />;
+  /** maskot kartu menurut tingkat bab (harimau → shiba → burung) */
+  const mascot = mascotOf(ctx.week.w);
   let body: ReactNode;
   switch (it.kind) {
     case 'intro': body = <Intro day={day} items={items} resumed={resume > 0} onStart={next} />; break;
-    case 'card': body = <CardView c={it} onNext={() => { act.learn(it, day.n); if (!it.gram) kata.current++; next(); }} />; break;
-    case 'cards': body = <CardPageView p={it} onNext={() => { it.cards.forEach((c) => act.learn(c, day.n)); kata.current += it.cards.length; next(); }} />; break;
+    case 'card': body = <CardView c={it} mascot={mascot} onNext={() => { act.learn(it, day.n); if (!it.gram) kata.current++; next(); }} />; break;
+    case 'cards': body = <CardPageView p={it} mascot={mascot} onNext={() => { it.cards.forEach((c) => act.learn(c, day.n)); kata.current += it.cards.length; next(); }} />; break;
     case 'scene': body = <SceneView sc={it} onNext={next} />; break;
-    case 'speak': body = <SpeakView sp={it} onDone={(sc) => { if (sc !== null && sc >= SPEAK_OK) { const g = 10; xpRun.current += g; act.xp(g); sfx.ok(); } next(); }} />; break;
+    case 'speak': body = <SpeakView sp={it} onDone={(sc) => { if (sc !== null) act.mark(day.n, sc >= SPEAK_OK); if (sc !== null && sc >= SPEAK_OK) { const g = 10; xpRun.current += g; act.xp(g); sfx.ok(); } next(); }} />; break;
     case 'info': body = <InfoView inf={it} onNext={next} />; break;
     case 'radioPlay': body = <RadioView title={it.radio.title} lines={it.radio.lines} onNext={next} label={s.track === 'life' ? 'Radio Korea' : 'Radio TOPIK'} />; break;
-    case 'choice': body = <ChoiceView q={it} radio={'radio' in it ? it.radio : undefined} onAnswer={(ok) => answered(ok, optText(it.options[it.answer], lang))} />; break;
+    case 'choice': body = <ChoiceView q={it} mascot={mascot} radio={'radio' in it ? it.radio : undefined} onAnswer={(ok) => answered(ok, optText(it.options[it.answer], lang))} />; break;
     case 'build': body = <BuildView b={it} onAnswer={(ok) => answered(ok, it.result)} />; break;
     case 'match': body = <MatchView m={it} onAnswer={(ok) => answered(ok)} />; break;
   }

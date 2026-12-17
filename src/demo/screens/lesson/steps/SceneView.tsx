@@ -5,7 +5,7 @@ import { CHAR_NAME, CHAR_VOICE, NPC, isNpc } from '../../../data/characters';
 import type { Scene, Speaker } from '../../../data/types';
 import { B, I, SpeakerPic } from '../../../ui';
 import { say, useText } from '../../shared';
-import { playLines, stopLines } from '../radioPlayer';
+import { playLines, playOne, stopLines } from '../radioPlayer';
 
 export default function SceneView({ sc, onNext }: { sc: Scene; onNext: () => void }) {
   const { T, t } = useText();
@@ -31,7 +31,7 @@ export default function SceneView({ sc, onNext }: { sc: Scene; onNext: () => voi
           {lines.map((l, i) => {
             const left = !sc.dialog || l.who === chars[0];
             return (
-              <button key={i} onClick={() => { stopLines(); setLine(i); say(l.ko, CHAR_VOICE[l.who]); }}
+              <button key={i} onClick={() => { setLine(i); playOne(lines, i); }}
                 className={`flex items-center gap-2 rounded-2xl px-3 py-2.5 text-left shadow-card transition ${sc.dialog ? (left ? 'mr-8 w-[calc(100%-2rem)] bg-white' : 'ml-8 w-[calc(100%-2rem)] bg-mint-soft') : 'w-full bg-white'} ${line === i ? 'ring-2 ring-mint' : ''}`}>
                 <span className="min-w-0 flex-1">
                   {sc.dialog && <span className="block text-[11px] font-bold text-ink-mute">{name(l.who)}</span>}

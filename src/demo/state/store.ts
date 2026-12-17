@@ -20,7 +20,12 @@ export interface TrackProg {
   tests: Record<number, TestRec>;
   /** posisi terakhir pelajaran yang belum selesai */
   resume: Record<number, number>;
+  /** jumlah [benar, salah] pelajaran yang belum selesai (supaya nilai tetap ada saat dilanjutkan) */
+  marks?: Record<number, [number, number]>;
 }
+/** Pelajaran gagal bila salah ≥ 30% dari soal yang dijawab. */
+export const LESSON_MAX_WRONG = 0.3;
+export const lessonPassed = (ok: number, bad: number) => ok + bad === 0 || bad / (ok + bad) < LESSON_MAX_WRONG;
 export interface MockRec { first: number; best: number; tries: number; wrong: string[]; /** nilai terakhir */ last?: number; /** riwayat nilai */ hist?: { d: string; sc: number }[] }
 
 export interface DemoState {
@@ -114,14 +119,18 @@ export const act = {
   setActive: (a: DemoState['active']) => { const c = state.active; if (c?.r === a?.r && c?.n === a?.n && !!c?.skip === !!a?.skip) return; set({ active: a }); },
   saveTestRun: (t: DemoState['testRun']) => set({ testRun: t }),
   saveResume: (day: number, i: number) => setProg({ resume: { ...progOf(state).resume, [day]: i } }),
+  /** Catat satu jawaban pelajaran (benar/salah). */
+  mark: (day: number, ok: boolean) => { const m = progOf(state).marks ?? {}; const [a, b] = m[day] ?? [0, 0]; setProg({ marks: { ...m, [day]: ok ? [a + 1, b] : [a, b + 1] } }); },
+  /** Pelajaran gagal (salah ≥ 30%): mulai ulang dari awal, node berikutnya tetap terkunci. */
+  lessonFailed: (day: number) => { const p = progOf(state); const r = { ...p.resume }; delete r[day]; const m = { ...(p.marks ?? {}) }; delete m[day]; setProg({ resume: r, marks: m }); set({ ...touch() }); },
   finishLesson: (day: number) => {
-    const p = progOf(state); const r = { ...p.resume }; delete r[day];
-    set({ prog: { ...state.prog, [state.track]: { ...p, lessonDone: { ...p.lessonDone, [day]: true }, resume: r } }, ...touch() });
+    const p = progOf(state); const r = { ...p.resume }; delete r[day]; const m = { ...(p.marks ?? {}) }; delete m[day];
+    set({ prog: { ...state.prog, [state.track]: { ...p, lessonDone: { ...p.lessonDone, [day]: true }, resume: r, marks: m } }, ...touch() });
   },
   /** Tahap 1–5 bab struktur baru selesai: tandai lulus dan buka node berikutnya (tanpa ujian harian). */
   stageDone: (day: number) => {
-    const p = progOf(state); const r = { ...p.resume }; delete r[day]; const prev = p.tests[day];
-    set({ prog: { ...state.prog, [state.track]: { ...p, lessonDone: { ...p.lessonDone, [day]: true }, resume: r, tests: { ...p.tests, [day]: { best: prev?.best ?? 0, passed: true, tries: (prev?.tries ?? 0) + 1 } }, unlocked: Math.min(LAST_DAY, Math.max(p.unlocked, day + 1)) } }, ...touch() });
+    const p = progOf(state); const r = { ...p.resume }; delete r[day]; const prev = p.tests[day]; const m = { ...(p.marks ?? {}) }; delete m[day];
+    set({ prog: { ...state.prog, [state.track]: { ...p, lessonDone: { ...p.lessonDone, [day]: true }, resume: r, marks: m, tests: { ...p.tests, [day]: { best: prev?.best ?? 0, passed: true, tries: (prev?.tries ?? 0) + 1 } }, unlocked: Math.min(LAST_DAY, Math.max(p.unlocked, day + 1)) } }, ...touch() });
   },
   wrong: (w: WrongItem) => set({ wrong: { ...state.wrong, [w.key]: w } }),
   fixWrong: (key: string) => { if (!state.wrong[key]) return; const w = { ...state.wrong }; delete w[key]; set({ wrong: w }); },

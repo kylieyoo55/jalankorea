@@ -31,7 +31,7 @@ import { STAGE_N } from '../src/demo/data/chapter';
 import { loadDayCtx } from '../src/demo/data/loader';
 import { buildFinalTest, buildTest } from '../src/demo/logic/test';
 import { lessonItems } from '../src/demo/logic/lesson';
-import { act as demoAct, getDemo, dayStatus, progOf, PASS as DEMO_PASS, TEST_N } from '../src/demo/state/store';
+import { act as demoAct, getDemo, dayStatus, progOf, lessonPassed, PASS as DEMO_PASS, TEST_N } from '../src/demo/state/store';
 import { EPISODES } from '../src/demo/data/situations';
 import { MOCKS, loadMock } from '../src/demo/data/mock';
 import DemoApp from '../src/demo/App';
@@ -256,6 +256,11 @@ ok('demo 2 tahun', () => {
   demoAct.reset(); demoAct.startTrack('eps', 2); assert.equal(progOf(getDemo()).start, 16);
   demoAct.stageDone(16); assert.equal(progOf(getDemo()).unlocked, 17); assert.equal(dayStatus(getDemo(), 16, true), 'done');
   demoAct.reset(); demoAct.startTrack('topik', 3); assert.equal(progOf(getDemo()).start, START_DAY[3]); assert.equal(weekRange(25)[0], START_DAY[3]); assert.equal(dayStatus(getDemo(), 5, true), 'skipped');
+  // pelajaran: salah ≥ 30% = gagal (7 benar 3 salah gagal, 8 benar 2 salah lulus)
+  assert.equal(lessonPassed(7, 3), false); assert.equal(lessonPassed(8, 2), true); assert.equal(lessonPassed(0, 0), true);
+  demoAct.reset(); demoAct.startTrack('eps', 2); demoAct.mark(16, true); demoAct.mark(16, false);
+  assert.deepEqual(progOf(getDemo()).marks?.[16], [1, 1]); demoAct.lessonFailed(16);
+  assert.equal(progOf(getDemo()).marks?.[16], undefined); assert.equal(progOf(getDemo()).unlocked, 16);
   demoAct.reset(); demoAct.startTrack('eps', 4); assert.equal(weekOfDay('eps', progOf(getDemo()).start).w, 49);
   // tes level: semua benar → 고급, semua salah → 완전 처음, Hangul saja → 초급, sampai menengah → 중급
   const right = PLACEMENT.map((q) => q.a); const upTo = (n: number) => PLACEMENT.map((q, k) => (k < n ? q.a : -1));
